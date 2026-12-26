@@ -7,7 +7,7 @@ from ncc.registry import file_hash
 from report_d01 import verify_events
 from report_d03 import PUBLIC as PARENT, conductance
 
-OUT = ROOT/"E06-D04"
+OUT = ROOT/"E06-D04-B"
 PUBLIC = PARENT.with_name("d04.json")
 H = ("1","0")
 PHASES = (("untouched","sham","S","V"),("C","G","VC","VG","CG","VCG"))
@@ -107,7 +107,7 @@ def panel(warm,donor,phase,smoke=False):
                     size={k:len(v) for k,v in groups.items()})
         if not smoke:
             with (OUT/(tag+".npz")).open("xb") as f:
-                np.savez_compressed(f,**traces,**{h+k:v for h,s in states.items() for k,v in s.items()})
+                np.savez_compressed(f,**traces,**{"state"+h+k:v for h,s in states.items() for k,v in s.items()})
             with (OUT/(tag+".json")).open("x") as f:
                 json.dump(data,f,allow_nan=False)
         return data["size"]
