@@ -15,7 +15,7 @@ def source(events,edge):
     return events["spikes"][edge["src"]] if "site" in edge else events["inhib"]
 
 
-def run(ctx,warm,smoke=False):
+def run(ctx,warm,smoke=False,branch_panel=None):
     import network15 as n
     h = n.h
     spec,actions = design(ctx)
@@ -134,6 +134,8 @@ def run(ctx,warm,smoke=False):
         traces["h"+history] = trace
         points[history] = checkpoint()
         rows[history] = dict(onset=digest(points[history][1]),prior=prior,branches={})
+    if branch_panel is not None:
+        return branch_panel(cells,points,rows,traces,restore,switch,trial,incoming)
     for arm in ARMS:
         for history in ("1","0"):
             for port in PORTS:
