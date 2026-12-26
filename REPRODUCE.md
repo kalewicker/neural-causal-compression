@@ -358,3 +358,30 @@ Use the Exp2Syn peak-normalized difference of exponentials with 0.5 and
 Rows in each arm follow background, proximal and nexus order. Cell arrays
 are indexed in physical order 1, 2, 3. A missing first latency means no
 spike. Null summary entries indicate unstable warmup comparisons.
+
+## E06-D03
+
+Use `python -m unittest test_d03` for public checks of replay, warmup
+handling and conductance fixtures. For native execution use the D02
+environment and local D02 archives matching the published commitments.
+With assertions enabled and no existing private/E06-D03 directory run
+
+```sh
+python d03.py
+python report_d03.py
+git diff --exit-code -- results/e06/d03.json
+```
+
+The four processes write only to private/E06-D03. Running the report
+alone audits those records against D02 without simulation. A separate
+short smoke run uses `python d03.py relay1 15 smoke` and writes private
+smoke files outside the panel.
+
+In the JSON, history keys 1 and 0 indicate whether recurrent excitation
+was present during conditioning. Port keys 0, 2 and 3 mean background,
+proximal and nexus. E and EI suffixes name the **donor** history.
+All count and latency arrays use cell order 1, 2, 3. The donor event
+comparison uses incoming excitatory edges from cells 1 and 2 followed
+by the inhibitory edge. Null first latency indicates silence. A null
+count or firing contrast means the corresponding endpoint changed
+across warmups in at least one constituent arm.
