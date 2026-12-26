@@ -277,3 +277,21 @@ running alongside the choice workers. The private JSON hashes cover the
 schedule, warmup and all sixteen choice histories. Run `python report_e06.py`
 to recompute the choice report from existing private records. Keep all
 raw traces, spike trains and trial logs local.
+
+## E06-P02
+
+Use `python -m unittest test_p02` for public assignment and outcome checks.
+For native replay in a fresh checkout with the P01 environment, run
+
+```sh
+python p02.py warm
+python p02.py screen
+python p02.py learn
+python report_p02.py
+git diff --exit-code -- results/e06/p02.json
+```
+
+Warmup exclusively creates private/E06-P02 and records both schedules.
+The screen uses six workers in fresh interpreters. The learning command
+returns without launching any histories when no gain passes. Run only
+the report command to audit existing local records without simulations.

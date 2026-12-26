@@ -1,0 +1,366 @@
+{
+  "version": "E06-P02",
+  "warmup_ms": [
+    300,
+    600,
+    1200,
+    2400
+  ],
+  "drift": [
+    0.04084936128154815,
+    0.003643264782034805,
+    2.6719122324658784e-05
+  ],
+  "pair": [
+    300,
+    600
+  ],
+  "screen": [
+    {
+      "nA": 1.2,
+      "counts": [
+        [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "extended": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "stable": true,
+      "active_blocks": 1,
+      "silent": 2,
+      "changes": 4,
+      "passed": false
+    },
+    {
+      "nA": 1.5,
+      "counts": [
+        [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "extended": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "stable": true,
+      "active_blocks": 1,
+      "silent": 0,
+      "changes": 3,
+      "passed": false
+    },
+    {
+      "nA": 1.8,
+      "counts": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "extended": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "stable": true,
+      "active_blocks": 1,
+      "silent": 0,
+      "changes": 2,
+      "passed": false
+    },
+    {
+      "nA": 2.1,
+      "counts": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "extended": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "stable": true,
+      "active_blocks": 3,
+      "silent": 0,
+      "changes": 0,
+      "passed": false
+    },
+    {
+      "nA": 2.4,
+      "counts": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "extended": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "stable": false,
+      "active_blocks": 4,
+      "silent": 0,
+      "changes": 1,
+      "passed": false
+    }
+  ],
+  "selected_nA": null,
+  "blocks": [],
+  "gates": {},
+  "passed": false,
+  "scripted": {
+    "active_eligibility": 0.8909952764412019,
+    "after_uS": [
+      [
+        0.006523207207647508,
+        0.0064768753551884784
+      ],
+      [
+        0.0065,
+        0.0065
+      ]
+    ]
+  },
+  "hashes": {
+    "0-frozen-300-0.json": "adef52de4b1c78b866d6caf61cdd53a1b27cf4296abbf7401240c4b34b8469e5",
+    "0-frozen-300-1.json": "693dc96eac45a5a4f4570a8ad0c72fec5d6e2e0a7316df85b9ad5b3a63962442",
+    "0-frozen-300-2.json": "e24716a64549d65cf7fe6608c62573b0a0f5b04201f9e142d8ff46010935b40f",
+    "0-frozen-300-3.json": "bcf10da2a4b1dcba4bb43b04aed69289f62e19cdea56ef71ec33b91c0371861a",
+    "0-frozen-300-4.json": "2363f971cb27a6bd58ff4295936e67de8ae181a5241ecb2667a3bc37de561857",
+    "0-frozen-600-0.json": "d5f62d51657078c1856639db111a30b8d3a3b0259ef23bda2d8d0c1f16821a1b",
+    "0-frozen-600-1.json": "0eb3f22dc5877c6a2881f226fa0669fb493b4ab4d9a31ef2d9aee7c7dc9d979a",
+    "0-frozen-600-2.json": "212c5857612ed2c5ba4c70f99ef90cb2b6773ad5256bfaa40468d1f574a3cc4c",
+    "0-frozen-600-3.json": "0121fdc2cb2f8e2ed244d795f9d34012f40d9f41adf6bf54a9cf2a470ec69f96",
+    "0-frozen-600-4.json": "de9cf63ba401de898517b1bce5567a4a208e135f19ab49e410f610f7d398ced2",
+    "1-frozen-300-0.json": "d957e162e667441481447299b97153f90446b38a02894167845a45881f8edaff",
+    "1-frozen-300-1.json": "805a49a9075b22aa7d618e80b6416ba6075d2311d864ca25058961571fe6c8fb",
+    "1-frozen-300-2.json": "bbb2fd03c203dbdf9ef61f6d4bc6c31f698900e24e84a310ac8ae5aa2146f1c3",
+    "1-frozen-300-3.json": "b5f6fda4e60d8840b64502587037a969db92030edc76a8aa8643455bd0ed1368",
+    "1-frozen-300-4.json": "051df5c20e82afdd47f76de96617095d8a4929eff9868893b448b2b60ee53074",
+    "2-frozen-300-0.json": "3dbf11ee4fe2d93679b5afa5dc5030bf113506e24d9d6ea57a987e02e5c4e972",
+    "2-frozen-300-1.json": "b091657d046cbbeefacd6990f3dd133260aa365108e4fa25a99e534b40aa876c",
+    "2-frozen-300-2.json": "8ddb7f36c5685d9477416b36582c1af1454f5acf527f72a7866f5a914bbe4101",
+    "2-frozen-300-3.json": "9785b7bbfc0d422e4b5db99ccebb23f9991963ef7eb281f2d8a4b94a3003d5bf",
+    "2-frozen-300-4.json": "a910f392b4cfc2fb0c05a1dde607f55b0dff43fab0640c2f3cc653735e4f787c",
+    "3-frozen-300-0.json": "7d4fd792beec5e0666e2ea0434375036d4c19ec1f5a5c72667ef14dc1d797823",
+    "3-frozen-300-1.json": "919a28d6e5b4842f4029de65df50caa7cf1de2335c7e186c8b60446e6f91f7ea",
+    "3-frozen-300-2.json": "8e1c3825891fc5b288f663203f517856dcd878d2bc8069ccae154d65d882d753",
+    "3-frozen-300-3.json": "5be5e4baeb032be97f27973ba3fd666e21ca5bf96d75b04184866bbaed8b9d3c",
+    "3-frozen-300-4.json": "6d85c8382c4812f88f426dd9c36ccc57636b713cfd0ef36218efbedae6f304fe",
+    "schedule.json": "1758269786e65f86443b0f192429b1f8b654a1c6bfcb40818645007b22c38f0e",
+    "warm.json": "70167e1f4fd59e33c58e274cea32faf3b5b7a6cc4fdb732520b1c6f11acc3cc3"
+  }
+}

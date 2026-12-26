@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
+Latest milestone · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -325,9 +325,16 @@ The teacher's probability of the correct action stayed at 0.50 in both
 acquisition and reversal. E07 and learning sign-off remain blocked.
 
 The short delivery diagnostic confirmed conductance peaks at all four
-cue synapses in block zero. A separate warmup check also failed. The next
-development question is whether a label-independent background drive can
-bring both outputs into firing range while preserving cue sensitivity.
+cue synapses in block zero. A separate warmup check also failed. P02 tested a common background drive and moved the cue sites closer to the soma.
 
 [Design](E06.md) · [Results and limitations](results/e06/report.md) ·
 [Reproduction](REPRODUCE.md#e06)
+
+### E06-P02 · Activity screen
+
+The 2.4 nA setting recruited both outputs in all four blocks. Doubling
+warmup erased the only observed change in the difference between action
+counts. Lower amplitudes left cell 3 silent in at least one action block.
+No setting qualified. The 16 learning histories remain unstarted.
+
+[Protocol](E06-P02.md) · [Results](results/e06/p02.md) · [Counts](results/e06/p02.json)
