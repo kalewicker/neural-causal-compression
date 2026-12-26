@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E06-D03 matched arrivals](results/e06/d03.md) · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
+Latest milestone · [E06-D04 calcium transfer](results/e06/d04.md) · [E06-D03 matched arrivals](results/e06/d03.md) · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -368,3 +368,14 @@ effect in one teacher case. Its physical source remains open. No learning
 or candidate comparisons were run. E07 remains blocked.
 
 [Protocol](E06-D03.md) · [Results](results/e06/d03.md) · [Evidence](results/e06/d03.json)
+
+### E06-D04 · Reciprocal calcium transfer
+
+Copying cell 3's calcium field across histories reversed firing and
+matched the opposite spike count in all eight technical comparisons
+of the relay 1 nexus case. No voltage or gate transfer without calcium
+reversed firing. The required spatial detail remains open. No reduced
+model or learning task was tested. E07 remains blocked.
+
+[Protocol and archive failure](E06-D04.md) · [D04-B results](results/e06/d04.md) ·
+[Evidence](results/e06/d04.json)

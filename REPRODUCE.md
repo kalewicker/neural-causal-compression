@@ -385,3 +385,35 @@ comparison uses incoming excitatory edges from cells 1 and 2 followed
 by the inhibitory edge. Null first latency indicates silence. A null
 count or firing contrast means the corresponding endpoint changed
 across warmups in at least one constituent arm.
+
+## E06-D04
+
+Use `python -m unittest test_d04` for public checks of transplant scope,
+matched controls and the decision rule. For native D04-B reproduction
+use the D03 environment with its committed private relay 1 archives,
+a fresh private/E06-D04-B path and Python assertions enabled.
+
+```sh
+python d04.py voltage
+python -c 'from report_d04 import audit; print(audit(0)["advance"])'
+# Only when the preceding check returns True
+python d04.py factorial
+python report_d04.py
+git diff --exit-code -- results/e06/d04.json
+```
+
+Each stage uses one process per warmup and EI donor. The report alone
+audits existing records. Running the optional preflight
+`python d04.py smoke 0` uses 15 ms warmup and writes no records.
+The first short preflight exposed seven aliases of the soma node on
+adjacent branches. The runner indexes distinct voltage nodes. The
+original panel then failed at archive serialization. D04-B separates
+state keys from trace keys and retains the first failure separately.
+
+In the public evidence the phase is the last completed stage (0 voltage,
+1 factorial). The advance flag records whether voltage alone failed the
+reciprocal test. EI identifies the source of decision events. Outcome
+keys 1 and 0 designate recipient histories. Size entries S and V count
+the soma node and remaining voltage nodes separately. A V edit writes
+both. C and G count calcium sites and individual density gate values.
+Stable count matches require the same target count at both warmups.
