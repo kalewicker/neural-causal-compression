@@ -1,0 +1,337 @@
+{
+  "cases": {
+    "blend75-cell1": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell1"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "blend75",
+      "model": "blend75",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106261,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "blend75-cell2": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell2"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "blend75",
+      "model": "blend75",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106361,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "blend75-cell3": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell3"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "blend75",
+      "model": "blend75",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106461,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "blend75-circuit": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell1",
+        "cell2",
+        "cell3"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": "legacy-local",
+      "matrix": "blend75",
+      "model": "blend75",
+      "protocol": "p25-0",
+      "scale": 1.3,
+      "seed": 105610,
+      "split": "historical_development",
+      "target_index": 2
+    },
+    "joint19-cell1": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell1"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "joint19",
+      "model": "joint19",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106261,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "joint19-cell2": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell2"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "joint19",
+      "model": "joint19",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106361,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "joint19-cell3": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell3"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "joint19",
+      "model": "joint19",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106461,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "joint19-circuit": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell1",
+        "cell2",
+        "cell3"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": "legacy-local",
+      "matrix": "joint19",
+      "model": "joint19",
+      "protocol": "p25-0",
+      "scale": 1.3,
+      "seed": 105610,
+      "split": "historical_development",
+      "target_index": 2
+    },
+    "pop19-cell1": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell1"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "pop23",
+      "model": "pop19",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106261,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "pop19-cell2": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell2"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "pop23",
+      "model": "pop19",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106361,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "pop19-cell3": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell3"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "pop23",
+      "model": "pop19",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106461,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "pop19-circuit": {
+      "calibration": "selected19/native13",
+      "cells": [
+        "cell1",
+        "cell2",
+        "cell3"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "SharedReservoir15/1ms",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": "legacy-local",
+      "matrix": "pop23",
+      "model": "pop19",
+      "protocol": "p25-0",
+      "scale": 1.3,
+      "seed": 105610,
+      "split": "historical_development",
+      "target_index": 2
+    },
+    "reference-cell1": {
+      "calibration": "native",
+      "cells": [
+        "cell1"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "native",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "Hay L5PCbiophys3",
+      "model": "reference",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106261,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "reference-cell2": {
+      "calibration": "native",
+      "cells": [
+        "cell2"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "native",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "Hay L5PCbiophys3",
+      "model": "reference",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106361,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "reference-cell3": {
+      "calibration": "native",
+      "cells": [
+        "cell3"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "native",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": null,
+      "matrix": "Hay L5PCbiophys3",
+      "model": "reference",
+      "protocol": "p26-free",
+      "scale": null,
+      "seed": 106461,
+      "split": "historical_development",
+      "target_index": null
+    },
+    "reference-circuit": {
+      "calibration": "native",
+      "cells": [
+        "cell1",
+        "cell2",
+        "cell3"
+      ],
+      "celsius": 34,
+      "dt_ms": 0.05,
+      "feedback": "native",
+      "initialization_mV": -80,
+      "intervention": "sham",
+      "learning": "legacy-local",
+      "matrix": "Hay L5PCbiophys3",
+      "model": "reference",
+      "protocol": "p25-0",
+      "scale": 1.3,
+      "seed": 105610,
+      "split": "historical_development",
+      "target_index": 2
+    }
+  },
+  "identity": "5deb5d670f5bd3e1821fbbc110c826e036ef9646e31c8f0b0748118d69904058",
+  "inputs": {
+    "code": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "adapters.py": "94d0f9119bef9208f6aa353579f6df3b9e72e896653f144cb06f83c69013edb7",
+      "e03.py": "6be7a12bc49ea285ba588d4cf1d157a56e88a319868d1388bddb8f37ccf6b550",
+      "registry.py": "acdaa046661cf60a9277f35a8e0cb1bebc1e81514931b1fcff3e934d29fbc2b5"
+    },
+    "environment": "be4a3e12d3ea89c32fff187541353b5d3a0adba0e1677cf8152b74019371954d",
+    "inputs": "dba1bc703db672eedf5a603bda2c338df3a35982e6edb9b876705f542a094ce3",
+    "morphology_and_hoc": {
+      "hay2011/models/L5PCbiophys1.hoc": "cd405897058f49f02f39e83f44de95147dfabfc995355cdaa27f9f911dcb1204",
+      "hay2011/models/L5PCbiophys2.hoc": "225237ef1a0bb4506d9a52bccad46100ae176bcdea965fa783d6943f241db1bc",
+      "hay2011/models/L5PCbiophys3.hoc": "67b528fe8446e4d76461cd339983caabd986efc92bf023eb5ec4515a55d817cc",
+      "hay2011/models/L5PCbiophys4.hoc": "0c575c4234e7caef1d12c4fb35d981cd43b38665a7b81ba6af3f383fb2a4db66",
+      "hay2011/models/L5PCtemplate.hoc": "85b57479d246d0122cfc57830d9466151a5dbe7deae4b648fbc1308bbab1643d",
+      "hay2011/morphologies/cell1.asc": "293d0aa92af8d03dbdcc40a711ba3923522615c3a65df485906538a1de986e23",
+      "hay2011/morphologies/cell2.asc": "1cc99584949ef5adcb49299bb35d2e8d544364550db1097a0f4e50d3cb3b60f8",
+      "hay2011/morphologies/cell3.asc": "2c90dca26157e1162bab474cea84dbcde72ac646bd1656dcefccc1052aa06565"
+    }
+  }
+}

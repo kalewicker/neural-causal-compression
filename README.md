@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest result · [A3 transition map and control experiments](#e02-a3--transition-map)
+Latest result · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -207,5 +207,42 @@ arrays matched. The raw traces remain local.
 validated.** Its +0.5 ms case preserves the first spike while changing
 the second. Use +2 ms as a nearby no-count-change control. Cell 1 is
 useful for testing timing and count together. A3 supports neither a new
-sodium population nor a conclusion about learning. The next engineering
-step is E03, verifying minimal common adapters against native shams.
+sodium population nor a conclusion about learning.
+
+## E03 · Adapter verification
+
+**All 16 sham cases passed.** Each native run matched its stepped and
+fresh-process replay runs exactly on the declared outputs. The 48
+executions covered 12 single-cell and four legacy 3E/1I circuit cases.
+No executions failed or required retries. The eight overlapping E01
+shams also matched. These are engineering checks against each model's
+own native behavior.
+
+| Model | Single-cell spikes (cells 1, 2, 3) | Circuit spikes (cells 1, 2, 3) | Logged E→E arrivals | Replay boundary (ms) |
+|---|---|---|---:|---:|
+| Reference | 4, 3, 1 | 5, 5, 2 | 24 | 235 |
+| Pop19 | 4, 4, 1 | 6, 5, 1 | 24 | 235 |
+| Joint19 | 3, 3, 1 | 6, 4, 1 | 22 | 236 |
+| Blend75 | 3, 3, 1 | 5, 5, 1 | 22 | 235 |
+
+Each circuit checkpoint had two pending excitatory arrivals. Replaying
+the prefix recovered those arrivals and the complete sequence of 36
+weight updates, including subsequent bouts. The separate raw-output
+audit checked delivery times from source spikes plus delays and verified
+weight continuity. The legacy circuit uses its original local rule.
+This does not establish reward learning or transmission-level control.
+
+One metadata test initially assumed a common reservoir shape across
+morphologies. Inspection of the pinned fits corrected that assumption.
+The three reductions each use 19 electrical nodes per cell. Their
+reservoir arrays have 195, 429 and 140 scalar entries for cells 1, 2 and
+3 respectively. Cell 3 uses two time constants and seven features,
+compared with three and thirteen for cells 1 and 2. These counts cover
+only the reservoir array. E04 must also account for filters, solver
+state and circuit bookkeeping.
+
+[Protocol, support matrix and units](E03.md) · [Run receipts](results/e03/receipts.json) ·
+[Delivery and weight records](results/e03/events.json) · [Reproduction](REPRODUCE.md#e03)
+
+Next is E04, a matched-output cost benchmark. The E03 worker timings
+include setup and replay and cannot establish an efficiency ranking.

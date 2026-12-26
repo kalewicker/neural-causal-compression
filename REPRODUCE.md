@@ -132,3 +132,31 @@ lists each adjacent pair of sampled doses with an observed count change.
 A missing row means no observed change on that interval. The public
 tests reconstruct these three tables without the historical archives.
 The optional plot script requires Matplotlib.
+
+## E03
+
+Use the same environment and private A1 coarse outputs as above. The
+[protocol and implementation](E03.md) were frozen at a6eba31. Run from
+the root of a fresh reproduction checkout without an existing private/e03
+directory. The execution writes its own public manifest and receipts.
+Keep the original published evidence in a separate checkout for comparison.
+
+```sh
+python -m ncc.e03
+python audit_e03.py
+python -m unittest
+```
+
+Each case has a native worker, a stepped worker and a fresh replay
+worker. The coordinator allows two concurrent cases. A failure stops
+dependent phases for that case. Local logs, event lists and NPZs are
+under private/e03. The audit compares stored arrays directly and checks
+event timing from graph delays, weight continuity and input digests.
+It exports the circuit logs and fitted filter dimensions. The public
+tests require only NumPy. They check the evidence without simulating.
+
+For programmatic use see ncc.registry.spec and ncc.adapters.Cell or
+Circuit. Construct one configuration per process, pass the manifest
+identity, initialize, call step once per frame and observe after each
+step. Use snapshot for a replay recipe. On a fresh matching adapter call
+restore instead of initialize, then step to last and call finish.

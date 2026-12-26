@@ -1,0 +1,67 @@
+{
+  "cell1": {
+    "path": "phase26/results/shared15_fold0.npz",
+    "sha256": "65f1c79476d42c7a0a698d91586ba272c6731034e19c6972cc5844d2214a97ff",
+    "taus_ms": [
+      8.0,
+      35.0,
+      140.0
+    ],
+    "feature_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "cell2": {
+    "path": "phase26/results/shared15_fold1.npz",
+    "sha256": "8047d35e67989847173aa2b3ec76e991646c911dc59df8d8b093ad55ef288462",
+    "taus_ms": [
+      8.0,
+      35.0,
+      140.0
+    ],
+    "feature_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "cell3": {
+    "path": "phase26/results/shared15_fold2.npz",
+    "sha256": "84be3ce9f5e4f08cb43d9dec31f7ffcd57b9bef5c1b0d8c9122310f290a7b652",
+    "taus_ms": [
+      20.0,
+      140.0
+    ],
+    "feature_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+}
