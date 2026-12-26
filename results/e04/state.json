@@ -1,0 +1,748 @@
+{
+  "cases": {
+    "blend75-cell1": {
+      "buffers": {
+        "electrical_vectors": 476352
+      },
+      "cells": [
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 7,
+            "Ca_HVA": 7,
+            "Ca_LVAst": 7,
+            "Ih": 14,
+            "Im": 6,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 11,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 7,
+            "SK_effective": 5,
+            "SKv3_1": 7,
+            "pas": 19
+          },
+          "record_sites": 5,
+          "states": {
+            "bulk_ca": 7,
+            "filter_and_history": 19,
+            "gates": 96,
+            "local_ca": 5,
+            "reservoir": 195,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 1000,
+            "projection": 97584,
+            "reservoir_fit": 13184
+          }
+        }
+      ],
+      "edges": {},
+      "run_id": "f682188b7e698184b033a14d212f18d47465a1410c3769598e00920c8c7c8bfa"
+    },
+    "blend75-circuit": {
+      "buffers": {
+        "amp": 78816,
+        "caout": 78816,
+        "ch": 157632,
+        "gout": 78816,
+        "ic": 78816,
+        "ica": 78816,
+        "newvec": 683072,
+        "pp": 39408,
+        "skv": 78816,
+        "vec": 197040,
+        "y": 197040
+      },
+      "cells": [
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 7,
+            "Ca_HVA": 7,
+            "Ca_LVAst": 7,
+            "Ih": 14,
+            "Im": 6,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 11,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 7,
+            "SK_effective": 5,
+            "SKv3_1": 7,
+            "pas": 19
+          },
+          "record_sites": 5,
+          "states": {
+            "bulk_ca": 7,
+            "filter_and_history": 19,
+            "gates": 96,
+            "local_ca": 5,
+            "reservoir": 195,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 1000,
+            "projection": 97584,
+            "reservoir_fit": 13184
+          }
+        },
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 13,
+            "Ca_HVA": 13,
+            "Ca_LVAst": 13,
+            "Ih": 14,
+            "Im": 12,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 17,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 13,
+            "SK_effective": 11,
+            "SKv3_1": 13,
+            "pas": 19
+          },
+          "record_sites": 11,
+          "states": {
+            "bulk_ca": 13,
+            "filter_and_history": 31,
+            "gates": 156,
+            "local_ca": 11,
+            "reservoir": 429,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 4840,
+            "projection": 108680,
+            "reservoir_fit": 13184
+          }
+        },
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 12,
+            "Ca_HVA": 12,
+            "Ca_LVAst": 12,
+            "Ih": 14,
+            "Im": 11,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 16,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 12,
+            "SK_effective": 10,
+            "SKv3_1": 12,
+            "pas": 19
+          },
+          "record_sites": 10,
+          "states": {
+            "bulk_ca": 12,
+            "filter_and_history": 29,
+            "gates": 146,
+            "local_ca": 10,
+            "reservoir": 140,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 4000,
+            "projection": 134824,
+            "reservoir_fit": 5080
+          }
+        }
+      ],
+      "edges": {
+        "excitatory": 6,
+        "inhibitory": 3,
+        "input_events": 206,
+        "learned_weights": 6,
+        "peak_logical_recurrent": 7,
+        "peak_python_pending": 3,
+        "pending_slots": 821,
+        "pretrace": 6,
+        "rest": 12,
+        "stored_deliveries": 22,
+        "to_inhibitor": 3
+      },
+      "run_id": "2deba379abbe069a45e0e8b95c875f737798b994ed00ea9fd8ce6c82c0b07882"
+    },
+    "joint19-cell1": {
+      "buffers": {
+        "electrical_vectors": 476352
+      },
+      "cells": [
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 7,
+            "Ca_HVA": 7,
+            "Ca_LVAst": 7,
+            "Ih": 14,
+            "Im": 6,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 11,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 7,
+            "SK_effective": 5,
+            "SKv3_1": 7,
+            "pas": 19
+          },
+          "record_sites": 5,
+          "states": {
+            "bulk_ca": 7,
+            "filter_and_history": 19,
+            "gates": 96,
+            "local_ca": 5,
+            "reservoir": 195,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 1000,
+            "projection": 97584,
+            "reservoir_fit": 13184
+          }
+        }
+      ],
+      "edges": {},
+      "run_id": "84b9083e5360c92a39900e76c196fbc3dadfb0108a268d0fcee5363a1c478aea"
+    },
+    "joint19-circuit": {
+      "buffers": {
+        "amp": 78816,
+        "caout": 78816,
+        "ch": 157632,
+        "gout": 78816,
+        "ic": 78816,
+        "ica": 78816,
+        "newvec": 683072,
+        "pp": 39408,
+        "skv": 78816,
+        "vec": 197040,
+        "y": 197040
+      },
+      "cells": [
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 7,
+            "Ca_HVA": 7,
+            "Ca_LVAst": 7,
+            "Ih": 14,
+            "Im": 6,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 11,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 7,
+            "SK_effective": 5,
+            "SKv3_1": 7,
+            "pas": 19
+          },
+          "record_sites": 5,
+          "states": {
+            "bulk_ca": 7,
+            "filter_and_history": 19,
+            "gates": 96,
+            "local_ca": 5,
+            "reservoir": 195,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 1000,
+            "projection": 97584,
+            "reservoir_fit": 13184
+          }
+        },
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 13,
+            "Ca_HVA": 13,
+            "Ca_LVAst": 13,
+            "Ih": 14,
+            "Im": 12,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 17,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 13,
+            "SK_effective": 11,
+            "SKv3_1": 13,
+            "pas": 19
+          },
+          "record_sites": 11,
+          "states": {
+            "bulk_ca": 13,
+            "filter_and_history": 31,
+            "gates": 156,
+            "local_ca": 11,
+            "reservoir": 429,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 4840,
+            "projection": 108680,
+            "reservoir_fit": 13184
+          }
+        },
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 12,
+            "Ca_HVA": 12,
+            "Ca_LVAst": 12,
+            "Ih": 14,
+            "Im": 11,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 16,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 12,
+            "SK_effective": 10,
+            "SKv3_1": 12,
+            "pas": 19
+          },
+          "record_sites": 10,
+          "states": {
+            "bulk_ca": 12,
+            "filter_and_history": 29,
+            "gates": 146,
+            "local_ca": 10,
+            "reservoir": 140,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 4000,
+            "projection": 134824,
+            "reservoir_fit": 5080
+          }
+        }
+      ],
+      "edges": {
+        "excitatory": 6,
+        "inhibitory": 3,
+        "input_events": 206,
+        "learned_weights": 6,
+        "peak_logical_recurrent": 7,
+        "peak_python_pending": 4,
+        "pending_slots": 821,
+        "pretrace": 6,
+        "rest": 12,
+        "stored_deliveries": 22,
+        "to_inhibitor": 3
+      },
+      "run_id": "b53e8f74c6f9ebbcae45d00161783b232adad0353273bc82d940fd1326d57fc5"
+    },
+    "pop19-cell1": {
+      "buffers": {
+        "electrical_vectors": 476352
+      },
+      "cells": [
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 7,
+            "Ca_HVA": 7,
+            "Ca_LVAst": 7,
+            "Ih": 14,
+            "Im": 6,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 11,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 7,
+            "SK_effective": 5,
+            "SKv3_1": 7,
+            "pas": 19
+          },
+          "record_sites": 5,
+          "states": {
+            "bulk_ca": 7,
+            "filter_and_history": 19,
+            "gates": 96,
+            "local_ca": 5,
+            "reservoir": 195,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 1000,
+            "projection": 97584,
+            "reservoir_fit": 13184
+          }
+        }
+      ],
+      "edges": {},
+      "run_id": "65fb2c65900e897ee8ff1b8388d374b4c344f99eba46647024ad33d23e0b78fd"
+    },
+    "pop19-circuit": {
+      "buffers": {
+        "amp": 78816,
+        "caout": 78816,
+        "ch": 157632,
+        "gout": 78816,
+        "ic": 78816,
+        "ica": 78816,
+        "newvec": 683072,
+        "pp": 39408,
+        "skv": 78816,
+        "vec": 197040,
+        "y": 197040
+      },
+      "cells": [
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 7,
+            "Ca_HVA": 7,
+            "Ca_LVAst": 7,
+            "Ih": 14,
+            "Im": 6,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 11,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 7,
+            "SK_effective": 5,
+            "SKv3_1": 7,
+            "pas": 19
+          },
+          "record_sites": 5,
+          "states": {
+            "bulk_ca": 7,
+            "filter_and_history": 19,
+            "gates": 96,
+            "local_ca": 5,
+            "reservoir": 195,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 1000,
+            "projection": 97584,
+            "reservoir_fit": 13184
+          }
+        },
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 13,
+            "Ca_HVA": 13,
+            "Ca_LVAst": 13,
+            "Ih": 14,
+            "Im": 12,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 17,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 13,
+            "SK_effective": 11,
+            "SKv3_1": 13,
+            "pas": 19
+          },
+          "record_sites": 11,
+          "states": {
+            "bulk_ca": 13,
+            "filter_and_history": 31,
+            "gates": 156,
+            "local_ca": 11,
+            "reservoir": 429,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 4840,
+            "projection": 108680,
+            "reservoir_fit": 13184
+          }
+        },
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 12,
+            "Ca_HVA": 12,
+            "Ca_LVAst": 12,
+            "Ih": 14,
+            "Im": 11,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 16,
+            "Nap_Et2": 1,
+            "Plateau_eff": 1,
+            "SK_E2": 12,
+            "SK_effective": 10,
+            "SKv3_1": 12,
+            "pas": 19
+          },
+          "record_sites": 10,
+          "states": {
+            "bulk_ca": 12,
+            "filter_and_history": 29,
+            "gates": 146,
+            "local_ca": 10,
+            "reservoir": 140,
+            "voltage": 19
+          },
+          "static_bytes": {
+            "C": 2888,
+            "G": 2888,
+            "pool": 4000,
+            "projection": 134824,
+            "reservoir_fit": 5080
+          }
+        }
+      ],
+      "edges": {
+        "excitatory": 6,
+        "inhibitory": 3,
+        "input_events": 206,
+        "learned_weights": 6,
+        "peak_logical_recurrent": 7,
+        "peak_python_pending": 3,
+        "pending_slots": 821,
+        "pretrace": 6,
+        "rest": 12,
+        "stored_deliveries": 24,
+        "to_inhibitor": 3
+      },
+      "run_id": "64eab22bc2b4d68f7353c886940f6c3bdd7f27cdc215119ae07f38d5bc27e975"
+    },
+    "reference-cell1": {
+      "buffers": {
+        "electrical_vectors": 476352
+      },
+      "cells": [
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 378,
+            "Ca_HVA": 378,
+            "Ca_LVAst": 378,
+            "Ih": 640,
+            "Im": 377,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 378,
+            "Nap_Et2": 1,
+            "SK_E2": 378,
+            "SKv3_1": 378,
+            "pas": 642
+          },
+          "record_sites": 377,
+          "states": {
+            "bulk_ca": 378,
+            "filter_and_history": 0,
+            "gates": 4047,
+            "local_ca": 0,
+            "reservoir": 0,
+            "voltage": 642
+          },
+          "static_bytes": {}
+        }
+      ],
+      "edges": {},
+      "run_id": "b2e99b7cf61f06ea67272dbea4cf0a330c4caacb50dfcfb7d8ca4cc804f7d1bb"
+    },
+    "reference-circuit": {
+      "buffers": {
+        "amp": 78816,
+        "caout": 78816,
+        "ch": 157632,
+        "gout": 78816,
+        "ic": 78816,
+        "ica": 78816,
+        "newvec": 0,
+        "pp": 39408,
+        "skv": 78816,
+        "vec": 197040,
+        "y": 197040
+      },
+      "cells": [
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 378,
+            "Ca_HVA": 378,
+            "Ca_LVAst": 378,
+            "Ih": 640,
+            "Im": 377,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 378,
+            "Nap_Et2": 1,
+            "SK_E2": 378,
+            "SKv3_1": 378,
+            "pas": 642
+          },
+          "record_sites": 377,
+          "states": {
+            "bulk_ca": 378,
+            "filter_and_history": 0,
+            "gates": 4047,
+            "local_ca": 0,
+            "reservoir": 0,
+            "voltage": 642
+          },
+          "static_bytes": {}
+        },
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 440,
+            "Ca_HVA": 440,
+            "Ca_LVAst": 440,
+            "Ih": 713,
+            "Im": 439,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 440,
+            "Nap_Et2": 1,
+            "SK_E2": 440,
+            "SKv3_1": 440,
+            "pas": 715
+          },
+          "record_sites": 439,
+          "states": {
+            "bulk_ca": 440,
+            "filter_and_history": 0,
+            "gates": 4678,
+            "local_ca": 0,
+            "reservoir": 0,
+            "voltage": 715
+          },
+          "static_bytes": {}
+        },
+        {
+          "input_synapses": 5,
+          "mechanisms": {
+            "CaDynamics_E2": 574,
+            "Ca_HVA": 574,
+            "Ca_LVAst": 574,
+            "Ih": 885,
+            "Im": 573,
+            "K_Pst": 1,
+            "K_Tst": 1,
+            "NaTa_t": 574,
+            "Nap_Et2": 1,
+            "SK_E2": 574,
+            "SKv3_1": 574,
+            "pas": 887
+          },
+          "record_sites": 573,
+          "states": {
+            "bulk_ca": 574,
+            "filter_and_history": 0,
+            "gates": 6056,
+            "local_ca": 0,
+            "reservoir": 0,
+            "voltage": 887
+          },
+          "static_bytes": {}
+        }
+      ],
+      "edges": {
+        "excitatory": 6,
+        "inhibitory": 3,
+        "input_events": 206,
+        "learned_weights": 6,
+        "peak_logical_recurrent": 8,
+        "peak_python_pending": 4,
+        "pending_slots": 821,
+        "pretrace": 6,
+        "rest": 12,
+        "stored_deliveries": 24,
+        "to_inhibitor": 3
+      },
+      "run_id": "fdc1b67a597b7c35818b581cbc5eb34bace2545df822a74b4cc0991625f3fd9d"
+    }
+  },
+  "mechanisms": {
+    "CaDynamics_E2": [
+      "cai"
+    ],
+    "Ca_HVA": [
+      "m",
+      "h"
+    ],
+    "Ca_LVAst": [
+      "m",
+      "h"
+    ],
+    "Ih": [
+      "m"
+    ],
+    "Im": [
+      "m"
+    ],
+    "K_Pst": [
+      "m",
+      "h"
+    ],
+    "K_Tst": [
+      "m",
+      "h"
+    ],
+    "NaTa18": [
+      "m",
+      "h"
+    ],
+    "NaTa_t": [
+      "m",
+      "h"
+    ],
+    "NaTs2_t": [
+      "m",
+      "h"
+    ],
+    "Nap_Et2": [
+      "m",
+      "h"
+    ],
+    "Plateau_eff": [
+      "p"
+    ],
+    "SK_E2": [
+      "z"
+    ],
+    "SK_effective": [
+      "z"
+    ],
+    "SKv3_1": [
+      "m"
+    ],
+    "pas": []
+  }
+}

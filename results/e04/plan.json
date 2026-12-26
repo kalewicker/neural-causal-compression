@@ -1,0 +1,2030 @@
+{
+ "script": "687b1a78dd5872a482eb9cda07e304e48211cc827f92a7d1518cd0a3e89e2655",
+ "receipts": "23bad89945e3520ffb95585cc5afcc5bbc001bd278fee68c5cd19582ca73807c",
+ "start_utc": "2026-12-26T10:33:34Z",
+ "host": {
+  "power": "Now drawing from 'AC Power'",
+  "low_power": [
+   "lowpowermode         0"
+  ],
+  "free_percent": 66
+ },
+ "jobs": [
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 1,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 2,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 0,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 1,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 2,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 3,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 4,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "circuit",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "reference",
+   "fixture": "cell1",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "blend75",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "cell1",
+   "mode": "diagnostic"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "joint19",
+   "fixture": "circuit",
+   "mode": "lean"
+  },
+  {
+   "workers": 4,
+   "rep": 5,
+   "model": "pop19",
+   "fixture": "circuit",
+   "mode": "lean"
+  }
+ ]
+}

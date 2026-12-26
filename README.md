@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest result · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
+Latest result · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -244,5 +244,58 @@ state and circuit bookkeeping.
 [Protocol, support matrix and units](E03.md) · [Run receipts](results/e03/receipts.json) ·
 [Delivery and weight records](results/e03/events.json) · [Reproduction](REPRODUCE.md#e03)
 
-Next is E04, a matched-output cost benchmark. The E03 worker timings
-include setup and replay and cannot establish an efficiency ranking.
+## E04 · Matched CPU costs
+
+**All three reductions exceeded the provisional 2× speed target on the
+legacy 3E/1I circuit. None reached it on the 248 ms single-cell episode.**
+These are fresh-process, end-to-end medians on an M1 Pro. The reference
+and each candidate emitted the same fields within a fixture and mode.
+Every worker matched its own E03 baseline on the requested fields.
+
+| Model | Cell 1 lean | Cell 1 diagnostic | Circuit lean | Circuit diagnostic |
+|---|---:|---:|---:|---:|
+| Reference | 7.58 | 7.60 | 12.33 | 12.37 |
+| Pop19 | 4.61 | 4.70 | 2.24 | 2.26 |
+| Joint19 | 4.67 | 4.67 | 2.27 | 2.27 |
+| Blend75 | 4.64 | 4.71 | 2.27 | 2.26 |
+
+Units are wall seconds per simulated second. Lower is faster.
+
+![End-to-end costs by fixture and output](results/e04/cost.png)
+
+* **Latency.** Process overhead, including imports, cost about 1.04 s
+  per trial. The reduced cell loops took about 0.07 s. For the circuit,
+  NEURON advance fell from roughly 7.8 s to 0.43 s per episode while other
+  loop work rose from about 0.09 s to 0.24 s. Test process reuse with
+  state-isolation checks before optimizing short runs. Lean circuit output
+  retained internal history buffers, so smaller payloads saved little time.
+* **Throughput.** Two workers delivered 1.92–1.97× and four delivered
+  3.67–3.86× the one-worker rate. Use four workers for independent jobs
+  of these sizes on this machine. At the observed medians, 100 episodes
+  of each of the 16 configurations would take about 70 minutes serially
+  or 19 minutes at four workers. These are projections for a fixed mix.
+* **State.** The three excitatory cells had 18,417 listed voltage,
+  gate and chemical scalars in the reference and 1,356 in each reduction.
+  The reduced circuit retained 683,072 additional bytes of recorder
+  vectors for reservoir inputs. A smaller dynamical state did not produce
+  a proportional reduction in observed process memory.
+* **Resources.** The 16 GiB host stayed on AC power with low power mode
+  off. The largest individual worker RSS was 187.7 MiB. This does not
+  establish a 50% memory saving at matched throughput. Historical fitting
+  overhead is unknown. Circuit savings of 8.25–8.29 s per run alone
+  cannot establish how many repetitions repay fitting costs.
+* **Coverage.** 288 batches took 781.7 s including system checks and
+  orchestration. All 112 warmup and 560 timed executions passed with
+  no retries. The separate inventory initially mishandled the shared
+  calcium concentration and the absent reference reservoir recorder.
+  The corrected inventory counts intracellular calcium once per
+  CaDynamics_E2 site and zero bytes for absent recorder vectors.
+  No timed runs were replaced.
+
+[Protocol](E04.md) · [Full cost, state and throughput report](results/e04/report.md) ·
+[Batch receipts](results/e04/batches.jsonl) · [Reproduction](REPRODUCE.md#e04)
+
+The models are close in cost here. These timings do not resolve E02's
+causal discrepancies or establish reward learning. E05 is next for
+locking the mechanical panel and split generator. The learning protocol
+remains open until the teacher-only pilot.

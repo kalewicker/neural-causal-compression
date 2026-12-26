@@ -160,3 +160,79 @@ Circuit. Construct one configuration per process, pass the manifest
 identity, initialize, call step once per frame and observe after each
 step. Use snapshot for a replay recipe. On a fresh matching adapter call
 restore instead of initialize, then step to last and call finish.
+
+## E04
+
+The timing protocol and driver were frozen at c465785. The original
+benchmark used a 16 GiB Apple M1 Pro (MacBookPro18,3, eight logical CPUs),
+the E03 build and a fresh interpreter per trajectory. See the
+[protocol](E04.md) for the schedule and acceptance rules. Use an isolated
+replication checkout on macOS with Python 3.12, the historical packages,
+E03 inputs and receipts. Keep the published measurements elsewhere.
+The driver creates private/e04 and refuses to mix runs. It verifies the
+E03 source, build, fitted inputs, identity and output fields. A different
+build needs its own E03 baseline. The benchmark can take several minutes.
+Keep other work off the machine while timing. No simultaneous benchmarks.
+
+```sh
+mkdir -p results/e04
+python -m unittest test_e04.Protocol
+python bench_e04.py
+python analyze_e04.py
+python state_e04.py
+python report_e04.py
+python plot_e04.py
+python -m unittest
+```
+
+The inventory uses its own private/e04-inventory-v3 directory. It runs
+after timing and inspects live E03 objects. Each inventory case must
+reproduce all E03 diagnostic fields. The chart requires Matplotlib.
+The public tests verify the archived schedule, E03 field fingerprints,
+timing arithmetic, state counts and derived tables without launching
+the simulator. The committed plan and batches contain local clock
+measurements. Do not compare individual timings for exact equality
+between machines.
+
+### Reading the E04 tables
+
+Each row in batches.jsonl represents a barrier between homogeneous
+batches. The parent starts all children then collects all results.
+The elapsed field is cumulative time since plan creation. batch_s covers
+process launch through exit, excluding the parent's power and pressure
+checks, progress logs and receipt writes. A repetition number of zero
+means warmup. Each timed row contributes one observation to the batch
+distribution regardless of the number of children. Median rates and
+quartiles are computed on individual batch rates. Quantiles use inclusive
+linear interpolation, the second and fourth ordered data points for n=5.
+
+In serial.csv the first three cost columns are wall seconds per simulated
+second. Column names ending in _s after target_2x are seconds per episode.
+Components are marginal medians and need not add to the median total.
+outside_worker_s includes interpreter startup, imports, preflight and
+teardown. setup_s includes the resolved input schedule and fingerprint,
+model construction, initialization and work before the first solver call.
+advance_s includes event delivery, integration and native recording.
+other_loop_s includes chemistry, learning, Python control, NumPy and
+stepped observation. recording_s covers final collection including
+the cell diagnostic clamp check. evaluation_s covers field checks,
+fingerprints and output sizing. Peak RSS is the process high-water mark
+sampled after evaluation (macOS bytes converted to MiB), including the
+runtime and imported libraries. For multiple workers it is the largest
+individual mark, not simultaneous system usage.
+
+trace_bytes sums the uncompressed output arrays. event_bytes counts
+compact JSON for nonarrays. Lean cell spike vectors are arrays. The legacy
+circuit returns lists of spikes and weight records. Diagnostic cells
+include mass, double precision soma and spikes, and single precision
+six-port voltages. Diagnostic circuits include the four single precision
+E03 history arrays and the remaining E03 logs. Internal solver vectors
+and fitted files are separate from this delivered payload.
+
+The driver sets OMP, OpenBLAS, MKL, Accelerate and NumExpr thread limits
+to one before importing NumPy. Each execution reported one NEURON
+thread. The library inspector returned no additional numerical pools
+on this host, so library threading is configuration evidence only.
+The two initial untimed inventory attempts stopped at the shared calcium
+and absent recorder checks respectively. The final v3 inventory validates
+the shared ion and recorder mapping before exporting all eight cases.
