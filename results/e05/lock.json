@@ -1,0 +1,31 @@
+{
+ "commitment": "c2464f1834031ebb50caa0d6eb3c234813a4fae096ebe71be90d16335cfbf589",
+ "learning": "unlocked",
+ "outcomes": 0,
+ "parent_hashes": {
+  "E05.md": "b6585dddf0ffa61079aebad889831d0d2158c3c685f24400b3f805b627be4cfd",
+  "PLAN.md": "431a048de49c64ac4377468c975fd26237addb436155efa7386f20494c2854db",
+  "convergence.json": "7be8bed21123e1ce6b065ae2890d10cae7f63dfcac59afe7d692221c64a49980",
+  "e05/design.py": "3ec8a4e97af7d14d4f144d4773a22264750d045a8a95c1a8d2eb2109f3e35362",
+  "e05/gate.py": "bd36560cf224923ec577e8c6c4b28146b4ae5d58b4500a628628f957f83cd480",
+  "e05/lock.py": "af986d9994b2ffb939181298f66db66e91027cd1b357353dbf1adc92fb316fdf",
+  "e05/panel.json": "e6cb187f4238707f9995751f0349deea8a02d88b94e30befadccbcfcb11a8b9e",
+  "environment.json": "be4a3e12d3ea89c32fff187541353b5d3a0adba0e1677cf8152b74019371954d",
+  "extra-reference-c1-dt0.0125-sham.json": "0e4617eb1d79af7a1a5cdd00b7e020e006e2a9ae4994fdad566a06c977ce405b",
+  "ncc/registry.py": "acdaa046661cf60a9277f35a8e0cb1bebc1e81514931b1fcff3e934d29fbc2b5",
+  "results/a3/drives.json": "351fb90ceb43bae2477b7f43071963782b1b94f485dd5f8c5a13080f14e3a202",
+  "results/e03/manifest.json": "2d51a1121f5e3c2e56bb01b525344bdb3931a6bc2a57ef27bcb167a7d972be32",
+  "results/e04/serial.csv": "3776d5f21d286113b7602274fbf974199798edbd0ce5a40af7d3046908b57eaf",
+  "results/e05/historical.json": "8f08f73f232b0bb431f9a1f69ae582bd87981410d13a3899e78774e6b184588e",
+  "results/e05/manifest.json": "6189c197396ca3464ba9ef998326b1830738fe5e46e6680ba451df9f3c17dd20"
+ },
+ "private_hashes": {
+  "confirmation.json": "25edaf611e533b0887c3605f3b2afd010c350efa39361b18c221f3f9c01640cd",
+  "keys.json": "4c50fa7dad2536098ac97fcb16ec8b8fc0ffdc4c819f58083f915619dfdfb6cf",
+  "pilot.json": "e5c3fb979164534de3c8a8335fc3a44c7a9dfd0da2364a8e7adb693c746004fb",
+  "selection.json": "36d8e00d2efcf09a6dc5955b41ee4a0a30a48776fe8f7bdd7167847ab1ecbcdf",
+  "transfer.json": "b2774009c88f9fff7404ba5a0b447874e441a9a69d0ddf99cba5df3d2c31669d"
+ },
+ "status": "reserved_no_simulation",
+ "version": "E05-M01"
+}

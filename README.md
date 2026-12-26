@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest result · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
+Latest milestone · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -296,6 +296,26 @@ Units are wall seconds per simulated second. Lower is faster.
 [Batch receipts](results/e04/batches.jsonl) · [Reproduction](REPRODUCE.md#e04)
 
 The models are close in cost here. These timings do not resolve E02's
-causal discrepancies or establish reward learning. E05 is next for
-locking the mechanical panel and split generator. The learning protocol
-remains open until the teacher-only pilot.
+causal discrepancies or establish reward learning.
+
+## E05 · Mechanical panel
+
+**None of the three existing reductions qualifies for mechanical confirmation.**
+On the historical 134 ms full g1 block, the reference spike count rose
+from 4 to 5 in cell 1 and from 1 to 2 in cell 3. Each reduction predicted
+zero change in both cells. This leaves learning utility open.
+
+E05-M01 reserves 120 fresh input histories across the two cells. Each
+cell has 4 pilot, 8 selection, 40 confirmation and 8 exploratory transfer
+histories. Transfer varies relative timing across input ports. No fresh
+simulations have run. The 1,920 scheduled and 960 conditional slots need
+a validated intervention adapter and a separate execution lock.
+
+For confirmation, each cell needs at least 29 nonzero teacher responses
+with zero count-change errors under the 40-history budget. A false change
+on any teacher-null history fails the gate. Late g1 and apical SK effects
+are secondary checks. E06 next checks legacy plasticity and pilots the
+choice task with the teacher alone before learning sign-off.
+
+[Protocol](E05.md) · [Historical contrasts](results/e05/historical.json) ·
+[Public assignments](results/e05/manifest.json) · [Lock](results/e05/lock.json)

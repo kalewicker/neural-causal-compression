@@ -1,0 +1,665 @@
+{
+ "blend75": {
+  "anchor_pass": false,
+  "rows": [
+   {
+    "arm": "primary",
+    "cell": 1,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": -1,
+     "candidate": 0,
+     "disagree": true,
+     "gap": -1,
+     "informative": true,
+     "raw": [
+      4,
+      5,
+      3,
+      3
+     ],
+     "teacher": 1
+    },
+    "parents": [
+     "reference-c1-dt0.0125-134-1.0-cond",
+     "blend75-c1-dt0.0125-134-1.0-cond"
+    ]
+   },
+   {
+    "arm": "late",
+    "cell": 1,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": -1,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      4,
+      4,
+      3,
+      3
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c1-dt0.0125-159-1.0-cond",
+     "blend75-c1-dt0.0125-159-1.0-cond"
+    ]
+   },
+   {
+    "arm": "half",
+    "cell": 1,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": -1,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      4,
+      4,
+      3,
+      3
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c1-dt0.0125-134-0.5-cond",
+     "blend75-c1-dt0.0125-134-0.5-cond"
+    ]
+   },
+   {
+    "arm": "primary",
+    "cell": 3,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": true,
+     "gap": -1,
+     "informative": true,
+     "raw": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "teacher": 1
+    },
+    "parents": [
+     "reference-c3-dt0.0125-134-1.0-cond",
+     "blend75-c3-dt0.0125-134-1.0-cond"
+    ]
+   },
+   {
+    "arm": "late",
+    "cell": 3,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c3-dt0.0125-159-1.0-cond",
+     "blend75-c3-dt0.0125-159-1.0-cond"
+    ]
+   },
+   {
+    "arm": "half",
+    "cell": 3,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c3-dt0.0125-134-0.5-cond",
+     "blend75-c3-dt0.0125-134-0.5-cond"
+    ]
+   }
+  ]
+ },
+ "joint19": {
+  "anchor_pass": false,
+  "rows": [
+   {
+    "arm": "primary",
+    "cell": 1,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": -1,
+     "candidate": 0,
+     "disagree": true,
+     "gap": -1,
+     "informative": true,
+     "raw": [
+      4,
+      5,
+      3,
+      3
+     ],
+     "teacher": 1
+    },
+    "parents": [
+     "reference-c1-dt0.0125-134-1.0-cond",
+     "joint19-c1-dt0.0125-134-1.0-cond"
+    ]
+   },
+   {
+    "arm": "late",
+    "cell": 1,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": -1,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      4,
+      4,
+      3,
+      3
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c1-dt0.0125-159-1.0-cond",
+     "joint19-c1-dt0.0125-159-1.0-cond"
+    ]
+   },
+   {
+    "arm": "half",
+    "cell": 1,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": -1,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      4,
+      4,
+      3,
+      3
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c1-dt0.0125-134-0.5-cond",
+     "joint19-c1-dt0.0125-134-0.5-cond"
+    ]
+   },
+   {
+    "arm": "primary",
+    "cell": 3,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": true,
+     "gap": -1,
+     "informative": true,
+     "raw": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "teacher": 1
+    },
+    "parents": [
+     "reference-c3-dt0.0125-134-1.0-cond",
+     "joint19-c3-dt0.0125-134-1.0-cond"
+    ]
+   },
+   {
+    "arm": "late",
+    "cell": 3,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c3-dt0.0125-159-1.0-cond",
+     "joint19-c3-dt0.0125-159-1.0-cond"
+    ]
+   },
+   {
+    "arm": "half",
+    "cell": 3,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c3-dt0.0125-134-0.5-cond",
+     "joint19-c3-dt0.0125-134-0.5-cond"
+    ]
+   }
+  ]
+ },
+ "pop19": {
+  "anchor_pass": false,
+  "rows": [
+   {
+    "arm": "primary",
+    "cell": 1,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": true,
+     "gap": -1,
+     "informative": true,
+     "raw": [
+      4,
+      5,
+      4,
+      4
+     ],
+     "teacher": 1
+    },
+    "parents": [
+     "reference-c1-dt0.0125-134-1.0-cond",
+     "pop19-c1-dt0.0125-134-1.0-cond"
+    ]
+   },
+   {
+    "arm": "late",
+    "cell": 1,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c1-dt0.0125-159-1.0-cond",
+     "pop19-c1-dt0.0125-159-1.0-cond"
+    ]
+   },
+   {
+    "arm": "half",
+    "cell": 1,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c1-dt0.0125-134-0.5-cond",
+     "pop19-c1-dt0.0125-134-0.5-cond"
+    ]
+   },
+   {
+    "arm": "primary",
+    "cell": 3,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": true,
+     "gap": -1,
+     "informative": true,
+     "raw": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "teacher": 1
+    },
+    "parents": [
+     "reference-c3-dt0.0125-134-1.0-cond",
+     "pop19-c3-dt0.0125-134-1.0-cond"
+    ]
+   },
+   {
+    "arm": "late",
+    "cell": 3,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c3-dt0.0125-159-1.0-cond",
+     "pop19-c3-dt0.0125-159-1.0-cond"
+    ]
+   },
+   {
+    "arm": "half",
+    "cell": 3,
+    "delayed": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "teacher": 0
+    },
+    "initial": {
+     "baseline": 0,
+     "candidate": 0,
+     "disagree": false,
+     "gap": 0,
+     "informative": false,
+     "raw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "teacher": 0
+    },
+    "parents": [
+     "reference-c3-dt0.0125-134-0.5-cond",
+     "pop19-c3-dt0.0125-134-0.5-cond"
+    ]
+   }
+  ]
+ }
+}

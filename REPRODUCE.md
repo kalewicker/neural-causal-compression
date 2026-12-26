@@ -236,3 +236,24 @@ on this host, so library threading is configuration evidence only.
 The two initial untimed inventory attempts stopped at the shared calcium
 and absent recorder checks respectively. The final v3 inventory validates
 the shared ion and recorder mapping before exporting all eight cases.
+
+## E05
+
+From the repository root, use the project Python environment.
+
+```sh
+python -m e05.lock verify
+python -m unittest test_e05
+```
+
+The public audit checks the lock and its file hashes. Tests reconstruct
+the historical contrasts, check slot ownership and exercise the generator
+and decision rule on synthetic inputs. Use this revision for verification
+if any bound files change later.
+
+Only the originating workspace can run `python -m e05.lock audit-private`.
+This checks the private inventory and replays the assignments and schedules
+in memory without launching simulations. Preserve the ignored, read-only
+files in `private/E05-M01/`. Public commitments cannot reconstruct the
+draws. Local custody provides no independent blinding. Never repeat
+`reserve` for M01. Revisions require a fresh identifier and reservation.
