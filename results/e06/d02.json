@@ -1,0 +1,1584 @@
+{
+  "version": "E06-D02",
+  "parent": "d6ad486eadf6fe80abd7771bb90a584732399a34fff02cef2fe26fa5db368937",
+  "ports": [
+    0,
+    2,
+    3
+  ],
+  "panels": {
+    "relay1": {
+      "nA": 2.4,
+      "runs": [
+        {
+          "warm_ms": 1200,
+          "conditioning": {
+            "1": {
+              "counts": [
+                0,
+                3,
+                1
+              ],
+              "onset": "537f84a92abc4dc102f1ac41a4871fb7681a3dc016aeab75ced04606c8016957"
+            },
+            "0": {
+              "counts": [
+                0,
+                3,
+                0
+              ],
+              "onset": "5406a2783eafc155091370a6fe216a1b5b2e811be364759b0f09d6db3f5e9723"
+            }
+          },
+          "arms": {
+            "11": [
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.65,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  1
+                ],
+                "first_ms": [
+                  null,
+                  12.5,
+                  40.95
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.15,
+                  null
+                ]
+              }
+            ],
+            "10": [
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.65,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  12.5,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.15,
+                  null
+                ]
+              }
+            ],
+            "01": [
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.65,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  1
+                ],
+                "first_ms": [
+                  null,
+                  12.5,
+                  40.5
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  2
+                ],
+                "first_ms": [
+                  null,
+                  13.15,
+                  41.1
+                ]
+              }
+            ],
+            "00": [
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.65,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  12.5,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.15,
+                  null
+                ]
+              }
+            ]
+          },
+          "max_error_uS": 1.853118353212224e-15
+        },
+        {
+          "warm_ms": 2400,
+          "conditioning": {
+            "1": {
+              "counts": [
+                0,
+                3,
+                1
+              ],
+              "onset": "fed6159fb0af1b7b78f0ed83b71462eaa2a3e6beaebaef6ff7d42ebeb85bc5a3"
+            },
+            "0": {
+              "counts": [
+                0,
+                3,
+                0
+              ],
+              "onset": "a9083cd9c7c981c8383ec90587603896522dfe017443a513bad6e28fa16004ee"
+            }
+          },
+          "arms": {
+            "11": [
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.7,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  1
+                ],
+                "first_ms": [
+                  null,
+                  12.55,
+                  41.0
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.2,
+                  null
+                ]
+              }
+            ],
+            "10": [
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.7,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  12.55,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.2,
+                  null
+                ]
+              }
+            ],
+            "01": [
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.7,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  1
+                ],
+                "first_ms": [
+                  null,
+                  12.55,
+                  40.5
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  1
+                ],
+                "first_ms": [
+                  null,
+                  13.2,
+                  41.15
+                ]
+              }
+            ],
+            "00": [
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.7,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  12.55,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  0,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  null,
+                  13.2,
+                  null
+                ]
+              }
+            ]
+          },
+          "max_error_uS": 1.8518173106052416e-15
+        }
+      ],
+      "summary": {
+        "action_cells": [
+          2,
+          3
+        ],
+        "outcomes": [
+          {
+            "port": 0,
+            "cells": [
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 2,
+                  "10": 2,
+                  "01": 2,
+                  "11": 2
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              }
+            ]
+          },
+          {
+            "port": 2,
+            "cells": [
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 2,
+                  "10": 2,
+                  "01": 2,
+                  "11": 2
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 1,
+                  "11": 1
+                },
+                "classification": "decision sufficient",
+                "effects": {
+                  "history": 0,
+                  "decision": 1,
+                  "history_given_decision": 0,
+                  "decision_given_history": 1,
+                  "interaction": 0
+                }
+              }
+            ]
+          },
+          {
+            "port": 3,
+            "cells": [
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 2,
+                  "10": 2,
+                  "01": 2,
+                  "11": 2
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              null
+            ]
+          }
+        ],
+        "action_contrast": null
+      }
+    },
+    "relay2": {
+      "nA": 2.4,
+      "runs": [
+        {
+          "warm_ms": 1200,
+          "conditioning": {
+            "1": {
+              "counts": [
+                2,
+                0,
+                0
+              ],
+              "onset": "90914fa0f052636b7a791d3edefe8e258ed368e0700e5d524d144a3eaedf7dcf"
+            },
+            "0": {
+              "counts": [
+                2,
+                0,
+                0
+              ],
+              "onset": "7d04c16d0909a3cefe919f4a27b5f29bfbba765f4bee79dba30f2109f251798a"
+            }
+          },
+          "arms": {
+            "11": [
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.45,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  1
+                ],
+                "first_ms": [
+                  11.75,
+                  null,
+                  40.75
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  2
+                ],
+                "first_ms": [
+                  12.2,
+                  null,
+                  41.55
+                ]
+              }
+            ],
+            "10": [
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.45,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  11.75,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.2,
+                  null,
+                  null
+                ]
+              }
+            ],
+            "01": [
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.45,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  1
+                ],
+                "first_ms": [
+                  11.75,
+                  null,
+                  40.75
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  2
+                ],
+                "first_ms": [
+                  12.2,
+                  null,
+                  41.55
+                ]
+              }
+            ],
+            "00": [
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.45,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  11.75,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.2,
+                  null,
+                  null
+                ]
+              }
+            ]
+          },
+          "max_error_uS": 1.5139799136587584e-15
+        },
+        {
+          "warm_ms": 2400,
+          "conditioning": {
+            "1": {
+              "counts": [
+                2,
+                0,
+                0
+              ],
+              "onset": "0de185981cf24fd233a9e1a0569c93c8b6687caea9c772066cec61afb0014f5d"
+            },
+            "0": {
+              "counts": [
+                2,
+                0,
+                0
+              ],
+              "onset": "d7128c5e1a1cf6cd55cdaf850393aa219a7b382e6f8392bdf0c305ca3e47c384"
+            }
+          },
+          "arms": {
+            "11": [
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.5,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  1
+                ],
+                "first_ms": [
+                  11.75,
+                  null,
+                  40.75
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  2
+                ],
+                "first_ms": [
+                  12.2,
+                  null,
+                  41.6
+                ]
+              }
+            ],
+            "10": [
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.5,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  11.75,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.2,
+                  null,
+                  null
+                ]
+              }
+            ],
+            "01": [
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.5,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  1
+                ],
+                "first_ms": [
+                  11.75,
+                  null,
+                  40.75
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  2
+                ],
+                "first_ms": [
+                  12.2,
+                  null,
+                  41.6
+                ]
+              }
+            ],
+            "00": [
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.5,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  11.75,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  12.2,
+                  null,
+                  null
+                ]
+              }
+            ]
+          },
+          "max_error_uS": 1.5334955527634975e-15
+        }
+      ],
+      "summary": {
+        "action_cells": [
+          3,
+          1
+        ],
+        "outcomes": [
+          {
+            "port": 0,
+            "cells": [
+              {
+                "counts": {
+                  "00": 2,
+                  "10": 2,
+                  "01": 2,
+                  "11": 2
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              }
+            ]
+          },
+          {
+            "port": 2,
+            "cells": [
+              {
+                "counts": {
+                  "00": 2,
+                  "10": 2,
+                  "01": 2,
+                  "11": 2
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 1,
+                  "11": 1
+                },
+                "classification": "decision sufficient",
+                "effects": {
+                  "history": 0,
+                  "decision": 1,
+                  "history_given_decision": 0,
+                  "decision_given_history": 1,
+                  "interaction": 0
+                }
+              }
+            ]
+          },
+          {
+            "port": 3,
+            "cells": [
+              {
+                "counts": {
+                  "00": 2,
+                  "10": 2,
+                  "01": 2,
+                  "11": 2
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 2,
+                  "11": 2
+                },
+                "classification": "decision sufficient",
+                "effects": {
+                  "history": 0,
+                  "decision": 2,
+                  "history_given_decision": 0,
+                  "decision_given_history": 2,
+                  "interaction": 0
+                }
+              }
+            ]
+          }
+        ],
+        "action_contrast": {
+          "values": {
+            "00": 0,
+            "10": 0,
+            "01": -1,
+            "11": -1
+          },
+          "effects": {
+            "history": 0,
+            "decision": -1,
+            "history_given_decision": 0,
+            "decision_given_history": -1,
+            "interaction": 0
+          }
+        }
+      }
+    },
+    "relay3": {
+      "nA": 1.2,
+      "runs": [
+        {
+          "warm_ms": 1200,
+          "conditioning": {
+            "1": {
+              "counts": [
+                1,
+                0,
+                0
+              ],
+              "onset": "589357ac2eb3b540569eab474c42e0919651e26f5fa4d7f89d0dca4b27487def"
+            },
+            "0": {
+              "counts": [
+                1,
+                0,
+                0
+              ],
+              "onset": "70a14d12b1253d5eae3298002a44f7473391672d0c6f7dc6ef06a4761c25d38c"
+            }
+          },
+          "arms": {
+            "11": [
+              {
+                "counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  41.25,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  3,
+                  0
+                ],
+                "first_ms": [
+                  13.95,
+                  16.0,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  1,
+                  0
+                ],
+                "first_ms": [
+                  15.7,
+                  38.1,
+                  null
+                ]
+              }
+            ],
+            "10": [
+              {
+                "counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  41.25,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  13.95,
+                  16.0,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  15.7,
+                  null,
+                  null
+                ]
+              }
+            ],
+            "01": [
+              {
+                "counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  41.25,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  3,
+                  0
+                ],
+                "first_ms": [
+                  13.95,
+                  15.65,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  1,
+                  0
+                ],
+                "first_ms": [
+                  15.7,
+                  37.85,
+                  null
+                ]
+              }
+            ],
+            "00": [
+              {
+                "counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  41.25,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  13.95,
+                  15.65,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  1,
+                  0
+                ],
+                "first_ms": [
+                  15.7,
+                  42.15,
+                  null
+                ]
+              }
+            ]
+          },
+          "max_error_uS": 1.9533106695260512e-15
+        },
+        {
+          "warm_ms": 2400,
+          "conditioning": {
+            "1": {
+              "counts": [
+                1,
+                0,
+                0
+              ],
+              "onset": "215109711f977811487932453fce01f2789835558214da5ceed16ce88680be31"
+            },
+            "0": {
+              "counts": [
+                1,
+                0,
+                0
+              ],
+              "onset": "57704dde0f4f3caf9f7cf9dfbf439fee5a54a925867b661acc5ec137a9fbdf64"
+            }
+          },
+          "arms": {
+            "11": [
+              {
+                "counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  41.3,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  3,
+                  0
+                ],
+                "first_ms": [
+                  14.0,
+                  16.35,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  1,
+                  0
+                ],
+                "first_ms": [
+                  15.85,
+                  38.15,
+                  null
+                ]
+              }
+            ],
+            "10": [
+              {
+                "counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  41.3,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  14.0,
+                  16.35,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  15.85,
+                  null,
+                  null
+                ]
+              }
+            ],
+            "01": [
+              {
+                "counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  41.3,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  3,
+                  0
+                ],
+                "first_ms": [
+                  14.0,
+                  15.75,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  1,
+                  0
+                ],
+                "first_ms": [
+                  15.85,
+                  37.9,
+                  null
+                ]
+              }
+            ],
+            "00": [
+              {
+                "counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  41.3,
+                  null,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  2,
+                  0
+                ],
+                "first_ms": [
+                  14.0,
+                  15.75,
+                  null
+                ]
+              },
+              {
+                "counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "first_ms": [
+                  15.85,
+                  null,
+                  null
+                ]
+              }
+            ]
+          },
+          "max_error_uS": 1.897787482718627e-15
+        }
+      ],
+      "summary": {
+        "action_cells": [
+          2,
+          1
+        ],
+        "outcomes": [
+          {
+            "port": 0,
+            "cells": [
+              {
+                "counts": {
+                  "00": 1,
+                  "10": 1,
+                  "01": 1,
+                  "11": 1
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              }
+            ]
+          },
+          {
+            "port": 2,
+            "cells": [
+              {
+                "counts": {
+                  "00": 2,
+                  "10": 2,
+                  "01": 2,
+                  "11": 2
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 2,
+                  "10": 2,
+                  "01": 3,
+                  "11": 3
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 1,
+                  "history_given_decision": 0,
+                  "decision_given_history": 1,
+                  "interaction": 0
+                }
+              },
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              }
+            ]
+          },
+          {
+            "port": 3,
+            "cells": [
+              {
+                "counts": {
+                  "00": 2,
+                  "10": 2,
+                  "01": 2,
+                  "11": 2
+                },
+                "classification": "already active",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              },
+              null,
+              {
+                "counts": {
+                  "00": 0,
+                  "10": 0,
+                  "01": 0,
+                  "11": 0
+                },
+                "classification": "intact silent",
+                "effects": {
+                  "history": 0,
+                  "decision": 0,
+                  "history_given_decision": 0,
+                  "decision_given_history": 0,
+                  "interaction": 0
+                }
+              }
+            ]
+          }
+        ],
+        "action_contrast": null
+      }
+    }
+  },
+  "hashes": {
+    "relay1-1200.json": "b8f561068b8eefacef82cf4cc7e93fd7b2dc7d8c0342104c9633a241b330fe2b",
+    "relay1-1200.npz": "59e157d79f57af6e2f0b312c2e3cb032e29345dd642faad8819f6bb3d9541192",
+    "relay1-2400.json": "f716d2d2e33be7878107f0a3b7f22c3a5ce1df7f327262d5e8169047d460c134",
+    "relay1-2400.npz": "8f03927eb7a24d035668107aa972362d9214e9fb239bb718e3953b50cdd98fcf",
+    "relay2-1200.json": "ade610490aaa1e07ed2ecb03fa4c01da866952dc27cbf48ba2757bafd60ea2a3",
+    "relay2-1200.npz": "6f2b6f02426509a057a6f6771b35f5ff2b2d8cb49ec44780e8ad2beed18a4761",
+    "relay2-2400.json": "1d6f003fbfb2a90a9665be36630d9202b616770af4a94bf7c9010fcb58e9cc8f",
+    "relay2-2400.npz": "ca3fe35119c9694db9c0c1856e3e134fffba0552ed8a3e1c598fb07ce1feadb1",
+    "relay3-1200.json": "9adbbf6cfb827b4e02aeb610b1b6980e9b41290a7f86efcdd7c818c6b9c1b905",
+    "relay3-1200.npz": "71ab1bd74db4f8609e62de4a1ee2e52b0e85dd4f4620ca5f779eec5ea4c2a072",
+    "relay3-2400.json": "dea833d7bc5975114a2683e9d621b51725a98e9e66f81355985b44d889f0f7af",
+    "relay3-2400.npz": "6c6fee1d8f37564ba4f9cb09feee52eea3b996227fa8be60f06c32c9a07c0a7d"
+  }
+}

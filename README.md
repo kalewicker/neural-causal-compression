@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
+Latest milestone · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -349,3 +349,12 @@ E07 remains blocked.
 
 [Protocol](E06-D01.md) · [Matched contrasts](results/e06/d01.md) ·
 [Evidence](results/e06/d01.json)
+
+### E06-D02 · Timing of recurrent excitation
+
+Decision-only recurrence reproduced all three intact-positive cell 3
+cue counts. Conditioning alone produced none. A fourth cue case
+produced warmup-sensitive spikes when conditioning excitation was
+removed. E07 remains blocked.
+
+[Protocol](E06-D02.md) · [Results](results/e06/d02.md) · [Evidence](results/e06/d02.json)

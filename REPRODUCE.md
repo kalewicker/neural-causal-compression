@@ -332,3 +332,29 @@ or descriptive peak voltage matrix is background, proximal, nexus.
 The inner index is physical cell 1, 2, 3. A null latency means no spike.
 The check uses short-warmup contrasts and flags long-warmup disagreements.
 The signed action contrast is (A − B) proximal minus (A − B) nexus.
+
+## E06-D02
+
+Run `python -m unittest test_d02` for public arithmetic, delivery fixtures,
+D01 comparisons and warmup exclusions. For native replay prepare the
+D01 environment and retain its private files matching the published D01
+commitments. In a checkout without private/E06-D02 run
+
+```sh
+python d02.py
+python report_d02.py
+git diff --exit-code -- results/e06/d02.json
+```
+
+Use Python with assertions enabled. The runner exclusively creates six
+jobs in a new directory. An optional short engineering run uses
+`python d02.py relay1 15 smoke` and separate private smoke files.
+The report alone rechecks existing native data. It compares intact
+voltages with the D01 archives, verifies decision events at −10 mV and
+reconstructs the 320 ms conductance trace including residual tails.
+Use the Exp2Syn peak-normalized difference of exponentials with 0.5 and
+6 ms time constants and one 0.05 ms recording step of latency.
+
+Rows in each arm follow background, proximal and nexus order. Cell arrays
+are indexed in physical order 1, 2, 3. A missing first latency means no
+spike. Null summary entries indicate unstable warmup comparisons.
