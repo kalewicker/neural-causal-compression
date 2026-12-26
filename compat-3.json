@@ -1,0 +1,39 @@
+{
+  "seconds": 14.576189000159502,
+  "result": [
+    {
+      "iteration": 0,
+      "name": "conduct26_reference_2_freelong_0.05_-1_1_+0.000_sham.npz",
+      "spikes": [
+        141.8000000000151
+      ],
+      "differences": []
+    },
+    {
+      "iteration": 0,
+      "name": "conduct26_reference_2_freeburst_0.05_1_1_-1.000_cond.npz",
+      "spikes": [
+        141.85000000001511,
+        145.85000000001602
+      ],
+      "differences": []
+    },
+    {
+      "iteration": 1,
+      "name": "conduct26_reference_2_freelong_0.05_-1_1_+0.000_sham.npz",
+      "spikes": [
+        141.8000000000151
+      ],
+      "differences": []
+    },
+    {
+      "iteration": 1,
+      "name": "conduct26_reference_2_freeburst_0.05_1_1_-1.000_cond.npz",
+      "spikes": [
+        141.85000000001511,
+        145.85000000001602
+      ],
+      "differences": []
+    }
+  ]
+}

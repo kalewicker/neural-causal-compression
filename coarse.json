@@ -1,0 +1,2137 @@
+{
+  "reference-c3-dt0.05-sham": {
+    "initial": [
+      141.8000000000151
+    ],
+    "delayed": [],
+    "wall_s": 1.65318224998191,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3170264878681337e-10,
+      "I": 1.446842645691504e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    }
+  },
+  "reference-c3-dt0.05-134-1.0-cond": {
+    "initial": [
+      141.85000000001511,
+      145.85000000001602
+    ],
+    "delayed": [],
+    "wall_s": 1.9348865002393723,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 4.289724131467665e-10,
+      "I": 5.286882043264995e-13,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 2.220446049250313e-16
+  },
+  "reference-c3-dt0.05-134-1.0-own": {
+    "initial": [
+      141.85000000001511,
+      146.2000000000161
+    ],
+    "delayed": [],
+    "wall_s": 1.6967023331671953,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.04434150216548e-09,
+      "I": 1.1707634861579663e-11,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 1.4459544672718039e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "reference-c3-dt0.05-134-0.5-cond": {
+    "initial": [
+      141.8000000000151
+    ],
+    "delayed": [],
+    "wall_s": 1.8391397083178163,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.4087220279179746e-10,
+      "I": 5.380695888845821e-13,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 1.1102230246251565e-16
+  },
+  "reference-c3-dt0.05-134-0.5-own": {
+    "initial": [
+      141.8000000000151
+    ],
+    "delayed": [],
+    "wall_s": 1.6791722499765456,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.4305358553865517e-10,
+      "I": 2.6270097208680454e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 7.229772336359019e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "reference-c3-dt0.05-159-1.0-cond": {
+    "initial": [
+      141.8000000000151
+    ],
+    "delayed": [],
+    "wall_s": 1.8913180832751095,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3170264878681337e-10,
+      "I": 1.446842645691504e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.199999999984897,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 2.220446049250313e-16
+  },
+  "reference-c3-dt0.05-159-1.0-own": {
+    "initial": [
+      141.8000000000151
+    ],
+    "delayed": [],
+    "wall_s": 1.700518041383475,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3170264878681337e-10,
+      "I": 1.446842645691504e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 1.9720336474904343e-14,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.199999999984897,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "reference-c3-dt0.05-159-0.5-cond": {
+    "initial": [
+      141.8000000000151
+    ],
+    "delayed": [],
+    "wall_s": 1.8553885002620518,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3170264878681337e-10,
+      "I": 1.446842645691504e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.199999999984897,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 1.1102230246251565e-16
+  },
+  "reference-c3-dt0.05-159-0.5-own": {
+    "initial": [
+      141.8000000000151
+    ],
+    "delayed": [],
+    "wall_s": 1.6943028750829399,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3170264878681337e-10,
+      "I": 1.446842645691504e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 9.860168237452172e-15,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.199999999984897,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "reference-c1-dt0.05-sham": {
+    "initial": [
+      135.45000000001366,
+      140.5000000000148,
+      145.15000000001586,
+      149.10000000001676
+    ],
+    "delayed": [],
+    "wall_s": 1.1067740409635007,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 9.250342714040016e-10,
+      "I": 3.982397744906052e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    }
+  },
+  "reference-c1-dt0.05-134-1.0-cond": {
+    "initial": [
+      135.50000000001367,
+      141.400000000015,
+      146.70000000001622,
+      151.80000000001738,
+      157.6000000000187
+    ],
+    "delayed": [],
+    "wall_s": 1.2030991250649095,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.1005703015598556e-09,
+      "I": 7.702727344849336e-13,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 0.0
+  },
+  "reference-c1-dt0.05-134-1.0-own": {
+    "initial": [
+      135.50000000001367,
+      142.15000000001518,
+      147.4500000000164,
+      152.65000000001757,
+      158.60000000001892
+    ],
+    "delayed": [],
+    "wall_s": 1.1568215424194932,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.2788705084385583e-10,
+      "I": 5.003830683136812e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 3.982481011632899e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "reference-c1-dt0.05-134-0.5-cond": {
+    "initial": [
+      135.45000000001366,
+      140.65000000001484,
+      145.50000000001594,
+      150.100000000017,
+      153.85000000001784
+    ],
+    "delayed": [],
+    "wall_s": 1.2392651671543717,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.7768543847960245e-10,
+      "I": 1.0141748552072727e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 0.0
+  },
+  "reference-c1-dt0.05-134-0.5-own": {
+    "initial": [
+      135.50000000001367,
+      140.65000000001484,
+      145.55000000001596,
+      150.150000000017
+    ],
+    "delayed": [],
+    "wall_s": 1.120848957914859,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 6.489955239885603e-10,
+      "I": 2.520816888562649e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 1.9912405058164495e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "reference-c1-dt0.05-159-1.0-cond": {
+    "initial": [
+      135.45000000001366,
+      140.5000000000148,
+      145.15000000001586,
+      149.10000000001676
+    ],
+    "delayed": [],
+    "wall_s": 1.2193744583055377,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 9.250342714040016e-10,
+      "I": 3.982397744906052e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 9.899999999983237,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 0.0
+  },
+  "reference-c1-dt0.05-159-1.0-own": {
+    "initial": [
+      135.45000000001366,
+      140.5000000000148,
+      145.15000000001586,
+      149.10000000001676
+    ],
+    "delayed": [],
+    "wall_s": 1.1108129168860614,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 9.250342714040016e-10,
+      "I": 3.982397744906052e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 3.600036935225148e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 9.899999999983237,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "reference-c1-dt0.05-159-0.5-cond": {
+    "initial": [
+      135.45000000001366,
+      140.5000000000148,
+      145.15000000001586,
+      149.10000000001676
+    ],
+    "delayed": [],
+    "wall_s": 1.2064712080173194,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 9.250342714040016e-10,
+      "I": 3.982397744906052e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 9.899999999983237,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 0.0
+  },
+  "reference-c1-dt0.05-159-0.5-own": {
+    "initial": [
+      135.45000000001366,
+      140.5000000000148,
+      145.15000000001586,
+      149.10000000001676
+    ],
+    "delayed": [],
+    "wall_s": 1.1071472922340035,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 9.250342714040016e-10,
+      "I": 3.982397744906052e-12,
+      "mass": 0.0,
+      "actual_delta_mass": 0.0,
+      "injected": 1.800018467612574e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 9.899999999983237,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "pop19-c3-dt0.05-sham": {
+    "initial": [
+      141.350000000015
+    ],
+    "delayed": [],
+    "wall_s": 0.0914847501553595,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3590906178251316e-10,
+      "I": 1.7461587731304462e-11,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    }
+  },
+  "pop19-c3-dt0.05-134-1.0-cond": {
+    "initial": [
+      141.350000000015
+    ],
+    "delayed": [],
+    "wall_s": 0.09278870793059468,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.2747136679536197e-10,
+      "I": 1.554045780949309e-11,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 4.440892098500626e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 0.0
+  },
+  "pop19-c3-dt0.05-134-1.0-own": {
+    "initial": [
+      141.350000000015
+    ],
+    "delayed": [],
+    "wall_s": 0.09203820861876011,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.2879119992703636e-10,
+      "I": 1.616662359538168e-11,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 4.799716180059477e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "pop19-c3-dt0.05-134-0.5-cond": {
+    "initial": [
+      141.350000000015
+    ],
+    "delayed": [],
+    "wall_s": 0.09257608326151967,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 2.899813722478939e-11,
+      "I": 5.265121671982342e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 2.220446049250313e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 0.0
+  },
+  "pop19-c3-dt0.05-134-0.5-own": {
+    "initial": [
+      141.350000000015
+    ],
+    "delayed": [],
+    "wall_s": 0.09196433424949646,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 7.472245044937154e-11,
+      "I": 1.212985267784461e-11,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 2.3998580900297384e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "pop19-c3-dt0.05-159-1.0-cond": {
+    "initial": [
+      141.350000000015
+    ],
+    "delayed": [],
+    "wall_s": 0.09114404115825891,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3590906178251316e-10,
+      "I": 1.7461587731304462e-11,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 4.440892098500626e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.649999999985,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 0.0
+  },
+  "pop19-c3-dt0.05-159-1.0-own": {
+    "initial": [
+      141.350000000015
+    ],
+    "delayed": [],
+    "wall_s": 0.09203329170122743,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3590906178251316e-10,
+      "I": 1.7461587731304462e-11,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 1.5143442055887135e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.649999999985,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "pop19-c3-dt0.05-159-0.5-cond": {
+    "initial": [
+      141.350000000015
+    ],
+    "delayed": [],
+    "wall_s": 0.09490954177454114,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3590906178251316e-10,
+      "I": 1.7461587731304462e-11,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 2.220446049250313e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.649999999985,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 0.0
+  },
+  "pop19-c3-dt0.05-159-0.5-own": {
+    "initial": [
+      141.350000000015
+    ],
+    "delayed": [],
+    "wall_s": 0.09209704212844372,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3590906178251316e-10,
+      "I": 1.7461587731304462e-11,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 7.571721027943568e-14,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.649999999985,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "pop19-c1-dt0.05-sham": {
+    "initial": [
+      135.55000000001368,
+      141.55000000001505,
+      146.70000000001622,
+      151.0000000000172
+    ],
+    "delayed": [],
+    "wall_s": 0.08048745803534985,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.4073810439849694e-09,
+      "I": 2.2658375176121126e-11,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    }
+  },
+  "pop19-c1-dt0.05-134-1.0-cond": {
+    "initial": [
+      135.55000000001368,
+      141.65000000001507,
+      146.85000000001625,
+      151.30000000001726
+    ],
+    "delayed": [],
+    "wall_s": 0.08170670783147216,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 4.4925130282535974e-10,
+      "I": 5.39124300757976e-13,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 5.551115123125783e-17
+  },
+  "pop19-c1-dt0.05-134-1.0-own": {
+    "initial": [
+      135.55000000001368,
+      141.65000000001507,
+      146.80000000001624,
+      151.15000000001723
+    ],
+    "delayed": [],
+    "wall_s": 0.08156933262944221,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.6331487273646417e-09,
+      "I": 1.8740980989306877e-11,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 2.2658375176121126e-11,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "pop19-c1-dt0.05-134-0.5-cond": {
+    "initial": [
+      135.55000000001368,
+      141.60000000001506,
+      146.75000000001623,
+      151.10000000001722
+    ],
+    "delayed": [],
+    "wall_s": 0.08173437509685755,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.4954970595226769e-09,
+      "I": 5.302425165609748e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 2.7755575615628914e-17
+  },
+  "pop19-c1-dt0.05-134-0.5-own": {
+    "initial": [
+      135.55000000001368,
+      141.60000000001506,
+      146.75000000001623,
+      151.0500000000172
+    ],
+    "delayed": [],
+    "wall_s": 0.08002091618254781,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.0525624816182244e-09,
+      "I": 2.557665190749958e-11,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 1.1329187588060563e-11,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "pop19-c1-dt0.05-159-1.0-cond": {
+    "initial": [
+      135.55000000001368,
+      141.55000000001505,
+      146.70000000001622,
+      151.0000000000172
+    ],
+    "delayed": [],
+    "wall_s": 0.08090066723525524,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.4073810439849694e-09,
+      "I": 2.2658375176121126e-11,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 7.999999999982805,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 5.551115123125783e-17
+  },
+  "pop19-c1-dt0.05-159-1.0-own": {
+    "initial": [
+      135.55000000001368,
+      141.55000000001505,
+      146.70000000001622,
+      151.0000000000172
+    ],
+    "delayed": [],
+    "wall_s": 0.08400875004008412,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.4073810439849694e-09,
+      "I": 2.2658375176121126e-11,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 1.4882331478283106e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 7.999999999982805,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "pop19-c1-dt0.05-159-0.5-cond": {
+    "initial": [
+      135.55000000001368,
+      141.55000000001505,
+      146.70000000001622,
+      151.0000000000172
+    ],
+    "delayed": [],
+    "wall_s": 0.08077591611072421,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.4073810439849694e-09,
+      "I": 2.2658375176121126e-11,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 7.999999999982805,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 2.7755575615628914e-17
+  },
+  "pop19-c1-dt0.05-159-0.5-own": {
+    "initial": [
+      135.55000000001368,
+      141.55000000001505,
+      146.70000000001622,
+      151.0000000000172
+    ],
+    "delayed": [],
+    "wall_s": 0.0808686250820756,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.4073810439849694e-09,
+      "I": 2.2658375176121126e-11,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 7.441165739141553e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 7.999999999982805,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "joint19-c3-dt0.05-sham": {
+    "initial": [
+      141.70000000001508
+    ],
+    "delayed": [],
+    "wall_s": 0.09069374995306134,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 4.576605761030805e-11,
+      "I": 7.269740365245525e-13,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    }
+  },
+  "joint19-c3-dt0.05-134-1.0-cond": {
+    "initial": [
+      141.7500000000151
+    ],
+    "delayed": [],
+    "wall_s": 0.09300600038841367,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.7064749613382446e-10,
+      "I": 6.920020112488601e-13,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 4.440892098500626e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 0.0
+  },
+  "joint19-c3-dt0.05-134-1.0-own": {
+    "initial": [
+      141.7500000000151
+    ],
+    "delayed": [],
+    "wall_s": 0.09160487493500113,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.0184031395965576e-10,
+      "I": 6.724398815549648e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 7.269740365245525e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "joint19-c3-dt0.05-134-0.5-cond": {
+    "initial": [
+      141.70000000001508
+    ],
+    "delayed": [],
+    "wall_s": 0.09359270799905062,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.2599699061865977e-10,
+      "I": 1.616484723854228e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 2.220446049250313e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 0.0
+  },
+  "joint19-c3-dt0.05-134-0.5-own": {
+    "initial": [
+      141.70000000001508
+    ],
+    "delayed": [],
+    "wall_s": 0.09353212499991059,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.7344348179904046e-10,
+      "I": 5.786926493556166e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 3.6348701826227625e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "joint19-c3-dt0.05-159-1.0-cond": {
+    "initial": [
+      141.70000000001508
+    ],
+    "delayed": [],
+    "wall_s": 0.09319412522017956,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 4.576605761030805e-11,
+      "I": 7.269740365245525e-13,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 4.440892098500626e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.29999999998492,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 0.0
+  },
+  "joint19-c3-dt0.05-159-1.0-own": {
+    "initial": [
+      141.70000000001508
+    ],
+    "delayed": [],
+    "wall_s": 0.09266400011256337,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 4.576605761030805e-11,
+      "I": 7.269740365245525e-13,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 1.3156142841808105e-14,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.29999999998492,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "joint19-c3-dt0.05-159-0.5-cond": {
+    "initial": [
+      141.70000000001508
+    ],
+    "delayed": [],
+    "wall_s": 0.09380741696804762,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 4.576605761030805e-11,
+      "I": 7.269740365245525e-13,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 2.220446049250313e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.29999999998492,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 0.0
+  },
+  "joint19-c3-dt0.05-159-0.5-own": {
+    "initial": [
+      141.70000000001508
+    ],
+    "delayed": [],
+    "wall_s": 0.09252199996262789,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 4.576605761030805e-11,
+      "I": 7.269740365245525e-13,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 6.5780714209040525e-15,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.29999999998492,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "joint19-c1-dt0.05-sham": {
+    "initial": [
+      135.90000000001376,
+      141.05000000001493,
+      144.70000000001576
+    ],
+    "delayed": [],
+    "wall_s": 0.07971508335322142,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 5.77411896074409e-10,
+      "I": 6.944222974425429e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    }
+  },
+  "joint19-c1-dt0.05-134-1.0-cond": {
+    "initial": [
+      135.90000000001376,
+      141.10000000001494,
+      145.05000000001584
+    ],
+    "delayed": [],
+    "wall_s": 0.08167629223316908,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.1276455325059942e-09,
+      "I": 2.0194956817931597e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      163.95000000000002
+    ],
+    "dose_error": 5.551115123125783e-17
+  },
+  "joint19-c1-dt0.05-134-1.0-own": {
+    "initial": [
+      135.90000000001376,
+      141.10000000001494,
+      145.00000000001583
+    ],
+    "delayed": [],
+    "wall_s": 0.08157954085618258,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.0432898989165551e-10,
+      "I": 1.8265389201133075e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 6.944222974425429e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "joint19-c1-dt0.05-134-0.5-cond": {
+    "initial": [
+      135.90000000001376,
+      141.05000000001493,
+      144.80000000001579
+    ],
+    "delayed": [],
+    "wall_s": 0.08247387502342463,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 2.2612667294197308e-10,
+      "I": 1.0427492203035627e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      163.95000000000002
+    ],
+    "dose_error": 2.7755575615628914e-17
+  },
+  "joint19-c1-dt0.05-134-0.5-own": {
+    "initial": [
+      135.90000000001376,
+      141.05000000001493,
+      144.80000000001579
+    ],
+    "delayed": [],
+    "wall_s": 0.08126854104921222,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.460201014604536e-10,
+      "I": 1.845440467107551e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 3.4721114872127146e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "joint19-c1-dt0.05-159-1.0-cond": {
+    "initial": [
+      135.90000000001376,
+      141.05000000001493,
+      144.70000000001576
+    ],
+    "delayed": [],
+    "wall_s": 0.0836173752322793,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 5.77411896074409e-10,
+      "I": 6.944222974425429e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 14.299999999984237,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 5.551115123125783e-17
+  },
+  "joint19-c1-dt0.05-159-1.0-own": {
+    "initial": [
+      135.90000000001376,
+      141.05000000001493,
+      144.70000000001576
+    ],
+    "delayed": [],
+    "wall_s": 0.0811829580925405,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 5.77411896074409e-10,
+      "I": 6.944222974425429e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 3.128469705515613e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 14.299999999984237,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "joint19-c1-dt0.05-159-0.5-cond": {
+    "initial": [
+      135.90000000001376,
+      141.05000000001493,
+      144.70000000001576
+    ],
+    "delayed": [],
+    "wall_s": 0.08198599983006716,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 5.77411896074409e-10,
+      "I": 6.944222974425429e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 14.299999999984237,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 2.7755575615628914e-17
+  },
+  "joint19-c1-dt0.05-159-0.5-own": {
+    "initial": [
+      135.90000000001376,
+      141.05000000001493,
+      144.70000000001576
+    ],
+    "delayed": [],
+    "wall_s": 0.08083470817655325,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 5.77411896074409e-10,
+      "I": 6.944222974425429e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 1.5642348527578065e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 14.299999999984237,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "blend75-c3-dt0.05-sham": {
+    "initial": [
+      141.85000000001511
+    ],
+    "delayed": [],
+    "wall_s": 0.09191429102793336,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.8887291730607103e-10,
+      "I": 7.464251439159852e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    }
+  },
+  "blend75-c3-dt0.05-134-1.0-cond": {
+    "initial": [
+      141.90000000001513
+    ],
+    "delayed": [],
+    "wall_s": 0.09256954211741686,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.212043798659579e-10,
+      "I": 1.4035439477311229e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 4.440892098500626e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 0.0
+  },
+  "blend75-c3-dt0.05-134-1.0-own": {
+    "initial": [
+      141.90000000001513
+    ],
+    "delayed": [],
+    "wall_s": 0.09208208275958896,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 5.878675324311189e-11,
+      "I": 4.550582133333592e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 7.464695528369703e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "blend75-c3-dt0.05-134-0.5-cond": {
+    "initial": [
+      141.85000000001511
+    ],
+    "delayed": [],
+    "wall_s": 0.09259583288803697,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 9.243450449503143e-11,
+      "I": 1.844968622322085e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 2.220446049250313e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.1,
+      164.0
+    ],
+    "dose_error": 0.0
+  },
+  "blend75-c3-dt0.05-134-0.5-own": {
+    "initial": [
+      141.85000000001511
+    ],
+    "delayed": [],
+    "wall_s": 0.0921787922270596,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 7.910117005849315e-11,
+      "I": 3.234745804547856e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 3.732347764184851e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "blend75-c3-dt0.05-159-1.0-cond": {
+    "initial": [
+      141.85000000001511
+    ],
+    "delayed": [],
+    "wall_s": 0.09322712477296591,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.8887291730607103e-10,
+      "I": 7.464251439159852e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 4.440892098500626e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.149999999984885,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 0.0
+  },
+  "blend75-c3-dt0.05-159-1.0-own": {
+    "initial": [
+      141.85000000001511
+    ],
+    "delayed": [],
+    "wall_s": 0.09233779227361083,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.8887291730607103e-10,
+      "I": 7.464251439159852e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 1.4654943925052066e-14,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.149999999984885,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "blend75-c3-dt0.05-159-0.5-cond": {
+    "initial": [
+      141.85000000001511
+    ],
+    "delayed": [],
+    "wall_s": 0.09412900032475591,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.8887291730607103e-10,
+      "I": 7.464251439159852e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 2.220446049250313e-16,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.149999999984885,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 0.0
+  },
+  "blend75-c3-dt0.05-159-0.5-own": {
+    "initial": [
+      141.85000000001511
+    ],
+    "delayed": [],
+    "wall_s": 0.09256750019267201,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.8887291730607103e-10,
+      "I": 7.464251439159852e-12,
+      "mass": 4.440892098500626e-16,
+      "actual_delta_mass": 0.0,
+      "injected": 7.327471962526033e-15,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 17.149999999984885,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "blend75-c1-dt0.05-sham": {
+    "initial": [
+      135.80000000001374,
+      140.9500000000149,
+      144.9000000000158
+    ],
+    "delayed": [],
+    "wall_s": 0.07932541565969586,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.0251356974986265e-10,
+      "I": 2.279842981067759e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    }
+  },
+  "blend75-c1-dt0.05-134-1.0-cond": {
+    "initial": [
+      135.80000000001374,
+      141.20000000001497,
+      145.60000000001597
+    ],
+    "delayed": [],
+    "wall_s": 0.08058558264747262,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 2.488498296315811e-10,
+      "I": 1.5626389071599078e-13,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      163.95000000000002
+    ],
+    "dose_error": 5.551115123125783e-17
+  },
+  "blend75-c1-dt0.05-134-1.0-own": {
+    "initial": [
+      135.80000000001374,
+      141.15000000001496,
+      145.45000000001593
+    ],
+    "delayed": [],
+    "wall_s": 0.08156924974173307,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 7.513936139957877e-10,
+      "I": 6.1354255009860026e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 2.279842981067759e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "blend75-c1-dt0.05-134-0.5-cond": {
+    "initial": [
+      135.80000000001374,
+      141.00000000001492,
+      145.15000000001586
+    ],
+    "delayed": [],
+    "wall_s": 0.07978462520986795,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 6.642508765253297e-10,
+      "I": 4.396261132910695e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      163.95000000000002
+    ],
+    "dose_error": 2.7755575615628914e-17
+  },
+  "blend75-c1-dt0.05-134-0.5-own": {
+    "initial": [
+      135.80000000001374,
+      141.00000000001492,
+      145.10000000001585
+    ],
+    "delayed": [],
+    "wall_s": 0.07872975012287498,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 1.3955325783854278e-09,
+      "I": 9.714284932016426e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 1.1399214905338795e-12,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": false,
+    "age_ms": null,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      134.05,
+      164.0
+    ]
+  },
+  "blend75-c1-dt0.05-159-1.0-cond": {
+    "initial": [
+      135.80000000001374,
+      140.9500000000149,
+      144.9000000000158
+    ],
+    "delayed": [],
+    "wall_s": 0.079799166880548,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.0251356974986265e-10,
+      "I": 2.279842981067759e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 14.099999999984192,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 5.551115123125783e-17
+  },
+  "blend75-c1-dt0.05-159-1.0-own": {
+    "initial": [
+      135.80000000001374,
+      140.9500000000149,
+      144.9000000000158
+    ],
+    "delayed": [],
+    "wall_s": 0.07958162482827902,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.0251356974986265e-10,
+      "I": 2.279842981067759e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 1.8950813140961031e-13,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 14.099999999984192,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  },
+  "blend75-c1-dt0.05-159-0.5-cond": {
+    "initial": [
+      135.80000000001374,
+      140.9500000000149,
+      144.9000000000158
+    ],
+    "delayed": [],
+    "wall_s": 0.08042941614985466,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.0251356974986265e-10,
+      "I": 2.279842981067759e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 0.0,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 14.099999999984192,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ],
+    "dose_error": 2.7755575615628914e-17
+  },
+  "blend75-c1-dt0.05-159-0.5-own": {
+    "initial": [
+      135.80000000001374,
+      140.9500000000149,
+      144.9000000000158
+    ],
+    "delayed": [],
+    "wall_s": 0.07957733422517776,
+    "archive_max_abs": {
+      "t": 0.0,
+      "soma": 3.0251356974986265e-10,
+      "I": 2.279842981067759e-12,
+      "mass": 5.551115123125783e-17,
+      "actual_delta_mass": 0.0,
+      "injected": 9.475406570480516e-14,
+      "pulse_time": 0.0,
+      "spikes": 0.0,
+      "ports": 0.0,
+      "delta": 0.0
+    },
+    "has_prior": true,
+    "age_ms": 14.099999999984192,
+    "pre": {
+      "soma": 0.0,
+      "I": 0.0
+    },
+    "active_ms": [
+      159.05,
+      189.0
+    ]
+  }
+}

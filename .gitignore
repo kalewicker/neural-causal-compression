@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.zip
+*.npy
+*.npz
+private/
+.DS_Store

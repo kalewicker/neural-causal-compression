@@ -1,0 +1,17 @@
+{
+  "expected": 1212,
+  "counts": {
+    "reference": 303,
+    "pop19": 303,
+    "joint19": 303,
+    "blend75": 303
+  },
+  "missing": [],
+  "invalid": [],
+  "max_preprobe_abs": 0.0,
+  "max_dose_abs_uS": 8.881784197001252e-16,
+  "max_prepost_control_abs": 0.0,
+  "max_edge_delay_ms": 0.10000000000000853,
+  "max_native_current_timing_RMSE": 3.427068474847325e-06,
+  "max_decomposition_closure": 5.551115123125783e-17
+}

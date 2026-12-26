@@ -1,0 +1,17 @@
+{
+  "seconds": 10.152741832658648,
+  "result": {
+    "model": "reference",
+    "id": 0,
+    "seed": 105610,
+    "condition": "sham",
+    "variant": false,
+    "target": 2,
+    "wall": 7.952034750021994,
+    "compartments": 2244,
+    "total": 12,
+    "cell1": 5,
+    "cell2": 5,
+    "cell3": 2
+  }
+}
