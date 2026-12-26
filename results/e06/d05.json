@@ -1,0 +1,1828 @@
+{
+  "version": "E06-D05",
+  "parent": "2a5c39b6217e9fe4f8f328054db2ee81739d915016c6755a38ef0252d7ba99e8",
+  "geometry": "1df02225433b24c5a0b02ec4468b15d043bba313008769f24ae3b19d946998a5",
+  "group_sizes": {
+    "anatomy": [
+      1,
+      573
+    ],
+    "bands": [
+      1,
+      202,
+      68,
+      303
+    ],
+    "shuffled": [
+      1,
+      202,
+      68,
+      303
+    ],
+    "sections": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      37,
+      1,
+      1,
+      7,
+      3,
+      7,
+      1,
+      9,
+      3,
+      5,
+      3,
+      1,
+      1,
+      1,
+      7,
+      1,
+      5,
+      3,
+      3,
+      9,
+      3,
+      3,
+      1,
+      9,
+      1,
+      3,
+      1,
+      3,
+      1,
+      5,
+      13,
+      5,
+      7,
+      1,
+      7,
+      9,
+      5,
+      1,
+      1,
+      1,
+      13,
+      7,
+      19,
+      3,
+      7,
+      1,
+      1,
+      5,
+      1,
+      3,
+      1,
+      7,
+      7,
+      1,
+      5,
+      1,
+      3,
+      21,
+      7,
+      3,
+      3,
+      9,
+      29,
+      1,
+      1,
+      5,
+      3,
+      1,
+      1,
+      3,
+      7,
+      1,
+      1,
+      3,
+      3,
+      1,
+      3,
+      3,
+      3,
+      1,
+      5,
+      1,
+      7,
+      5,
+      1,
+      1,
+      1,
+      1,
+      3,
+      5,
+      1,
+      3,
+      3,
+      5,
+      1,
+      9,
+      11,
+      11,
+      7,
+      3,
+      3,
+      1,
+      1,
+      1,
+      7,
+      1,
+      13,
+      3,
+      3,
+      7,
+      11,
+      9,
+      3,
+      1,
+      1,
+      3,
+      7,
+      1,
+      7,
+      3
+    ],
+    "global": [
+      574
+    ]
+  },
+  "mask_sizes": {
+    "soma": 1,
+    "apical": 573,
+    "near": 203,
+    "far": 371,
+    "five": 5,
+    "random5": 5
+  },
+  "rows": [
+    {
+      "warm_ms": 1200,
+      "EI": "1",
+      "outcomes": {
+        "1": {
+          "untouched": {
+            "count": 0,
+            "first_ms": null
+          },
+          "sham": {
+            "count": 0,
+            "first_ms": null
+          },
+          "full": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "global_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "global_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "anatomy_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "anatomy_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "bands_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "bands_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "shuffled_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "shuffled_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "sections_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "sections_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "landmarks_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "landmarks_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "soma": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "apical": {
+            "count": 0,
+            "first_ms": null
+          },
+          "near": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "far": {
+            "count": 0,
+            "first_ms": null
+          },
+          "five": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "random5": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shift_global": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shift_bands": {
+            "count": 2,
+            "first_ms": 41.1
+          }
+        },
+        "0": {
+          "untouched": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "sham": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "full": {
+            "count": 0,
+            "first_ms": null
+          },
+          "global_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "global_cross": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "anatomy_self": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "anatomy_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "bands_self": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "bands_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shuffled_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "shuffled_cross": {
+            "count": 2,
+            "first_ms": 41.2
+          },
+          "sections_self": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "sections_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "landmarks_self": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "landmarks_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "soma": {
+            "count": 0,
+            "first_ms": null
+          },
+          "apical": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "near": {
+            "count": 0,
+            "first_ms": null
+          },
+          "far": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "five": {
+            "count": 0,
+            "first_ms": null
+          },
+          "random5": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "shift_global": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "shift_bands": {
+            "count": 0,
+            "first_ms": null
+          }
+        }
+      }
+    },
+    {
+      "warm_ms": 1200,
+      "EI": "0",
+      "outcomes": {
+        "1": {
+          "untouched": {
+            "count": 0,
+            "first_ms": null
+          },
+          "sham": {
+            "count": 0,
+            "first_ms": null
+          },
+          "full": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "global_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "global_cross": {
+            "count": 1,
+            "first_ms": 41.1
+          },
+          "anatomy_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "anatomy_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "bands_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "bands_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "shuffled_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "shuffled_cross": {
+            "count": 1,
+            "first_ms": 41.1
+          },
+          "sections_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "sections_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "landmarks_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "landmarks_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "soma": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "apical": {
+            "count": 0,
+            "first_ms": null
+          },
+          "near": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "far": {
+            "count": 0,
+            "first_ms": null
+          },
+          "five": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "random5": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shift_global": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shift_bands": {
+            "count": 2,
+            "first_ms": 41.1
+          }
+        },
+        "0": {
+          "untouched": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "sham": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "full": {
+            "count": 0,
+            "first_ms": null
+          },
+          "global_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "global_cross": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "anatomy_self": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "anatomy_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "bands_self": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "bands_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shuffled_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "shuffled_cross": {
+            "count": 2,
+            "first_ms": 41.2
+          },
+          "sections_self": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "sections_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "landmarks_self": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "landmarks_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "soma": {
+            "count": 0,
+            "first_ms": null
+          },
+          "apical": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "near": {
+            "count": 0,
+            "first_ms": null
+          },
+          "far": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "five": {
+            "count": 0,
+            "first_ms": null
+          },
+          "random5": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "shift_global": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "shift_bands": {
+            "count": 0,
+            "first_ms": null
+          }
+        }
+      }
+    },
+    {
+      "warm_ms": 2400,
+      "EI": "1",
+      "outcomes": {
+        "1": {
+          "untouched": {
+            "count": 0,
+            "first_ms": null
+          },
+          "sham": {
+            "count": 0,
+            "first_ms": null
+          },
+          "full": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "global_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "global_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "anatomy_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "anatomy_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "bands_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "bands_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "shuffled_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "shuffled_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "sections_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "sections_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "landmarks_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "landmarks_cross": {
+            "count": 2,
+            "first_ms": 41.1
+          },
+          "soma": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "apical": {
+            "count": 0,
+            "first_ms": null
+          },
+          "near": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "far": {
+            "count": 0,
+            "first_ms": null
+          },
+          "five": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "random5": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shift_global": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shift_bands": {
+            "count": 2,
+            "first_ms": 41.15
+          }
+        },
+        "0": {
+          "untouched": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "sham": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "full": {
+            "count": 0,
+            "first_ms": null
+          },
+          "global_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "global_cross": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "anatomy_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "anatomy_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "bands_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "bands_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shuffled_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "shuffled_cross": {
+            "count": 2,
+            "first_ms": 41.2
+          },
+          "sections_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "sections_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "landmarks_self": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "landmarks_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "soma": {
+            "count": 0,
+            "first_ms": null
+          },
+          "apical": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "near": {
+            "count": 0,
+            "first_ms": null
+          },
+          "far": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "five": {
+            "count": 0,
+            "first_ms": null
+          },
+          "random5": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "shift_global": {
+            "count": 2,
+            "first_ms": 41.15
+          },
+          "shift_bands": {
+            "count": 0,
+            "first_ms": null
+          }
+        }
+      }
+    },
+    {
+      "warm_ms": 2400,
+      "EI": "0",
+      "outcomes": {
+        "1": {
+          "untouched": {
+            "count": 0,
+            "first_ms": null
+          },
+          "sham": {
+            "count": 0,
+            "first_ms": null
+          },
+          "full": {
+            "count": 1,
+            "first_ms": 41.1
+          },
+          "global_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "global_cross": {
+            "count": 1,
+            "first_ms": 41.1
+          },
+          "anatomy_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "anatomy_cross": {
+            "count": 1,
+            "first_ms": 41.1
+          },
+          "bands_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "bands_cross": {
+            "count": 1,
+            "first_ms": 41.1
+          },
+          "shuffled_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "shuffled_cross": {
+            "count": 1,
+            "first_ms": 41.1
+          },
+          "sections_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "sections_cross": {
+            "count": 1,
+            "first_ms": 41.1
+          },
+          "landmarks_self": {
+            "count": 0,
+            "first_ms": null
+          },
+          "landmarks_cross": {
+            "count": 1,
+            "first_ms": 41.1
+          },
+          "soma": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "apical": {
+            "count": 0,
+            "first_ms": null
+          },
+          "near": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "far": {
+            "count": 0,
+            "first_ms": null
+          },
+          "five": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "random5": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shift_global": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shift_bands": {
+            "count": 1,
+            "first_ms": 41.15
+          }
+        },
+        "0": {
+          "untouched": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "sham": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "full": {
+            "count": 0,
+            "first_ms": null
+          },
+          "global_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "global_cross": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "anatomy_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "anatomy_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "bands_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "bands_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "shuffled_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "shuffled_cross": {
+            "count": 1,
+            "first_ms": 41.2
+          },
+          "sections_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "sections_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "landmarks_self": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "landmarks_cross": {
+            "count": 0,
+            "first_ms": null
+          },
+          "soma": {
+            "count": 0,
+            "first_ms": null
+          },
+          "apical": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "near": {
+            "count": 0,
+            "first_ms": null
+          },
+          "far": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "five": {
+            "count": 0,
+            "first_ms": null
+          },
+          "random5": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "shift_global": {
+            "count": 1,
+            "first_ms": 41.15
+          },
+          "shift_bands": {
+            "count": 0,
+            "first_ms": null
+          }
+        }
+      }
+    }
+  ],
+  "field_errors": {
+    "1200": {
+      "1": {
+        "untouched": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "sham": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "full": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "global_self": {
+          "rms_nM": 8.819377373810154,
+          "bias_nM": 5.414953352897404e-15
+        },
+        "global_cross": {
+          "rms_nM": 0.41319420008475005,
+          "bias_nM": -5.3121044012271116e-14
+        },
+        "anatomy_self": {
+          "rms_nM": 6.93389982156351,
+          "bias_nM": 3.952212706919923e-14
+        },
+        "anatomy_cross": {
+          "rms_nM": 0.07567493836391526,
+          "bias_nM": -8.992360745557322e-14
+        },
+        "bands_self": {
+          "rms_nM": 6.824606572377866,
+          "bias_nM": -8.016943925068882e-15
+        },
+        "bands_cross": {
+          "rms_nM": 0.07156710529460986,
+          "bias_nM": -5.099264209576092e-14
+        },
+        "shuffled_self": {
+          "rms_nM": 8.753725700900244,
+          "bias_nM": 1.1322175192421843e-14
+        },
+        "shuffled_cross": {
+          "rms_nM": 0.3995470018712861,
+          "bias_nM": -1.5981144797999156e-14
+        },
+        "sections_self": {
+          "rms_nM": 5.49152793615124,
+          "bias_nM": -1.4118409233786645e-15
+        },
+        "sections_cross": {
+          "rms_nM": 0.06190078219543518,
+          "bias_nM": -8.470180787929413e-16
+        },
+        "landmarks_self": {
+          "rms_nM": 12.893134807954699,
+          "bias_nM": 5.489266989539806
+        },
+        "landmarks_cross": {
+          "rms_nM": 0.8754710698752881,
+          "bias_nM": -0.365698401850569
+        },
+        "soma": {
+          "rms_nM": 7.143946884000125,
+          "bias_nM": 1.8586453209599771
+        },
+        "apical": {
+          "rms_nM": 6.3197404632069825,
+          "bias_nM": 1.1782953015749753
+        },
+        "near": {
+          "rms_nM": 7.129226311256434,
+          "bias_nM": 1.6077012466176188
+        },
+        "far": {
+          "rms_nM": 6.336341910487445,
+          "bias_nM": 1.4292393759173339
+        },
+        "five": {
+          "rms_nM": 6.754143782881032,
+          "bias_nM": 1.7181248150572481
+        },
+        "random5": {
+          "rms_nM": 9.535196367136537,
+          "bias_nM": 3.017302239493861
+        },
+        "shift_global": {
+          "rms_nM": 9.04168614025657,
+          "bias_nM": -5.836897770006292e-14
+        },
+        "shift_bands": {
+          "rms_nM": 6.783287490210696,
+          "bias_nM": -4.289768240607034e-14
+        }
+      },
+      "0": {
+        "untouched": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "sham": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "full": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "global_self": {
+          "rms_nM": 0.41319420008475005,
+          "bias_nM": -5.3121044012271116e-14
+        },
+        "global_cross": {
+          "rms_nM": 8.819377373810154,
+          "bias_nM": 5.414953352897404e-15
+        },
+        "anatomy_self": {
+          "rms_nM": 0.07567493836391526,
+          "bias_nM": -8.992360745557322e-14
+        },
+        "anatomy_cross": {
+          "rms_nM": 6.93389982156351,
+          "bias_nM": 3.952212706919923e-14
+        },
+        "bands_self": {
+          "rms_nM": 0.07156710529460986,
+          "bias_nM": -5.099264209576092e-14
+        },
+        "bands_cross": {
+          "rms_nM": 6.824606572377866,
+          "bias_nM": -8.016943925068882e-15
+        },
+        "shuffled_self": {
+          "rms_nM": 0.3995470018712861,
+          "bias_nM": -1.5981144797999156e-14
+        },
+        "shuffled_cross": {
+          "rms_nM": 8.753725700900244,
+          "bias_nM": 1.1322175192421843e-14
+        },
+        "sections_self": {
+          "rms_nM": 0.06190078219543518,
+          "bias_nM": -8.470180787929413e-16
+        },
+        "sections_cross": {
+          "rms_nM": 5.49152793615124,
+          "bias_nM": -1.4118409233786645e-15
+        },
+        "landmarks_self": {
+          "rms_nM": 0.8754710698752881,
+          "bias_nM": -0.365698401850569
+        },
+        "landmarks_cross": {
+          "rms_nM": 12.893134807954699,
+          "bias_nM": 5.489266989539806
+        },
+        "soma": {
+          "rms_nM": 7.143946884000125,
+          "bias_nM": -1.8586453209599771
+        },
+        "apical": {
+          "rms_nM": 6.3197404632069825,
+          "bias_nM": -1.1782953015749753
+        },
+        "near": {
+          "rms_nM": 7.129226311256434,
+          "bias_nM": -1.6077012466176188
+        },
+        "far": {
+          "rms_nM": 6.336341910487445,
+          "bias_nM": -1.4292393759173339
+        },
+        "five": {
+          "rms_nM": 6.754143782881032,
+          "bias_nM": -1.7181248150572481
+        },
+        "random5": {
+          "rms_nM": 9.535196367136537,
+          "bias_nM": -3.017302239493861
+        },
+        "shift_global": {
+          "rms_nM": 9.04168614025657,
+          "bias_nM": 5.836897770006292e-14
+        },
+        "shift_bands": {
+          "rms_nM": 6.783287490210695,
+          "bias_nM": 4.317897868414293e-14
+        }
+      }
+    },
+    "2400": {
+      "1": {
+        "untouched": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "sham": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "full": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "global_self": {
+          "rms_nM": 8.862193802529623,
+          "bias_nM": -7.623129135767253e-14
+        },
+        "global_cross": {
+          "rms_nM": 0.0779271623867062,
+          "bias_nM": 3.2711680461801077e-15
+        },
+        "anatomy_self": {
+          "rms_nM": 6.66846728150639,
+          "bias_nM": -5.232110772150218e-14
+        },
+        "anatomy_cross": {
+          "rms_nM": 0.07560247716654486,
+          "bias_nM": 4.144999550622409e-14
+        },
+        "bands_self": {
+          "rms_nM": 6.562836339053729,
+          "bias_nM": -1.3783517625557027e-14
+        },
+        "bands_cross": {
+          "rms_nM": 0.07149917153878974,
+          "bias_nM": -2.9527868095725545e-14
+        },
+        "shuffled_self": {
+          "rms_nM": 8.783177110731119,
+          "bias_nM": 2.672314641689628e-15
+        },
+        "shuffled_cross": {
+          "rms_nM": 0.07741841458575133,
+          "bias_nM": -3.733438921903309e-14
+        },
+        "sections_self": {
+          "rms_nM": 5.284880804362357,
+          "bias_nM": -2.4569344362011033e-15
+        },
+        "sections_cross": {
+          "rms_nM": 0.06184100153498755,
+          "bias_nM": -2.712832856151458e-15
+        },
+        "landmarks_self": {
+          "rms_nM": 13.631451285177574,
+          "bias_nM": 5.811386196227727
+        },
+        "landmarks_cross": {
+          "rms_nM": 0.07575729018348602,
+          "bias_nM": -0.030285348290809828
+        },
+        "soma": {
+          "rms_nM": 6.8696361844914176,
+          "bias_nM": 1.7905593325091793
+        },
+        "apical": {
+          "rms_nM": 6.306227005621942,
+          "bias_nM": 1.1757757608322523
+        },
+        "near": {
+          "rms_nM": 6.854386847167924,
+          "bias_nM": 1.5401302763500957
+        },
+        "far": {
+          "rms_nM": 6.322798534120841,
+          "bias_nM": 1.4262048169913357
+        },
+        "five": {
+          "rms_nM": 6.4890063374431035,
+          "bias_nM": 1.6544983739656427
+        },
+        "random5": {
+          "rms_nM": 9.32265293445301,
+          "bias_nM": 2.9477958713913055
+        },
+        "shift_global": {
+          "rms_nM": 8.840885502466385,
+          "bias_nM": 7.918490227743475e-14
+        },
+        "shift_bands": {
+          "rms_nM": 6.521512016048908,
+          "bias_nM": -1.589323971110147e-14
+        }
+      },
+      "0": {
+        "untouched": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "sham": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "full": {
+          "rms_nM": 0.0,
+          "bias_nM": 0.0
+        },
+        "global_self": {
+          "rms_nM": 0.0779271623867062,
+          "bias_nM": 3.2711680461801077e-15
+        },
+        "global_cross": {
+          "rms_nM": 8.862193802529623,
+          "bias_nM": -7.623129135767253e-14
+        },
+        "anatomy_self": {
+          "rms_nM": 0.07560247716654486,
+          "bias_nM": 4.144999550622409e-14
+        },
+        "anatomy_cross": {
+          "rms_nM": 6.66846728150639,
+          "bias_nM": -5.232110772150218e-14
+        },
+        "bands_self": {
+          "rms_nM": 0.07149917153878974,
+          "bias_nM": -2.9527868095725545e-14
+        },
+        "bands_cross": {
+          "rms_nM": 6.562836339053729,
+          "bias_nM": -1.3783517625557027e-14
+        },
+        "shuffled_self": {
+          "rms_nM": 0.07741841458575133,
+          "bias_nM": -3.733438921903309e-14
+        },
+        "shuffled_cross": {
+          "rms_nM": 8.783177110731119,
+          "bias_nM": 2.672314641689628e-15
+        },
+        "sections_self": {
+          "rms_nM": 0.06184100153498755,
+          "bias_nM": -2.712832856151458e-15
+        },
+        "sections_cross": {
+          "rms_nM": 5.284880804362357,
+          "bias_nM": -2.4569344362011033e-15
+        },
+        "landmarks_self": {
+          "rms_nM": 0.07575729018348602,
+          "bias_nM": -0.030285348290809828
+        },
+        "landmarks_cross": {
+          "rms_nM": 13.631451285177574,
+          "bias_nM": 5.811386196227727
+        },
+        "soma": {
+          "rms_nM": 6.8696361844914176,
+          "bias_nM": -1.7905593325091793
+        },
+        "apical": {
+          "rms_nM": 6.306227005621942,
+          "bias_nM": -1.1757757608322523
+        },
+        "near": {
+          "rms_nM": 6.854386847167924,
+          "bias_nM": -1.5401302763500957
+        },
+        "far": {
+          "rms_nM": 6.322798534120841,
+          "bias_nM": -1.4262048169913357
+        },
+        "five": {
+          "rms_nM": 6.4890063374431035,
+          "bias_nM": -1.6544983739656427
+        },
+        "random5": {
+          "rms_nM": 9.32265293445301,
+          "bias_nM": -2.9477958713913055
+        },
+        "shift_global": {
+          "rms_nM": 8.840885502466387,
+          "bias_nM": -7.960684669454365e-14
+        },
+        "shift_bands": {
+          "rms_nM": 6.521512016048908,
+          "bias_nM": 1.5752591572065173e-14
+        }
+      }
+    }
+  },
+  "summary": {
+    "scores": {
+      "untouched": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "sham": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "full": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "global_self": {
+        "matches": {
+          "1": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          }
+        },
+        "passed": false,
+        "strict": false
+      },
+      "global_cross": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 3,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": false,
+        "strict": false
+      },
+      "anatomy_self": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "anatomy_cross": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "bands_self": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "bands_cross": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "shuffled_self": {
+        "matches": {
+          "1": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          }
+        },
+        "passed": false,
+        "strict": false
+      },
+      "shuffled_cross": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 3,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": false,
+        "strict": false
+      },
+      "sections_self": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "sections_cross": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "landmarks_self": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "landmarks_cross": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "soma": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "apical": {
+        "matches": {
+          "1": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": false,
+        "strict": false
+      },
+      "near": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "far": {
+        "matches": {
+          "1": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": false,
+        "strict": false
+      },
+      "five": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": true,
+        "strict": true
+      },
+      "random5": {
+        "matches": {
+          "1": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": false,
+        "strict": false
+      },
+      "shift_global": {
+        "matches": {
+          "1": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          },
+          "0": {
+            "firing": 0,
+            "count": 0,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": false,
+        "strict": false
+      },
+      "shift_bands": {
+        "matches": {
+          "1": {
+            "firing": 4,
+            "count": 4,
+            "timed": 4,
+            "paired": 4
+          },
+          "0": {
+            "firing": 4,
+            "count": 4,
+            "timed": 0,
+            "paired": 0
+          }
+        },
+        "passed": true,
+        "strict": true
+      }
+    },
+    "decoders": {
+      "global": {
+        "values": 1,
+        "passed": false,
+        "strict": false
+      },
+      "anatomy": {
+        "values": 2,
+        "passed": true,
+        "strict": true
+      },
+      "bands": {
+        "values": 4,
+        "passed": true,
+        "strict": true
+      },
+      "shuffled": {
+        "values": 4,
+        "passed": false,
+        "strict": false
+      },
+      "sections": {
+        "values": 134,
+        "passed": true,
+        "strict": true
+      },
+      "landmarks": {
+        "values": 5,
+        "passed": true,
+        "strict": true
+      }
+    },
+    "smallest_firing": [
+      "anatomy"
+    ],
+    "smallest_strict": [
+      "anatomy"
+    ]
+  },
+  "descriptive": {
+    "source_nM": {
+      "1200": {
+        "1": {
+          "soma": 131.705,
+          "apical": 101.953,
+          "global": 102.987
+        },
+        "0": {
+          "soma": 97.81,
+          "apical": 100.027,
+          "global": 99.95
+        }
+      },
+      "2400": {
+        "1": {
+          "soma": 133.748,
+          "apical": 101.883,
+          "global": 102.99
+        },
+        "0": {
+          "soma": 99.924,
+          "apical": 100.028,
+          "global": 100.024
+        }
+      }
+    },
+    "soma_area_fraction": 0.03476240423724447,
+    "random5_has_soma": false,
+    "shuffled_soma_pool": 202
+  },
+  "max_error_uS": 2.033095913844818e-15,
+  "hashes": {
+    "1200-0.json": "1118e4ed7f8ea7a4f50b724aea8d52ed8831e005f59939810aa8dab8161182a5",
+    "1200-0.npz": "d0adaff6d94067c06a0d47687a3d8eff23571ef5ed8003c2c6cc9890d0e4e4ff",
+    "1200-1.json": "ce807b129b3b901971730e109bac85d7b5ed9129eb09b16f64db206a79a625be",
+    "1200-1.npz": "5fd60db8ab6dbbed3b05d75e52c505a9d030e39a3bb14285f2758ee40d292dbc",
+    "2400-0.json": "0f56263a6e1ac1bac3a2687d5ddb467da3e87f89565d78079723e1c685b425ff",
+    "2400-0.npz": "965dffdf2b647a002f6df97ecd1f02c6bc326e902c6d55d63fe9a8711ee412ec",
+    "2400-1.json": "356e595f079828588485597ee81a366b7548f1b5e55b7501ee88e836a3bf007e",
+    "2400-1.npz": "75d84ca1d6b50cf78772763dec7a4f8457ef1e956f0007ef193c48bf92e82177"
+  }
+}

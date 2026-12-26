@@ -417,3 +417,30 @@ keys 1 and 0 designate recipient histories. Size entries S and V count
 the soma node and remaining voltage nodes separately. A V edit writes
 both. C and G count calcium sites and individual density gate values.
 Stable count matches require the same target count at both warmups.
+
+## E06-D05
+
+Run `python -m unittest test_d05` for the public spatial fixtures and
+outcome checks. For native reproduction, retain the D03 and D04-B
+private relay 1 records matching the published commitments. Use the same
+environment with assertions enabled and no private/E06-D05 directory.
+
+```sh
+python d05.py
+python report_d05.py
+git diff --exit-code -- results/e06/d05.json
+```
+
+Four workers independently rebuild the two conditioned states for their
+warmup and incoming schedule. Each saves 46 branches. Only the report
+command is needed to audit existing archives. It checks field values,
+area-weighted means, parent controls, voltage crossings and reconstructed
+conductances. Geometry, event streams and full arrays stay private.
+
+In the JSON, EI indexes the incoming event schedule. Outcome keys 1 and 0
+are recipient histories. A null first latency denotes silence. Self and
+cross refer to the source of calcium. Each score's paired denominator
+includes only decisions where both observed and target cells fired.
+A strict match also requires all counts to agree. The field errors are
+area-weighted against the calcium source in nM, independent of EI. The
+descriptive section records post hoc summaries excluded from scoring.

@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E06-D04 calcium transfer](results/e06/d04.md) · [E06-D03 matched arrivals](results/e06/d03.md) · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
+Latest milestone · [E06-D05 spatial calcium](results/e06/d05.md) · [E06-D04 calcium transfer](results/e06/d04.md) · [E06-D03 matched arrivals](results/e06/d03.md) · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -379,3 +379,13 @@ model or learning task was tested. E07 remains blocked.
 
 [Protocol and archive failure](E06-D04.md) · [D04-B results](results/e06/d04.md) ·
 [Evidence](results/e06/d04.json)
+
+### E06-D05 · Spatial calcium
+
+Keeping cell 3's soma calcium and apical mean separate reproduced all
+16 matched counts for one history pair. The global mean made both
+states fire. Copying only the soma reversed firing in 8/8 comparisons,
+while copying the apical sites alone reversed 0/8. The teacher still
+evolved all 574 calcium sites after reconstruction. E07 remains blocked.
+
+[Protocol](E06-D05.md) · [Results](results/e06/d05.md) · [Evidence](results/e06/d05.json)
