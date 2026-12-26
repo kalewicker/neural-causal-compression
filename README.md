@@ -72,13 +72,48 @@ The 64 contrasts share shams and two historical inputs. They cannot supply
 a population uncertainty interval. Chemical feedback remained at 1 ms in
 the reductions. The free-run records lack a direct calcium endpoint.
 
+## E02 A2 · Chemical feedback sensitivity
+
+**Faster feedback did not restore the missing spike.** All 36 fresh traces
+completed under the [fixed protocol](A2.md). The 12 baseline trajectories
+reproduced every non-runtime field of A1 exactly before faster updates ran.
+The adapter tests passed, including edge ownership and the calcium derivative.
+No trials failed or were retried. Total measured trial-loop time was 11.14 s.
+
+Initial counts below are sham → full 134 ms block at a fixed 0.0125 ms
+electrical step. The native A1 reference changed from 4 → 5 in cell 1
+and 1 → 2 in cell 3. All 18 reduced-model contrasts therefore missed the
+reference effect by one spike. The delayed window was silent throughout.
+
+| Reduction | Cell | 1 ms | 0.5 ms | 0.25 ms |
+|---|---:|---:|---:|---:|
+| Pop19 | 1 | 4 → 4 | 4 → 4 | 4 → 4 |
+| Joint19 | 1 | 3 → 3 | 3 → 3 | 3 → 3 |
+| Blend75 | 1 | 3 → 3 | 3 → 3 | 3 → 3 |
+| Pop19 | 3 | 1 → 1 | 1 → 1 | 1 → 1 |
+| Joint19 | 3 | 1 → 1 | 1 → 1 | 1 → 1 |
+| Blend75 | 3 | 1 → 1 | 1 → 1 | 1 → 1 |
+
+Only the fourth Pop19 cell 1 sham spike moved, from 150.7125 to
+150.725 ms. Both faster cadences agreed on every spike time in all six
+pairs. A second detector recovered all 78 events from the stored −10 mV
+upward crossings. Predicted SK calcium and somatic voltage changed in all
+12 arms at each refinement. From 0.5 to 0.25 ms the largest within-trace
+RMS differences were 3.72e−7 mM across common SK node samples and
+0.00223 mV across soma samples. These are changes between cadences,
+not errors against the teacher. [Per-pair data and trace digests](results/a2/pairs.json)
+
+The result weakens the explanation that updating the frozen reservoir too
+slowly accounts for the discrepancy on these two inputs. It leaves open
+errors in the fitted chemistry, other electrical dynamics and their
+interaction. The protocol retains the historical one-tick offset between
+nominal boundaries and node sampling. There is no independent evidence
+here about learning, prevalence or a continuous-time limit.
+
 ### Next decision
 
-E02 A2 tests whether chemical sampling explains any reduced-model result.
-Validate interval decay, drive, arrival boundaries, impulse responses and
-1 ms legacy equivalence first. Stop on a failed check. Then compare at
-most 36 traces across three cadences, including 12 potentially reusable
-baselines. A3's 148-run grid would cost roughly 502 summed trial-loop
-seconds at 0.0125 ms by extrapolation from the two relevant models,
-before overhead or refinement. No model fitting or learning tournament
-has started.
+E02 A3 starts with the 148-trajectory reference and Pop19 onset × dose
+grid. Estimate about 502 summed loop seconds at 0.0125 ms before overhead
+and refinement. Check whether the extra spike spans neighboring settings
+and preserve count losses. Refine only neighboring settings with different
+outcomes. No A3 trials, model fitting or learning tournament have started.

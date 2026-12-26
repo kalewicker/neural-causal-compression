@@ -1,0 +1,1642 @@
+[
+  {
+    "model": "pop19",
+    "cell": 1,
+    "teacher_ms": [
+      [
+        135.39999999994532,
+        140.31249999994085,
+        144.83749999993674,
+        148.4999999999334
+      ],
+      [
+        135.39999999994532,
+        141.11249999994013,
+        146.2999999999354,
+        151.28749999993087,
+        156.92499999992575
+      ]
+    ],
+    "teacher_change": 1,
+    "cadences": [
+      {
+        "interval_ms": 1.0,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              135.44999999994528,
+              141.39999999993987,
+              146.47499999993525,
+              150.7124999999314
+            ],
+            "sha256": "c743f3ea8f753771a3df229107d059f94ae8f9561008dc425531f9334a07ab15",
+            "updates": 249,
+            "loop_s": 0.24639304215088487,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "parent_sha256": "e113e9d7d12ccc693e625200cae4fdf397d468fbf9d495a2b11baa1f25707db7",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "source_area",
+              "source_bar",
+              "source_ena",
+              "source_frac",
+              "source_i",
+              "source_ids",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              135.44999999994528,
+              141.51249999993976,
+              146.6249999999351,
+              151.01249999993112
+            ],
+            "sha256": "991a967cfa60f002d0aa6030b5c17e45c483dbe231728dd001061d4e02a66208",
+            "updates": 249,
+            "loop_s": 0.2517581251449883,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 5.551115123125783e-17,
+            "parent_sha256": "a475c289c3794dda4011084a0c5b5abc8ef6d28e2bc7553f16c7d1fd47f316c7",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          }
+        ],
+        "change": 0,
+        "gap": -1
+      },
+      {
+        "interval_ms": 0.5,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              135.44999999994528,
+              141.39999999993987,
+              146.47499999993525,
+              150.72499999993138
+            ],
+            "sha256": "28bb1d60979980cd81abed9674567435b6ccea93d027e4c193b717eaf618ccbf",
+            "updates": 497,
+            "loop_s": 0.28629954205825925,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0034544860336023606,
+              "sk_input_rms_mM": 6.939335011848527e-07
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              135.44999999994528,
+              141.51249999993976,
+              146.6249999999351,
+              151.01249999993112
+            ],
+            "sha256": "6cb0c2e3acc6182067a6a4356cfa9403416505e5f60c1513b43a5f98589df0d6",
+            "updates": 497,
+            "loop_s": 0.28865320794284344,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 5.551115123125783e-17,
+            "vs_previous": {
+              "soma_rms_mV": 0.003036088010449133,
+              "sk_input_rms_mM": 6.868682608272787e-07
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                135.44999999994528,
+                141.39999999993987,
+                146.47499999993525,
+                150.7124999999314
+              ],
+              [
+                135.44999999994528,
+                141.51249999993976,
+                146.6249999999351,
+                151.01249999993112
+              ],
+              [
+                135.44999999994528,
+                141.39999999993987,
+                146.47499999993525,
+                150.72499999993138
+              ],
+              [
+                135.44999999994528,
+                141.51249999993976,
+                146.6249999999351,
+                151.01249999993112
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.012499999999988631,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      },
+      {
+        "interval_ms": 0.25,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              135.44999999994528,
+              141.39999999993987,
+              146.47499999993525,
+              150.72499999993138
+            ],
+            "sha256": "a35e7ca4ed68ebf751f6a4cdc213997a69e49738f9c7a17832bdadcac0d2e7f4",
+            "updates": 993,
+            "loop_s": 0.33003670861944556,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0018776278713855071,
+              "sk_input_rms_mM": 3.448057751332296e-07
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              135.44999999994528,
+              141.51249999993976,
+              146.6249999999351,
+              151.01249999993112
+            ],
+            "sha256": "6c7b53a1362e1a8933988df8cb2f3413225cec6a26551dca43a5356e5d09d252",
+            "updates": 993,
+            "loop_s": 0.34443804202601314,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 5.551115123125783e-17,
+            "vs_previous": {
+              "soma_rms_mV": 0.0022214516989719647,
+              "sk_input_rms_mM": 3.268348893025076e-07
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                135.44999999994528,
+                141.39999999993987,
+                146.47499999993525,
+                150.72499999993138
+              ],
+              [
+                135.44999999994528,
+                141.51249999993976,
+                146.6249999999351,
+                151.01249999993112
+              ],
+              [
+                135.44999999994528,
+                141.39999999993987,
+                146.47499999993525,
+                150.72499999993138
+              ],
+              [
+                135.44999999994528,
+                141.51249999993976,
+                146.6249999999351,
+                151.01249999993112
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "pop19",
+    "cell": 3,
+    "teacher_ms": [
+      [
+        141.71249999993958
+      ],
+      [
+        141.72499999993957,
+        145.649999999936
+      ]
+    ],
+    "teacher_change": 1,
+    "cadences": [
+      {
+        "interval_ms": 1.0,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              141.22499999994002
+            ],
+            "sha256": "582e488ff0422f7d7b0a0af4c263b688431ae5c05f7c1f2b6cd839f070847bfe",
+            "updates": 249,
+            "loop_s": 0.2781886672601104,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "parent_sha256": "bee5532aaaadde81e65ddbf9fac8679aae3d8e4002c385e535889af091d76f5e",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "source_area",
+              "source_bar",
+              "source_ena",
+              "source_frac",
+              "source_i",
+              "source_ids",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              141.22499999994002
+            ],
+            "sha256": "84a7f661eaf756e0ef744d623e2de0436070e695879152563d4a6d37aec05838",
+            "updates": 249,
+            "loop_s": 0.29028787510469556,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 0.0,
+            "parent_sha256": "c37ee14036b807bfa141787d0b8fa479ab46b8f4b0c8952cddda25fac741d33f",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          }
+        ],
+        "change": 0,
+        "gap": -1
+      },
+      {
+        "interval_ms": 0.5,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              141.22499999994002
+            ],
+            "sha256": "a62cc9ff4d0a776abc13a872820e9d0798d8c36f035edb1da6707d2276ac2bed",
+            "updates": 497,
+            "loop_s": 0.31927791703492403,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0008806192155152957,
+              "sk_input_rms_mM": 7.869473596750357e-08
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              141.22499999994002
+            ],
+            "sha256": "5facf70a91ce7854ce6c2a7c1a40b50a7131586f576be58ba06feed8ae1f3094",
+            "updates": 497,
+            "loop_s": 0.3378343749791384,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 0.0,
+            "vs_previous": {
+              "soma_rms_mV": 0.0008879916263431682,
+              "sk_input_rms_mM": 7.846981769257494e-08
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                141.22499999994002
+              ],
+              [
+                141.22499999994002
+              ],
+              [
+                141.22499999994002
+              ],
+              [
+                141.22499999994002
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      },
+      {
+        "interval_ms": 0.25,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              141.22499999994002
+            ],
+            "sha256": "3d7f2ee0bf0207d04ef5703f1369bc08c8721e1e29da9b337c73055e3664f51f",
+            "updates": 993,
+            "loop_s": 0.3587198331952095,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0004393136336494874,
+              "sk_input_rms_mM": 3.898663739412256e-08
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              141.22499999994002
+            ],
+            "sha256": "beacff1a7f6822dba437fd5c73a739da7831231b9adb0804753d5b206989f465",
+            "updates": 993,
+            "loop_s": 0.37702825013548136,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 0.0,
+            "vs_previous": {
+              "soma_rms_mV": 0.00044299016116060985,
+              "sk_input_rms_mM": 3.893975151176922e-08
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                141.22499999994002
+              ],
+              [
+                141.22499999994002
+              ],
+              [
+                141.22499999994002
+              ],
+              [
+                141.22499999994002
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "joint19",
+    "cell": 1,
+    "teacher_ms": [
+      [
+        135.39999999994532,
+        140.31249999994085,
+        144.83749999993674,
+        148.4999999999334
+      ],
+      [
+        135.39999999994532,
+        141.11249999994013,
+        146.2999999999354,
+        151.28749999993087,
+        156.92499999992575
+      ]
+    ],
+    "teacher_change": 1,
+    "cadences": [
+      {
+        "interval_ms": 1.0,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              135.79999999994496,
+              140.87499999994034,
+              144.4374999999371
+            ],
+            "sha256": "810192741a82069913e121dbaa3bffbad7716bf1dca51f23c82a435e2622c631",
+            "updates": 249,
+            "loop_s": 0.24449491733685136,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "parent_sha256": "adde104de468c41a7ba31335289ebdc6184136cf3601f342a9886186156dda72",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "source_area",
+              "source_bar",
+              "source_ena",
+              "source_frac",
+              "source_i",
+              "source_ids",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              135.81249999994495,
+              140.94999999994027,
+              144.81249999993676
+            ],
+            "sha256": "912bd582db7e6a0c5d08591df2812bc2e5a1513c1e294ef9214fd6199b77393c",
+            "updates": 249,
+            "loop_s": 0.25449424982070923,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.01250000000002,
+              164.01250000000002
+            ],
+            "max_dose_error_uS": 5.551115123125783e-17,
+            "parent_sha256": "a607e9a04cad5a4c1c9ede583ba3bd9462e8c04b0385dc37cb9e4a696240f6ae",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          }
+        ],
+        "change": 0,
+        "gap": -1
+      },
+      {
+        "interval_ms": 0.5,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              135.79999999994496,
+              140.87499999994034,
+              144.4374999999371
+            ],
+            "sha256": "4ed67d9f48deb195b6d98e6e35d55bb1a3e43865428d5371b3498f98eeb0ba9e",
+            "updates": 497,
+            "loop_s": 0.2750006248243153,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.001912549977550406,
+              "sk_input_rms_mM": 6.787215216126538e-07
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              135.81249999994495,
+              140.94999999994027,
+              144.81249999993676
+            ],
+            "sha256": "a16d96cf17867d3c701a0beaf46f0e352ec65b8f8eeb945a53d6a6aec53079f3",
+            "updates": 497,
+            "loop_s": 0.28372279135510325,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.01250000000002,
+              164.01250000000002
+            ],
+            "max_dose_error_uS": 5.551115123125783e-17,
+            "vs_previous": {
+              "soma_rms_mV": 0.0027179744702147887,
+              "sk_input_rms_mM": 7.468940190880542e-07
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                135.79999999994496,
+                140.87499999994034,
+                144.4374999999371
+              ],
+              [
+                135.81249999994495,
+                140.94999999994027,
+                144.81249999993676
+              ],
+              [
+                135.79999999994496,
+                140.87499999994034,
+                144.4374999999371
+              ],
+              [
+                135.81249999994495,
+                140.94999999994027,
+                144.81249999993676
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      },
+      {
+        "interval_ms": 0.25,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              135.79999999994496,
+              140.87499999994034,
+              144.4374999999371
+            ],
+            "sha256": "ad63a9408cba83736c30b565207e03b0c2d5d9a815fbcfe995394463838f5d00",
+            "updates": 993,
+            "loop_s": 0.32942233281210065,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0013339853936884735,
+              "sk_input_rms_mM": 3.716194919706638e-07
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              135.81249999994495,
+              140.94999999994027,
+              144.81249999993676
+            ],
+            "sha256": "9bbd3b80e92885e43e5cf6eafd68b6c0956578a584d070f070bffd3348a5110c",
+            "updates": 993,
+            "loop_s": 0.32809879211708903,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.01250000000002,
+              164.01250000000002
+            ],
+            "max_dose_error_uS": 5.551115123125783e-17,
+            "vs_previous": {
+              "soma_rms_mV": 0.0013472398282425738,
+              "sk_input_rms_mM": 3.707949990695311e-07
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                135.79999999994496,
+                140.87499999994034,
+                144.4374999999371
+              ],
+              [
+                135.81249999994495,
+                140.94999999994027,
+                144.81249999993676
+              ],
+              [
+                135.79999999994496,
+                140.87499999994034,
+                144.4374999999371
+              ],
+              [
+                135.81249999994495,
+                140.94999999994027,
+                144.81249999993676
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "joint19",
+    "cell": 3,
+    "teacher_ms": [
+      [
+        141.71249999993958
+      ],
+      [
+        141.72499999993957,
+        145.649999999936
+      ]
+    ],
+    "teacher_change": 1,
+    "cadences": [
+      {
+        "interval_ms": 1.0,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              141.5874999999397
+            ],
+            "sha256": "0c8934dd6d692d83836238b5e1a61dd23109334225222dc52ab208a0c3c4b076",
+            "updates": 249,
+            "loop_s": 0.2821406661532819,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "parent_sha256": "44fb51438204bba67e4843302cfa29daac8e54fc928bad64ce275de477e642ef",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "source_area",
+              "source_bar",
+              "source_ena",
+              "source_frac",
+              "source_i",
+              "source_ids",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              141.61249999993967
+            ],
+            "sha256": "ceba74dda2c59dceab07a039d4a7e3abb3a0332b5f879756acbb758789548850",
+            "updates": 249,
+            "loop_s": 0.28896808298304677,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 0.0,
+            "parent_sha256": "f5e295afce94fe867263b7a130986af1e344133437948721751242e43c41f795",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          }
+        ],
+        "change": 0,
+        "gap": -1
+      },
+      {
+        "interval_ms": 0.5,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              141.5874999999397
+            ],
+            "sha256": "b8d48d8b412a881caa4dc1ea1e7e17f0a22814ebe4dc817c37ccce0200dda46a",
+            "updates": 497,
+            "loop_s": 0.35939154122024775,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0010488505671535603,
+              "sk_input_rms_mM": 8.107309555271802e-08
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              141.61249999993967
+            ],
+            "sha256": "f4c5877cfabf89aa9e5fd0f2b20c0de4c49c688185bfaa0087d93404ea422b8a",
+            "updates": 497,
+            "loop_s": 0.326429707929492,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 0.0,
+            "vs_previous": {
+              "soma_rms_mV": 0.0010488431061375062,
+              "sk_input_rms_mM": 7.997219548673714e-08
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                141.5874999999397
+              ],
+              [
+                141.61249999993967
+              ],
+              [
+                141.5874999999397
+              ],
+              [
+                141.61249999993967
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      },
+      {
+        "interval_ms": 0.25,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              141.5874999999397
+            ],
+            "sha256": "c5e04715cb673ef5610fb36586e44094c034a1ba7e8677db03edd05e70ca8ff8",
+            "updates": 993,
+            "loop_s": 0.3740905001759529,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0005233699580918362,
+              "sk_input_rms_mM": 4.081289958588588e-08
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              141.61249999993967
+            ],
+            "sha256": "ec660b6df0ea219bb17245b786f824914b5d42be7d537432deb30d0a32c3c3a0",
+            "updates": 993,
+            "loop_s": 0.37965629203245044,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 0.0,
+            "vs_previous": {
+              "soma_rms_mV": 0.0005230485465297491,
+              "sk_input_rms_mM": 4.03962117923088e-08
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                141.5874999999397
+              ],
+              [
+                141.61249999993967
+              ],
+              [
+                141.5874999999397
+              ],
+              [
+                141.61249999993967
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "blend75",
+    "cell": 1,
+    "teacher_ms": [
+      [
+        135.39999999994532,
+        140.31249999994085,
+        144.83749999993674,
+        148.4999999999334
+      ],
+      [
+        135.39999999994532,
+        141.11249999994013,
+        146.2999999999354,
+        151.28749999993087,
+        156.92499999992575
+      ]
+    ],
+    "teacher_change": 1,
+    "cadences": [
+      {
+        "interval_ms": 1.0,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              135.72499999994503,
+              140.7999999999404,
+              144.6624999999369
+            ],
+            "sha256": "2f1ea0bc28ab91f15d587dd1b82cb8c9e4fa922fceb261f8f1ecc65586a70e47",
+            "updates": 249,
+            "loop_s": 0.24979637516662478,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "parent_sha256": "5b67e1835b1c723578277593b2c5ac9802a1e612afb466277e9362c7ba722607",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "source_area",
+              "source_bar",
+              "source_ena",
+              "source_frac",
+              "source_i",
+              "source_ids",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              135.72499999994503,
+              141.0374999999402,
+              145.39999999993623
+            ],
+            "sha256": "349d6e3b6f2c8203822acb4dbe6f038e3cd2dea18f71e9d90a7bf346a944ab5d",
+            "updates": 249,
+            "loop_s": 0.25875099981203675,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.01250000000002,
+              164.01250000000002
+            ],
+            "max_dose_error_uS": 5.551115123125783e-17,
+            "parent_sha256": "cd9e617cdd60a99ca97ba38238d3c240f8b81495dd8c477630ec1cfbc68c4d88",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          }
+        ],
+        "change": 0,
+        "gap": -1
+      },
+      {
+        "interval_ms": 0.5,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              135.72499999994503,
+              140.7999999999404,
+              144.6624999999369
+            ],
+            "sha256": "54bfcaca1ddd764099660e2450ec40a9ab967d3945ce8db612fa90dd9bbd727b",
+            "updates": 497,
+            "loop_s": 0.2855224166996777,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0026786765681356115,
+              "sk_input_rms_mM": 7.442174953604025e-07
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              135.72499999994503,
+              141.0374999999402,
+              145.39999999993623
+            ],
+            "sha256": "ea15deb10e323339906c63365ea7641ec5169efb2ae66b8adb4a91754c8caa11",
+            "updates": 497,
+            "loop_s": 0.29154558340087533,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.01250000000002,
+              164.01250000000002
+            ],
+            "max_dose_error_uS": 5.551115123125783e-17,
+            "vs_previous": {
+              "soma_rms_mV": 0.0018328087009274877,
+              "sk_input_rms_mM": 6.546317896224926e-07
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                135.72499999994503,
+                140.7999999999404,
+                144.6624999999369
+              ],
+              [
+                135.72499999994503,
+                141.0374999999402,
+                145.39999999993623
+              ],
+              [
+                135.72499999994503,
+                140.7999999999404,
+                144.6624999999369
+              ],
+              [
+                135.72499999994503,
+                141.0374999999402,
+                145.39999999993623
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      },
+      {
+        "interval_ms": 0.25,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              135.72499999994503,
+              140.7999999999404,
+              144.6624999999369
+            ],
+            "sha256": "4e19d1b550b682d1e9d746590f39893203a9166043b2948fb18e83c1fa77f3a3",
+            "updates": 993,
+            "loop_s": 0.3123130830936134,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0006353737666671654,
+              "sk_input_rms_mM": 3.22196486397429e-07
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              135.72499999994503,
+              141.0374999999402,
+              145.39999999993623
+            ],
+            "sha256": "c6eb22ba6ab2bfecd5a9b0e3aea39c4fdd8315348099c83c905d293e3428a20a",
+            "updates": 993,
+            "loop_s": 0.32394312508404255,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.01250000000002,
+              164.01250000000002
+            ],
+            "max_dose_error_uS": 5.551115123125783e-17,
+            "vs_previous": {
+              "soma_rms_mV": 0.000929263760943489,
+              "sk_input_rms_mM": 3.3116253077498266e-07
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                135.72499999994503,
+                140.7999999999404,
+                144.6624999999369
+              ],
+              [
+                135.72499999994503,
+                141.0374999999402,
+                145.39999999993623
+              ],
+              [
+                135.72499999994503,
+                140.7999999999404,
+                144.6624999999369
+              ],
+              [
+                135.72499999994503,
+                141.0374999999402,
+                145.39999999993623
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "model": "blend75",
+    "cell": 3,
+    "teacher_ms": [
+      [
+        141.71249999993958
+      ],
+      [
+        141.72499999993957,
+        145.649999999936
+      ]
+    ],
+    "teacher_change": 1,
+    "cadences": [
+      {
+        "interval_ms": 1.0,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              141.72499999993957
+            ],
+            "sha256": "305ea96ce9014508fa20ba1da5ce6e901da2b5c42fe3fbcb35a2b4a3db8d256f",
+            "updates": 249,
+            "loop_s": 0.2868374581448734,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "parent_sha256": "0e5305d7f4930e84a93be10a60644b8a93bb0874d83575a0f494260f9508804a",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "source_area",
+              "source_bar",
+              "source_ena",
+              "source_frac",
+              "source_i",
+              "source_ids",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              141.76249999993954
+            ],
+            "sha256": "d07f8663d9f0a52f25981f53b28ed062dcdd1a15c2d6c0ffbcac053991bb4b22",
+            "updates": 249,
+            "loop_s": 0.3038463331758976,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 0.0,
+            "parent_sha256": "4cf75aaab9486631df8c1b8b55ec047cae89db4b315f961bde17e1cc8fd285a6",
+            "exact_fields": [
+              "I",
+              "actual_delta_mass",
+              "axial",
+              "clamp_i",
+              "delta",
+              "group",
+              "injected",
+              "mass",
+              "oracle1",
+              "oracle2",
+              "ports",
+              "pulse_time",
+              "soma",
+              "spikes",
+              "stage",
+              "std",
+              "t",
+              "timing_error",
+              "v"
+            ]
+          }
+        ],
+        "change": 0,
+        "gap": -1
+      },
+      {
+        "interval_ms": 0.5,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              141.72499999993957
+            ],
+            "sha256": "95fa6a4aacd8959aa65f2a696c94bfcc4692dc24e7f574086b9addabd671b80b",
+            "updates": 497,
+            "loop_s": 0.3183740829117596,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0010263619623223227,
+              "sk_input_rms_mM": 8.059497797249709e-08
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              141.76249999993954
+            ],
+            "sha256": "5d3f370449cd92f1c83caa5d55de2f30cee55a4ebafd5ea67d17f686651aa1c3",
+            "updates": 497,
+            "loop_s": 0.33199312537908554,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 0.0,
+            "vs_previous": {
+              "soma_rms_mV": 0.0010294894509498735,
+              "sk_input_rms_mM": 8.064682472782897e-08
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                141.72499999993957
+              ],
+              [
+                141.76249999993954
+              ],
+              [
+                141.72499999993957
+              ],
+              [
+                141.76249999993954
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      },
+      {
+        "interval_ms": 0.25,
+        "arms": [
+          {
+            "mode": "sham",
+            "spikes_ms": [
+              141.72499999993957
+            ],
+            "sha256": "2b585e4d1e7d2a3b0fc46f28ddcb4513e46e9e1ff821a410a6a39d4e97551759",
+            "updates": 993,
+            "loop_s": 0.37121054204180837,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "vs_previous": {
+              "soma_rms_mV": 0.0005120785104054103,
+              "sk_input_rms_mM": 4.0640552388660885e-08
+            }
+          },
+          {
+            "mode": "cond",
+            "spikes_ms": [
+              141.76249999993954
+            ],
+            "sha256": "b2f91da57d09cedb6b781fbd8384231a80ff82bb415075093c11a8102895fb57",
+            "updates": 993,
+            "loop_s": 0.37325187493115664,
+            "max_clock_error_ms": 1.570981573995045e-10,
+            "active_ms": [
+              134.0,
+              164.0
+            ],
+            "max_dose_error_uS": 0.0,
+            "vs_previous": {
+              "soma_rms_mV": 0.0005136718496911908,
+              "sk_input_rms_mM": 4.053270670546012e-08
+            }
+          }
+        ],
+        "change": 0,
+        "gap": -1,
+        "vs_previous": {
+          "initial": {
+            "times_ms": [
+              [
+                141.72499999993957
+              ],
+              [
+                141.76249999993954
+              ],
+              [
+                141.72499999993957
+              ],
+              [
+                141.76249999993954
+              ]
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          },
+          "delayed": {
+            "times_ms": [
+              [],
+              [],
+              [],
+              []
+            ],
+            "count_changes": [
+              0,
+              0
+            ],
+            "max_shift_ms": 0.0,
+            "resolved": true
+          }
+        }
+      }
+    ]
+  }
+]
