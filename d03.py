@@ -15,7 +15,7 @@ def source(events,edge):
     return events["spikes"][edge["src"]] if "site" in edge else events["inhib"]
 
 
-def run(ctx,warm,smoke=False,branch_panel=None):
+def run(ctx,warm,smoke=False,branch_panel=None,observe=None):
     import network15 as n
     h = n.h
     spec,actions = design(ctx)
@@ -123,6 +123,8 @@ def run(ctx,warm,smoke=False,branch_panel=None):
         assert not any(len(c.spikes) for c in cells)
 
     amp = PANEL[ctx]
+    if observe is not None:
+        observe(cells)
     initialize(amp)
     rest = checkpoint()
     rows,traces,points = {},{},{}
