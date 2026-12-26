@@ -3,6 +3,8 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
+Latest result · [A3 transition map and control experiments](#e02-a3--transition-map)
+
 ## E01 and E02 A1 · Historical development evidence
 
 **Full blockade still produced one extra spike in each reference cell
@@ -110,10 +112,100 @@ interaction. The protocol retains the historical one-tick offset between
 nominal boundaries and node sampling. There is no independent evidence
 here about learning, prevalence or a continuous-time limit.
 
-### Next decision
+## E02 A3 · Transition map
 
-E02 A3 starts with the 148-trajectory reference and Pop19 onset × dose
-grid. Estimate about 502 summed loop seconds at 0.0125 ms before overhead
-and refinement. Check whether the extra spike spans neighboring settings
-and preserve count losses. Refine only neighboring settings with different
-outcomes. No A3 trials, model fitting or learning tournament have started.
+**The extra spike occupies several neighboring settings in both reference
+cells.** Pop19 missed every gain on the Phase 26 grid. Its response changed
+on a different drive, which limits how broadly this finding applies.
+
+![Sampled onset and dose settings for reference and Pop19 in each cell](results/a3/transition.png)
+
+Circles show the 36 scheduled settings per cell and model. Diamonds show
+a single refinement of adjacent settings with different counts. The
+denominators exclude those selected midpoints. The axes show actual
+onset times and the fraction of the targeted g1 conductance removed.
+
+| Historical input | Reference gains | Pop19 gains | Last gain → next unchanged onset at 75% and 100% |
+|---|---:|---:|---|
+| Cell 1 | 6/36 | 0/36 | 135 → 136 ms |
+| Cell 3 | 10/36 | 0/36 | 142 → 144 ms |
+
+At 134 ms, both reference cells gained one spike at 62.5% removal and
+neither gained at 50%. All 12 reference midpoint probes gained one spike.
+All corresponding Pop19 midpoints kept their sham count. These brackets
+describe adjacent samples. They do not establish a unique threshold or
+exclude changes between unchanged endpoints. Only the A1 subset underwent
+electrical refinement. Near-boundary settings may move with timestep.
+
+### What the controls changed
+
+* At 134 ms, shortening full g1 removal to 3 ms still changed cell 1
+  from 4 to 5. Full 30 ms removal of neighboring g0 did too. Neither
+  control added a spike in cell 3. Neither model changed counts for
+  either control at 144 or 159 ms. A cell 1 gain alone cannot identify
+  a specific requirement for sustained g1 removal.
+* With release fixed at 164 ms, the reference gained a spike in both
+  cells at 130 and 134 ms and neither at 144 or 159 ms. Pop19 never
+  gained. The onset pattern persisted when release time was held fixed.
+* Under the Phase 25 free drive with a 148 ms pulse, cell 1 gained one
+  spike in both models (reference 4 → 5, Pop19 3 → 4). Their terminal
+  intervention spikes were 172.5 and 164.575 ms respectively. Equal
+  count effects coexist with different spike trains. In cell 3 only
+  the reference gained (1 → 2). The 171 ms pulse changed no counts.
+  This used Phase 25 drive knots through 248 ms and the A3 intervention.
+
+### New paired inputs
+
+We independently varied soma and dendrite amplitudes within ±5% and
+shifted the whole stimulus by an integer −2 to +2 ms. The pulse stayed
+at 134 ms. Each cell had eight independent inputs shared across models
+and doses. [Screen data](results/a3/screen.csv) · [Dose brackets](results/a3/brackets.csv)
+
+| Cell and model | Gains at 50% | Gains at 75% | Gains at 100% | Median last spike at 100% |
+|---|---:|---:|---:|---:|
+| Cell 1 reference | 0/8 | 8/8 | 8/8 | 157.14 ms |
+| Cell 1 Pop19 | 0/8 | 0/8 | 0/8 | 151.48 ms |
+| Cell 3 reference | 0/8 | 8/8 | 8/8 | 145.59 ms |
+| Cell 3 Pop19 | 0/8 | 0/8 | 0/8 | 141.14 ms |
+
+Each gain was one spike. Each reference input changed between the sampled
+50% and 75% doses. No Pop19 input changed. The paired count-effect gap
+(Pop19 minus reference) was −1 on each input at both high doses and zero
+at 50%. The descriptive 95% Wilson intervals are 67.6–100% for 8/8 and
+0–32.4% for 0/8. The screen supports local repeatability under these
+small perturbations. The same eight inputs recur across doses, and this
+distribution does not represent a learning task.
+
+### First-spike triggers
+
+All 12 event-triggered trials fired their trigger, with zero unmatched
+pairs. At +0.5 ms, cell 3's reference pulse began at 142.2125 ms after
+a first spike at 141.7125 ms. A second spike appeared at 145.575 ms.
+Pop19 stayed at one spike. Neither +2 nor +5 ms changed counts. Cell 1
+showed no gain for any post-spike trigger in either model. The 134 ms
+fixed-clock controls under the direct scheduler reproduced all four grid
+spike arrays exactly. The density recorder's last active sample was one
+tick earlier (163.9875 versus 164 ms). Keep the two schedulers distinct.
+
+### Audit and decision
+
+[Protocol](A3.md) · [Four-arm contrasts](results/a3/effects.csv) ·
+[Spike trains and trace hashes](results/a3/records.json) ·
+[Drive records](results/a3/drives.json) · [Reproduction](REPRODUCE.md#a3)
+
+All 364 scheduled trajectories completed once (148 grid, 24 refinement,
+48 controls and stress, 128 new-input, 16 trigger and clock). They yield
+162 paired contrasts using 40 shams. No failures, retries, spike losses
+or delayed-window spikes occurred. Summed simulation loops took 656.19 s.
+The audit checked 971 spike times against soma crossings. Clamp current
+error was below 3.78e−10 nA against half-step interpolation, and maximum
+sampled removal error was below 8.89e−16 µS. The eight initial anchors
+passed the A1 spike and voltage checks. All 20 overlapping A1 spike
+arrays matched. The raw traces remain local.
+
+**Carry cell 3 forward for E14 once a teacher task and event relay are
+validated.** Its +0.5 ms case preserves the first spike while changing
+the second. Use +2 ms as a nearby no-count-change control. Cell 1 is
+useful for testing timing and count together. A3 supports neither a new
+sodium population nor a conclusion about learning. The next engineering
+step is E03, verifying minimal common adapters against native shams.

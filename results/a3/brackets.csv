@@ -1,0 +1,17 @@
+model,cell,drive,low,high,before,after
+reference,1,j0,0.5,0.75,4,5
+reference,1,j1,0.5,0.75,4,5
+reference,1,j2,0.5,0.75,4,5
+reference,1,j3,0.5,0.75,4,5
+reference,1,j4,0.5,0.75,4,5
+reference,1,j5,0.5,0.75,4,5
+reference,1,j6,0.5,0.75,4,5
+reference,1,j7,0.5,0.75,4,5
+reference,3,j0,0.5,0.75,1,2
+reference,3,j1,0.5,0.75,1,2
+reference,3,j2,0.5,0.75,1,2
+reference,3,j3,0.5,0.75,1,2
+reference,3,j4,0.5,0.75,1,2
+reference,3,j5,0.5,0.75,1,2
+reference,3,j6,0.5,0.75,1,2
+reference,3,j7,0.5,0.75,1,2

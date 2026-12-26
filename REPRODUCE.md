@@ -82,3 +82,53 @@ feedback clocks, sampled dose, pre-onset agreement, event assignment and
 voltage crossings before writing results/a2/pairs.json. Digests include
 runtime and will change on a fresh replay. The public tests read only the
 published measurements and do not need NEURON or the Phase 26 archives.
+
+## A3
+
+[Protocol](A3.md) and simulation code were committed at d0cf411 before
+the first launch. Use the same A1 checkout and Python environment as for
+A2. Keep the saved fine A1 anchors. The runner verifies the local build
+and input hashes from environment.json and requires a fresh private/a3
+directory. It creates that directory itself. Use a new checkout for any
+independent replication.
+
+```sh
+python -m unittest test_a3.Design
+python a3_run.py
+python a3_analysis.py
+python plot_a3.py
+python -m unittest -v
+```
+
+Workers use at most four simultaneous processes and one numerical
+library thread each. The runner saves the fixed schedule at launch and
+emits separate worker plans, including the dynamically selected midpoint
+list. Each worker shares only one model and morphology. It writes an NPZ
+before validation and atomically publishes the JSON receipt on success.
+There is no automatic retry. Compare plan IDs, NPZs and receipts on any
+interruption. A3 records sampled density directly, whereas A1 also
+estimated the lag of the ionic current. The first and last active samples
+in A3 refer to the density recorder, not an inferred current edge.
+
+The analyzer rechecks each saved trace, drive pairing and coverage.
+[records.json](results/a3/records.json) contains all spike trains in ms,
+raw file hashes and pulse diagnostics. The per-trial loop seconds exclude
+initialization, validation and storage. Hashes refer to this run.
+[drives.json](results/a3/drives.json) gives each drive as nonzero rows of
+the 249 × 6 input array, each prefixed by its integer time in ms. Omitted
+rows are zero. Parameters give soma and dendrite multipliers followed by
+drive shift in ms. The six recorded clamp currents are checked against
+linear interpolation at the preceding half step. All local NPZ files
+retain these currents and sampled removal at electrical resolution.
+
+[effects.csv](results/a3/effects.csv) contains both model IDs, counts
+and signed changes for each intervention. Join by ID to recover the sham
+ID and exact times. A positive gap means a larger change in Pop19.
+The fixed-release 134 ms point uses the grid row with full removal.
+[screen.csv](results/a3/screen.csv) summarizes the eight inputs per cell
+at each dose. Terminal time is the last spike in the initial window among
+nonempty intervention arms. [brackets.csv](results/a3/brackets.csv)
+lists each adjacent pair of sampled doses with an observed count change.
+A missing row means no observed change on that interval. The public
+tests reconstruct these three tables without the historical archives.
+The optional plot script requires Matplotlib.
