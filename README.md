@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
+Latest milestone · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -314,8 +314,20 @@ a validated intervention adapter and a separate execution lock.
 For confirmation, each cell needs at least 29 nonzero teacher responses
 with zero count-change errors under the 40-history budget. A false change
 on any teacher-null history fails the gate. Late g1 and apical SK effects
-are secondary checks. E06 next checks legacy plasticity and pilots the
-choice task with the teacher alone before learning sign-off.
+are secondary checks.
 
-[Protocol](E05.md) · [Historical contrasts](results/e05/historical.json) ·
-[Public assignments](results/e05/manifest.json) · [Lock](results/e05/lock.json)
+## E06 · Teacher pilot
+
+**The legacy plasticity check passed. The choice task failed before
+learning could begin.** All 256 decisions across four paired blocks and
+four arms had zero spikes in both outputs. No eligible updates occurred.
+The teacher's probability of the correct action stayed at 0.50 in both
+acquisition and reversal. E07 and learning sign-off remain blocked.
+
+The short delivery diagnostic confirmed conductance peaks at all four
+cue synapses in block zero. A separate warmup check also failed. The next
+development question is whether a label-independent background drive can
+bring both outputs into firing range while preserving cue sensitivity.
+
+[Design](E06.md) · [Results and limitations](results/e06/report.md) ·
+[Reproduction](REPRODUCE.md#e06)

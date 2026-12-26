@@ -1,0 +1,530 @@
+{
+  "version": "E06-P01",
+  "warmup_relative_max": 0.14397772103305395,
+  "warmup_counts_match": true,
+  "gates": {
+    "warmup": false,
+    "activity": false,
+    "silence": false,
+    "bounds": null,
+    "performance": false,
+    "advantage": false,
+    "chance": true
+  },
+  "passed": false,
+  "scripted": {
+    "active_eligibility": 0.8909952764412019,
+    "after_uS": [
+      [
+        0.006523207207647508,
+        0.0064768753551884784
+      ],
+      [
+        0.0065,
+        0.0065
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "block": 0,
+      "arm": "adaptive",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 9,
+      "positive_rewards": 5,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 0,
+      "arm": "frozen",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 9,
+      "positive_rewards": 5,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 0,
+      "arm": "independent",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 9,
+      "positive_rewards": 8,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 0,
+      "arm": "blind",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 9,
+      "positive_rewards": 5,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 1,
+      "arm": "adaptive",
+      "action_cells": [
+        3,
+        1
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 5,
+      "positive_rewards": 7,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 1,
+      "arm": "frozen",
+      "action_cells": [
+        3,
+        1
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 5,
+      "positive_rewards": 7,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 1,
+      "arm": "independent",
+      "action_cells": [
+        3,
+        1
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 5,
+      "positive_rewards": 8,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 1,
+      "arm": "blind",
+      "action_cells": [
+        3,
+        1
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 5,
+      "positive_rewards": 7,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 2,
+      "arm": "adaptive",
+      "action_cells": [
+        1,
+        2
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 10,
+      "positive_rewards": 8,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 2,
+      "arm": "frozen",
+      "action_cells": [
+        1,
+        2
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 10,
+      "positive_rewards": 8,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 2,
+      "arm": "independent",
+      "action_cells": [
+        1,
+        2
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 10,
+      "positive_rewards": 8,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 2,
+      "arm": "blind",
+      "action_cells": [
+        1,
+        2
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 10,
+      "positive_rewards": 8,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 3,
+      "arm": "adaptive",
+      "action_cells": [
+        3,
+        2
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 7,
+      "positive_rewards": 7,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 3,
+      "arm": "frozen",
+      "action_cells": [
+        3,
+        2
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 7,
+      "positive_rewards": 7,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 3,
+      "arm": "independent",
+      "action_cells": [
+        3,
+        2
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 7,
+      "positive_rewards": 8,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    },
+    {
+      "block": 3,
+      "arm": "blind",
+      "action_cells": [
+        3,
+        2
+      ],
+      "spikes": [
+        0,
+        0
+      ],
+      "all_spikes": [
+        0,
+        0,
+        0
+      ],
+      "sampled_A": 7,
+      "positive_rewards": 7,
+      "ties": 16,
+      "silent": 16,
+      "zero_eligibility": 16,
+      "at_bound": 0,
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 0
+    }
+  ],
+  "hashes": {
+    "0-adaptive-120.json": "dea6739b103adffca343f64911255b3ca76c659e10459f379b22e339ea780c91",
+    "0-blind-120.json": "dea6739b103adffca343f64911255b3ca76c659e10459f379b22e339ea780c91",
+    "0-frozen-120.json": "dea6739b103adffca343f64911255b3ca76c659e10459f379b22e339ea780c91",
+    "0-frozen-240.json": "ce1bebaecd31fb9f6c5d5e14d289b290d6ee09549683355afa048fbd11a0a702",
+    "0-independent-120.json": "d79a92b53fe1ab8a0c380c57fe4ab8224899a9d3a93738905edcc48755c53f9a",
+    "1-adaptive-120.json": "dba64ea718013c13c9de37704f2d469ee059e28b9fb4660213ffe6ef0db25bf7",
+    "1-blind-120.json": "dba64ea718013c13c9de37704f2d469ee059e28b9fb4660213ffe6ef0db25bf7",
+    "1-frozen-120.json": "dba64ea718013c13c9de37704f2d469ee059e28b9fb4660213ffe6ef0db25bf7",
+    "1-independent-120.json": "10ab25fa50df9f6d492f31ca6f658c5b15eacfea7b7971e102007b3878a96aea",
+    "2-adaptive-120.json": "d47d9ead78bd8d22d4aab3793b55067a6be1318c6a56f965173b797cbb5aca96",
+    "2-blind-120.json": "d47d9ead78bd8d22d4aab3793b55067a6be1318c6a56f965173b797cbb5aca96",
+    "2-frozen-120.json": "d47d9ead78bd8d22d4aab3793b55067a6be1318c6a56f965173b797cbb5aca96",
+    "2-independent-120.json": "18363da6eeba204b0d888949703b0cdba452a1ea11557f53665c0a5084f8511e",
+    "3-adaptive-120.json": "8c3d24107540381864506aab96f570ace69354cc22d596aa5380acb8fa3d195b",
+    "3-blind-120.json": "8c3d24107540381864506aab96f570ace69354cc22d596aa5380acb8fa3d195b",
+    "3-frozen-120.json": "8c3d24107540381864506aab96f570ace69354cc22d596aa5380acb8fa3d195b",
+    "3-independent-120.json": "36997255c7a9440f923f2a5c0c1659d6d9c47de2e3f145a1afee4360a4c9f468",
+    "schedule.json": "34a5c52d19a71ad6d1bd07317600cdadb2c6f9c42beec9251529e2e6a45db0a9"
+  }
+}

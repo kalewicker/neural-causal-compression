@@ -257,3 +257,23 @@ in memory without launching simulations. Preserve the ignored, read-only
 files in `private/E05-M01/`. Public commitments cannot reconstruct the
 draws. Local custody provides no independent blinding. Never repeat
 `reserve` for M01. Revisions require a fresh identifier and reservation.
+
+## E06
+
+Run `python -m unittest test_e06` for the public schedule, trace decay,
+scripted credit, weight clipping and evidence checks. For native replay
+use a fresh disposable checkout with the Phase 26 environment above and
+the historical `python compatibility.py circuit` files in `private/circuit`.
+
+```sh
+python replay_e06.py
+git diff --exit-code -- results/e06
+```
+
+The replay creates an exclusive private/E06-P01 directory. It uses one
+process per history, six at a time, and regenerates the public summaries.
+The pilot used the same commands with the legacy check and diagnostic
+running alongside the choice workers. The private JSON hashes cover the
+schedule, warmup and all sixteen choice histories. Run `python report_e06.py`
+to recompute the choice report from existing private records. Keep all
+raw traces, spike trains and trial logs local.

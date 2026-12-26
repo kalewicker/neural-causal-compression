@@ -1,0 +1,38 @@
+[
+  {
+    "cell": 2,
+    "port": 3,
+    "peaks_two_trials": 5,
+    "peak_uS": 0.00924235520437691,
+    "local_peak_mV": -50.228715730861104,
+    "soma_peak_mV": -73.1974723100816,
+    "soma_start_mV": -77.29008066216574
+  },
+  {
+    "cell": 2,
+    "port": 4,
+    "peaks_two_trials": 5,
+    "peak_uS": 0.008986173518940042,
+    "local_peak_mV": -46.783738767140925,
+    "soma_peak_mV": -74.20965499867434,
+    "soma_start_mV": -77.42019355617329
+  },
+  {
+    "cell": 3,
+    "port": 3,
+    "peaks_two_trials": 5,
+    "peak_uS": 0.00924235520437691,
+    "local_peak_mV": -53.926034567619624,
+    "soma_peak_mV": -74.51822596901584,
+    "soma_start_mV": -76.63133428777995
+  },
+  {
+    "cell": 3,
+    "port": 4,
+    "peaks_two_trials": 5,
+    "peak_uS": 0.008986173518940042,
+    "local_peak_mV": -50.867286676405584,
+    "soma_peak_mV": -75.00553141144205,
+    "soma_start_mV": -76.74509797939824
+  }
+]
