@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
+Latest milestone · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -338,3 +338,14 @@ counts. Lower amplitudes left cell 3 silent in at least one action block.
 No setting qualified. The 16 learning histories remain unstarted.
 
 [Protocol](E06-P02.md) · [Results](results/e06/p02.md) · [Counts](results/e06/p02.json)
+
+### E06-D01 · Matched cue responses
+
+After a common background trial, only isolated cell 2 distinguished
+the cue sites by stable spike count, at 1.8 nA. All three intact circuits
+had a qualifying setting, but the two driving cell 3 needed 2.4 nA and
+the third qualified only at 1.2 nA. No shared amplitude passed.
+E07 remains blocked.
+
+[Protocol](E06-D01.md) · [Matched contrasts](results/e06/d01.md) ·
+[Evidence](results/e06/d01.json)

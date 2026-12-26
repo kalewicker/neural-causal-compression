@@ -295,3 +295,40 @@ Warmup exclusively creates private/E06-P02 and records both schedules.
 The screen uses six workers in fresh interpreters. The learning command
 returns without launching any histories when no gain passes. Run only
 the report command to audit existing local records without simulations.
+
+## E06-D01
+
+Run `python -m unittest test_d01` for public checks of cue assignment,
+count gates, timing conventions and panel completeness. Native replay
+requires the P01 environment in a fresh checkout, with no existing
+private/E06-D01 directory. Run without Python optimization so all native
+assertions are enabled.
+
+```sh
+python d01.py
+python report_d01.py
+git diff --exit-code -- results/e06/d01.json
+```
+
+The runner creates eight private jobs, four at a time. Each saves its
+own native checkpoints in memory and records traces locally. The report
+alone rechecks voltage crossings against event times and rebuilds the
+public summary from existing files. Exact equality of reversed mapping
+voltages and the direct path is enforced at simulation time, before
+keeping one copy per physical input. File commitments cover eight
+private event records and forty compressed voltage archives. Neither
+the raw traces nor the private Phase 26 inputs are included.
+
+For an engineering smoke test only, `python d01.py isolated 15 smoke`
+and `python d01.py relay1 15 smoke` run a short, non-panel warmup and
+the first amplitude without writing results. The initial isolated smoke
+check caught a padded recorder entry preceding the decision. Counts
+now enforce both endpoints of the half-open time window and must agree
+with all sampled upward crossings of −10 mV.
+
+In the public JSON, rows run from 1.2 through 2.4 nA. `short` and
+`long` denote 1,200 and 2,400 ms. The outer index of each count, latency
+or descriptive peak voltage matrix is background, proximal, nexus.
+The inner index is physical cell 1, 2, 3. A null latency means no spike.
+The check uses short-warmup contrasts and flags long-warmup disagreements.
+The signed action contrast is (A − B) proximal minus (A − B) nexus.
