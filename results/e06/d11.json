@@ -1,0 +1,1918 @@
+{
+  "version": "E06-D11",
+  "schedule_sha256": "1058c0e30b6cd2581b4f17872ed8c85b8ca1d64136653e68717134ab89509b7e",
+  "simulated_trials": 540,
+  "summary": {
+    "all": {
+      "n": 60,
+      "lost": 14,
+      "gained": 4,
+      "retained": 2,
+      "active_both": 40,
+      "same_previous_counts": 26,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 16,
+      "silence_2_minus_3": 18,
+      "margin_2_minus_3": -6
+    },
+    "first": {
+      "n": 4,
+      "lost": 1,
+      "gained": 0,
+      "retained": 0,
+      "active_both": 3,
+      "same_previous_counts": 2,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 1,
+      "silence_2_minus_3": 1,
+      "margin_2_minus_3": -1
+    },
+    "later": {
+      "n": 56,
+      "lost": 13,
+      "gained": 4,
+      "retained": 2,
+      "active_both": 37,
+      "same_previous_counts": 24,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 15,
+      "silence_2_minus_3": 17,
+      "margin_2_minus_3": -5
+    },
+    "current_2": {
+      "n": 30,
+      "lost": 1,
+      "gained": 4,
+      "retained": 0,
+      "active_both": 25,
+      "same_previous_counts": 14,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 8,
+      "silence_2_minus_3": 5,
+      "margin_2_minus_3": -4
+    },
+    "2->2": {
+      "n": 6,
+      "lost": 1,
+      "gained": 0,
+      "retained": 0,
+      "active_both": 5,
+      "same_previous_counts": 2,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 2,
+      "silence_2_minus_3": 1,
+      "margin_2_minus_3": 0
+    },
+    "3->2": {
+      "n": 24,
+      "lost": 0,
+      "gained": 4,
+      "retained": 0,
+      "active_both": 20,
+      "same_previous_counts": 12,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 6,
+      "silence_2_minus_3": 4,
+      "margin_2_minus_3": -4
+    },
+    "current_3": {
+      "n": 30,
+      "lost": 13,
+      "gained": 0,
+      "retained": 2,
+      "active_both": 15,
+      "same_previous_counts": 12,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 8,
+      "silence_2_minus_3": 13,
+      "margin_2_minus_3": -2
+    },
+    "2->3": {
+      "n": 24,
+      "lost": 13,
+      "gained": 0,
+      "retained": 1,
+      "active_both": 10,
+      "same_previous_counts": 6,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 8,
+      "silence_2_minus_3": 13,
+      "margin_2_minus_3": -2
+    },
+    "3->3": {
+      "n": 6,
+      "lost": 0,
+      "gained": 0,
+      "retained": 1,
+      "active_both": 5,
+      "same_previous_counts": 6,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 0,
+      "silence_2_minus_3": 0,
+      "margin_2_minus_3": 0
+    },
+    "60301": {
+      "n": 15,
+      "lost": 4,
+      "gained": 0,
+      "retained": 1,
+      "active_both": 10,
+      "same_previous_counts": 7,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 6,
+      "silence_2_minus_3": 4,
+      "margin_2_minus_3": 0
+    },
+    "60302": {
+      "n": 15,
+      "lost": 3,
+      "gained": 2,
+      "retained": 0,
+      "active_both": 10,
+      "same_previous_counts": 8,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 1,
+      "silence_2_minus_3": 5,
+      "margin_2_minus_3": -1
+    },
+    "60303": {
+      "n": 15,
+      "lost": 4,
+      "gained": 1,
+      "retained": 0,
+      "active_both": 10,
+      "same_previous_counts": 5,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 3,
+      "silence_2_minus_3": 5,
+      "margin_2_minus_3": -3
+    },
+    "60304": {
+      "n": 15,
+      "lost": 3,
+      "gained": 1,
+      "retained": 1,
+      "active_both": 10,
+      "same_previous_counts": 6,
+      "silence_changed_same_counts": 0,
+      "margin_changed_same_counts": 0,
+      "margin_changed": 6,
+      "silence_2_minus_3": 4,
+      "margin_2_minus_3": -2
+    }
+  },
+  "rows": [
+    {
+      "graph": 60301,
+      "trial": 2,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "4159de73b342f9464e27a77218fff566db835314fa0c78d7563e55261205872f"
+    },
+    {
+      "graph": 60301,
+      "trial": 3,
+      "ports": [
+        3,
+        3
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "219d7f4a573f39d8f3624996fba118c0b8735783bcb887b239b1195334b13a6e"
+    },
+    {
+      "graph": 60301,
+      "trial": 4,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "708afb4f59c6e2a1322404df9d670d2c32a088cf850b420996eb231e99a82d95"
+    },
+    {
+      "graph": 60301,
+      "trial": 5,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "2b7b0bb0f635b747b2aa29f7c99b7366d114e27b6bade0954461775936b5d8b6"
+    },
+    {
+      "graph": 60301,
+      "trial": 6,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "91bc0e3cd00f80874dbc4b403d346dc8d24e4c5ff0ed2f33560b90be604a883d"
+    },
+    {
+      "graph": 60301,
+      "trial": 7,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "5f61764a882299acd59e5a3e03febc2a6be905337bbc1d005b61499c97583992"
+    },
+    {
+      "graph": 60301,
+      "trial": 8,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "sha256": "693555b2c8ee19f4da610a521a03b7dc095eb49987f08cf2d39da31d15b31fd0"
+    },
+    {
+      "graph": 60301,
+      "trial": 9,
+      "ports": [
+        2,
+        2
+      ],
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "81ed7ea38845c16682a9bf618cc86af9632e4950035d89722f3ed827268a8bae"
+    },
+    {
+      "graph": 60301,
+      "trial": 10,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "51efbccc56b0bed564321a8749c7b949f921be7c317026fda664326e8dd2741a"
+    },
+    {
+      "graph": 60301,
+      "trial": 11,
+      "ports": [
+        3,
+        3
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sha256": "10e8fb8eb4f7dbe4277d3a2ea70dc76bfb4ce79adfaaefa4248fb50b7aa4be19"
+    },
+    {
+      "graph": 60301,
+      "trial": 12,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "0139cc07e652130d1f5356d20143eb00ebe78a866e53d843c35a5fbfa22cc3a2"
+    },
+    {
+      "graph": 60301,
+      "trial": 13,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "beff76fafbd04f34fcd029faff02f7c228f7fe251c014ce3c81f9eb48c7071e5"
+    },
+    {
+      "graph": 60301,
+      "trial": 14,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "18a531103ba7b155e2fc6924252996cc9ba3e14e222559b66e849dae7457bfeb"
+    },
+    {
+      "graph": 60301,
+      "trial": 15,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "412b35bc8632aa9ace703036e5c21d8f8029659011c0e594098d45262bd528c2"
+    },
+    {
+      "graph": 60301,
+      "trial": 16,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "8983ab65340cc73cf89272473ab650f2ca8baadb965a41b799d0fcace28e682b"
+    },
+    {
+      "graph": 60302,
+      "trial": 2,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "4ae6d964f89ca8231c3116ae8950a8f108e8dda2dd08f88031194ab4aa0ed1f6"
+    },
+    {
+      "graph": 60302,
+      "trial": 3,
+      "ports": [
+        3,
+        3
+      ],
+      "original": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "47a0616b75cb72ac97638434d84d53056600c07e5598b2f6394a3da7b01f1874"
+    },
+    {
+      "graph": 60302,
+      "trial": 4,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sha256": "cc1d841b5317b838922f49656b4ec2bc64a8c7c7c42d61018f3a928f76c56eb4"
+    },
+    {
+      "graph": 60302,
+      "trial": 5,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "e1f43b808ce6d042a21b6377150049b85033a127b3e447ac1bf41339c9587f1f"
+    },
+    {
+      "graph": 60302,
+      "trial": 6,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "sha256": "ee245c8d2cae50ca33a1214ac839365603109e50c9b1347443204b982bfe0a37"
+    },
+    {
+      "graph": 60302,
+      "trial": 7,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "c4059e4fec0d0e8ea01daf0672807667b314fc64f3d8eec4039ffe12b7b75ae3"
+    },
+    {
+      "graph": 60302,
+      "trial": 8,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "bbefa07628f2fbe77865e65912a4bd3bec8d8556ff0a56377e3cfb0dc5260490"
+    },
+    {
+      "graph": 60302,
+      "trial": 9,
+      "ports": [
+        2,
+        2
+      ],
+      "original": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "c5fb153ed0a4bc85eaa913f92e069ce19ebac211e3c69c4ec03f64eca7768e35"
+    },
+    {
+      "graph": 60302,
+      "trial": 10,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "34e8b30d34f6bbdc1c7abcfb02e9a876808505467cf1a3483906a45069834f42"
+    },
+    {
+      "graph": 60302,
+      "trial": 11,
+      "ports": [
+        3,
+        3
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "sha256": "9f31c4340f9fb99b00b10ed491737e1835fcb44600d62dec141c8e942473895b"
+    },
+    {
+      "graph": 60302,
+      "trial": 12,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "7c0f16ec3a2198127aafd1c14c0423dd490b608b7bf0cdb773e92747267fe1f5"
+    },
+    {
+      "graph": 60302,
+      "trial": 13,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "9575a5002c15e887bb2b3b597a32eeacaee4ce8f460787b79d627ce3beea9999"
+    },
+    {
+      "graph": 60302,
+      "trial": 14,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sha256": "23bc91574a7a41a582772b916a188e323f90d0e868704faba12b869a37d3f274"
+    },
+    {
+      "graph": 60302,
+      "trial": 15,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "f6d59763d349ae7f4488dab6fe3b0941e94d4d23a69b959ca676439440fa251e"
+    },
+    {
+      "graph": 60302,
+      "trial": 16,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "sha256": "271fed81a539ce76e0c5b90169210a15fd0a64ed5a81e931bfcc9a9384cfbfaf"
+    },
+    {
+      "graph": 60303,
+      "trial": 2,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "ffd559c565c42ba712935a7ac227a2472e01b73e8dd427356d1c6a2e928f0e2a"
+    },
+    {
+      "graph": 60303,
+      "trial": 3,
+      "ports": [
+        2,
+        2
+      ],
+      "original": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "0a6ffe3517baabcf9a87989cbde1345bca3c79a2bc05626fe2b61ef19dba3cd9"
+    },
+    {
+      "graph": 60303,
+      "trial": 4,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "sha256": "5207e5ff86197da79d70dafe2cf6598b7149477534b2e6a979f235b6036dc938"
+    },
+    {
+      "graph": 60303,
+      "trial": 5,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "004256c7df945886d67c8a292eae4d07acb8b96060c79fc5237411681c56b6ca"
+    },
+    {
+      "graph": 60303,
+      "trial": 6,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "99bc682338fe889c27b750649a761cf460a6d501f6e5d081315dc72e9929bf59"
+    },
+    {
+      "graph": 60303,
+      "trial": 7,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sha256": "0f8409da1100a3fe315daebb3cbe1b9921871ec857268aab51a4e4b4f8595c7f"
+    },
+    {
+      "graph": 60303,
+      "trial": 8,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "2357659d2e1dad40b0e833f37fd5b76e002473573ca9edb93120290eccb305d0"
+    },
+    {
+      "graph": 60303,
+      "trial": 9,
+      "ports": [
+        3,
+        3
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "sha256": "f64b336ec3db7a0cec8542ce0cc173dd15df0cb23f562f6aa51265e0cebbaba3"
+    },
+    {
+      "graph": 60303,
+      "trial": 10,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "dc8f7a7531a8e6095622903213a8fd8491e843edd9ff6cd47e342eafa2672c3a"
+    },
+    {
+      "graph": 60303,
+      "trial": 11,
+      "ports": [
+        2,
+        2
+      ],
+      "original": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "d6d9330208b3b664fded829cb103582b317f6267bfe6faeeb0b55226ea594728"
+    },
+    {
+      "graph": 60303,
+      "trial": 12,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "4fa883c197bdebba95c954bb9b53842f5ae0cfba72b9b1b7d6a27b110e5cf617"
+    },
+    {
+      "graph": 60303,
+      "trial": 13,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "45ad7ddafcaea0bcdc8c75983900c0857cc83952fec618846da36bf848d6a117"
+    },
+    {
+      "graph": 60303,
+      "trial": 14,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "b9ea89f23d0385a9a8ec23d6baf8fdba51e1ab5edf0502d5b2b92942d3010049"
+    },
+    {
+      "graph": 60303,
+      "trial": 15,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "4321dacad7a23d4c424fe9c54ba90c0df570752dcf1a13fc67930885b7d08df2"
+    },
+    {
+      "graph": 60303,
+      "trial": 16,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "903b8937a33d93bd6a3f08f3065d24e4b1610adba9aca2994e138289f1570abc"
+    },
+    {
+      "graph": 60304,
+      "trial": 2,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "9961e5083350101b9ddf25cda0fbb0043fdb45dbc8afbe758501f8d7121949be"
+    },
+    {
+      "graph": 60304,
+      "trial": 3,
+      "ports": [
+        2,
+        2
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "2de860621c46497ec035f49faaee20d04fd2c6d438cbe15e0844206eac5b1960"
+    },
+    {
+      "graph": 60304,
+      "trial": 4,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sha256": "fd0e9350904a373e72be1f69b8ed50ab1b67ec68e941d2861183209aa8dd5b29"
+    },
+    {
+      "graph": 60304,
+      "trial": 5,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "a4ae68117423209faa3c1e4219ce5e5df2b610b472b6486c4d38543d8f048723"
+    },
+    {
+      "graph": 60304,
+      "trial": 6,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "4d4211a1a967142c88e0b5070fd1b385dfeba2e584dd55b5c07ca56aee679780"
+    },
+    {
+      "graph": 60304,
+      "trial": 7,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "sha256": "0d4f799391ead515928b81ed13e49206449f14318998988216c1e248846042cf"
+    },
+    {
+      "graph": 60304,
+      "trial": 8,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "8cabc6678c40357f01bfedf56d21264bacb6fde4f418a60a62205c2448d90e20"
+    },
+    {
+      "graph": 60304,
+      "trial": 9,
+      "ports": [
+        3,
+        3
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "3ce564e4a47cb2de7f57c1a7d2aaedb76d0d736b70b4037ee50ea61777bc2af9"
+    },
+    {
+      "graph": 60304,
+      "trial": 10,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "21aae5970adf53feddf85262433f7e40b560d84f27275ad1eebd5a0ef2401cd2"
+    },
+    {
+      "graph": 60304,
+      "trial": 11,
+      "ports": [
+        2,
+        2
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "sha256": "13b2804ed97ed5f433f36dd1fceeff911d77f00ef8de58845b8012557a82e9c8"
+    },
+    {
+      "graph": 60304,
+      "trial": 12,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "d051ff180515fcde26c4805d1306c1e718ed1cada4787242610d615cea3843d6"
+    },
+    {
+      "graph": 60304,
+      "trial": 13,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sha256": "2f1fb5904528cb152bde5dbbfcb5049abf9ce0f29375e5f7adfba212632f32ea"
+    },
+    {
+      "graph": 60304,
+      "trial": 14,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "a1b9c0d26d23a220bd21e8f6bc12beb85c5e7983b13db32f53bd675d67e130d0"
+    },
+    {
+      "graph": 60304,
+      "trial": 15,
+      "ports": [
+        3,
+        2
+      ],
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "exchanged": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "499d76ebf9a10db41c02850defb5980ec5d9f431042ce2f7e2bb8851f9f008d7"
+    },
+    {
+      "graph": 60304,
+      "trial": 16,
+      "ports": [
+        2,
+        3
+      ],
+      "original": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchanged": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "55f704e832b532ecaf1e8c9a2515001d024c7bd6a842ba8b2d21828d27ce458c"
+    }
+  ]
+}

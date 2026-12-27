@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E06-D10 matched port pairs](results/e06/d10.md) · [E06-P03 teacher learning](results/e06/p03.md) · [E06-D09 stress panel](results/e06/d09.md) · [E06-D08 autonomous calcium](results/e06/d08.md) · [E06-D07 SK timing](results/e06/d07.md) · [E06-D06 somatic SK](results/e06/d06.md) · [E06-D05 spatial calcium](results/e06/d05.md) · [E06-D04 calcium transfer](results/e06/d04.md)
+Latest milestone · [E06-D11 previous cue exchange](results/e06/d11.md) · [E06-D10 matched port pairs](results/e06/d10.md) · [E06-P03 teacher learning](results/e06/p03.md) · [E06-D09 stress panel](results/e06/d09.md) · [E06-D08 autonomous calcium](results/e06/d08.md) · [E06-D07 SK timing](results/e06/d07.md) · [E06-D06 somatic SK](results/e06/d06.md) · [E06-D05 spatial calcium](results/e06/d05.md) · [E06-D04 calcium transfer](results/e06/d04.md)
 
 Earlier results · [E06-D03 matched arrivals](results/e06/d03.md) · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel)
 
@@ -445,3 +445,12 @@ The preceding cue changed the decision margin in 3/8 comparisons.
 The longer P03 sequence effect remains unresolved.
 
 [Protocol](E06-D10.md) · [Results](results/e06/d10.md) · [Evidence](results/e06/d10.json)
+
+### E06-D11 · Previous cue exchange in full histories
+
+Exchanging the previous port restored firing in 13 of 14 silent
+2 → 3 cases. All 18 silence changes across 60 paired comparisons
+favored firing after port 3. Ten occurred despite identical previous
+decision margins. The mechanism remains open and E07 stays blocked.
+
+[Protocol](E06-D11.md) · [Results](results/e06/d11.md) · [Evidence](results/e06/d11.json)

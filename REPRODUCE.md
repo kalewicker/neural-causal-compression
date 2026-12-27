@@ -577,3 +577,26 @@ calcium, first-trial prefixes and hash-verified P03 replays. In the
 schedule, actions are zero-based cell indices and ports are one-based.
 Each contrast array is ordered by the fixed port (2 then 3), with the
 varying port scored as 2 minus 3.
+
+## E06-D11
+
+Run `python -m unittest test_d11` for public checks of all 60 edits,
+D10 first pairs, overlapping P03 counts, transitions and summaries.
+Native replay uses the P03 environment and its four original frozen
+records. Start without private/E06-D11 and keep assertions enabled.
+
+```sh
+python d11.py
+python report_d11.py
+git diff --exit-code -- results/e06/d11.json
+```
+
+The driver checks original hashes and runs six isolated workers at a
+time, longest histories first. Use only the report with existing records.
+The schedule lists the exchanged sequence. The result rows give the
+original port pair and one-based current trial. Each count array lists
+the preceding and current [A,B] counts in that order. Lost and gained
+refer to double silence after the exchange relative to the archive.
+Fields ending in `2_minus_3` sum paired differences oriented by preceding
+port, regardless of the original order. Same counts refers to equal
+preceding action count pairs in the two decision windows.

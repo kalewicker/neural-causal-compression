@@ -28,13 +28,14 @@ def prefix(data,end):
 
 
 def check(data,job):
-    assert data["job"]==job and len(data["states"])==2
-    assert data["states"][0] and len(data["states"][0])==len(data["states"][1])
+    length = len(job["ports"])
+    assert data["job"]==job and len(data["states"])==length
+    assert data["states"][0] and all(len(state)==len(data["states"][0]) for state in data["states"])
     assert len(data["spikes"])==3
     for train in data["spikes"]:
-        assert train==sorted(train) and all(0<=s<=1640 for s in train)
+        assert train==sorted(train) and all(0<=s<=1200+220*length for s in train)
     expected,counts = [],[]
-    for t,start in enumerate((1200,1420)):
+    for t,start in enumerate(range(1200,1200+220*length,220)):
         for i in job["actions"]:
             expected.extend([start+52,i,p,.0065] for p in (2,3))
             expected.extend([start+k,i,job["ports"][t],.0065] for k in job["times"][t])
