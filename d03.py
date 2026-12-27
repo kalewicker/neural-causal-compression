@@ -15,11 +15,13 @@ def source(events,edge):
     return events["spikes"][edge["src"]] if "site" in edge else events["inhib"]
 
 
-def run(ctx,warm,smoke=False,branch_panel=None,observe=None):
+def run(ctx,warm,smoke=False,branch_panel=None,observe=None,live=None):
     import network15 as n
     h = n.h
     spec,actions = design(ctx)
     cells,keep = circuit(n,spec)
+    if live is not None:
+        live.install(cells[2],h)
     wires = keep[2::2]
     rec = wires[3:9]
     syns = keep[7:19:2]
@@ -95,17 +97,21 @@ def run(ctx,warm,smoke=False,branch_panel=None,observe=None):
                     arrival = t+e["delay"]
                     if arrival<duration:
                         nc.event(start+arrival)
+        cue = [0,8,16] if live is None else live.cue
         for i in actions:
             for site in (2,3):
                 nc = cells[i].nc[site-1]
                 assert nc.weight[0]==.0065
-                for t in ([0,8,16,52] if site==port else [52]):
+                for t in ([*cue,52] if site==port else [52]):
                     nc.event(start+t)
         for ms,change in boundaries:
             h.continuerun(start+ms)
             assert abs(h.t-start-ms)<1e-6
             change()
-        h.continuerun(start+duration)
+        if live is None:
+            h.continuerun(start+duration)
+        else:
+            live.advance(duration)
         v = np.array([vec.to_python() for vec in vectors])
         assert v.shape==(3,20*duration+1) and np.isfinite(v).all()
         spikes = [[round(t-start,6) for t in c.spikes if 0<=round(t-start,6)<duration] for c in cells]
@@ -123,7 +129,11 @@ def run(ctx,warm,smoke=False,branch_panel=None,observe=None):
             pulse.amp = amp
         h.finitialize(-80)
         assert abs(h.dt-.05)<1e-10
-        h.continuerun(warm)
+        if live is None:
+            h.continuerun(warm)
+        else:
+            live.initialize()
+            live.advance(warm)
         assert not any(len(c.spikes) for c in cells)
 
     amp = PANEL[ctx]
@@ -131,6 +141,8 @@ def run(ctx,warm,smoke=False,branch_panel=None,observe=None):
         observe(cells)
     initialize(amp)
     rest = checkpoint()
+    if live is not None:
+        return live.panel(rest,restore,switch,trial,pulses)
     rows,traces,points = {},{},{}
     for history in ("1","0"):
         restore(rest)
