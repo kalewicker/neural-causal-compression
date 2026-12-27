@@ -79,7 +79,7 @@ def run(ctx,warm,smoke=False,branch_panel=None,observe=None):
         saved.restore()
         assert h.t==t and state()==values
 
-    def trial(offset,port,duration,arm="live",donor=None):
+    def trial(offset,port,duration,arm="live",donor=None,boundaries=()):
         start = warm+offset
         assert abs(h.t-start)<1e-5
         for c in cells:
@@ -101,6 +101,10 @@ def run(ctx,warm,smoke=False,branch_panel=None,observe=None):
                 assert nc.weight[0]==.0065
                 for t in ([0,8,16,52] if site==port else [52]):
                     nc.event(start+t)
+        for ms,change in boundaries:
+            h.continuerun(start+ms)
+            assert abs(h.t-start-ms)<1e-6
+            change()
         h.continuerun(start+duration)
         v = np.array([vec.to_python() for vec in vectors])
         assert v.shape==(3,20*duration+1) and np.isfinite(v).all()

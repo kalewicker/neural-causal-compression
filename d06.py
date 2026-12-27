@@ -24,7 +24,7 @@ ARMS = {
 SIGNALS = ("cai","ica","ek","read","clock","z","ik","apical_ik")
 
 
-def validate_signal(v,signals,params,actual,start,blocked):
+def validate_signal(v,signals,params,actual,start,blocked,window=(0,100)):
     """Independent cnexp step checks. Voltage and reversal use pre-step samples."""
     assert signals.shape==(len(SIGNALS),2001) and np.isfinite(signals).all(), signals.shape
     c,ica,ek,read,clock,z,ik,apical = signals
@@ -40,6 +40,10 @@ def validate_signal(v,signals,params,actual,start,blocked):
         for target in equilibrium:
             x += alpha*(target-x)
             expected.append(x)
+        if values is read:
+            lo,hi = window
+            ticks = np.arange(2000)
+            expected = np.where((ticks>=20*lo)&(ticks<20*hi),expected,c[1:])
         np.testing.assert_allclose(values[1:],expected,rtol=0,atol=1e-12)
     z_inf = 1/(1+(.00043/read[1:])**4.8)
     np.testing.assert_allclose(z[1:],z[:-1]-np.expm1(-.05)*(z_inf-z[:-1]),rtol=0,atol=1e-10)
@@ -51,7 +55,9 @@ def validate_signal(v,signals,params,actual,start,blocked):
         assert np.max(abs(apical[1:]))>0
 
 
-def run(warm,donor,smoke=False):
+def run(warm,donor,smoke=False,windows=None,destination=OUT):
+    arms = ARMS if windows is None else {
+        k:(False,k!="native",None) for k in windows}
     import reference
     reference.MODEL = MODEL
     from neuron import h
@@ -99,7 +105,7 @@ def run(warm,donor,smoke=False):
                     np.testing.assert_array_equal(traces["h"+r],old["h"+r])
                 own = states[r]["C"][idx]
                 other = states["0" if r=="1" else "1"]["C"][idx]
-                for arm,(change_ca,change_read,block) in ARMS.items():
+                for arm,(change_ca,change_read,block) in arms.items():
                     restore(points[r])
                     switch(True,"EI"+donor)
                     assert snapshot(groups)==states[r]
@@ -126,11 +132,19 @@ def run(warm,donor,smoke=False):
                     key = r+"_"+arm
                     traces["dose_"+key] = dose()
                     np.testing.assert_array_equal(traces["dose_"+key],expected)
-                    trace,events = trial(220,3,100,"EI"+donor,donor_events)
+                    window = (0,100) if windows is None else windows[arm]
+                    lo,hi = window
+                    changes = []
+                    if lo:
+                        sk.d06_offset = 0.
+                        changes.append((lo,lambda: setattr(sk,"d06_offset",start-actual)))
+                    if 0<hi<100:
+                        changes.append((hi,lambda: setattr(sk,"d06_offset",0.)))
+                    trace,events = trial(220,3,100,"EI"+donor,donor_events,changes)
                     snapshot(groups)
                     np.testing.assert_array_equal(dose(),expected)
                     signals = np.array([vec.to_python() for vec in sensors])
-                    validate_signal(trace[2],signals,params,actual,start,block)
+                    validate_signal(trace[2],signals,params,actual,start,block,window)
                     if not smoke:
                         np.testing.assert_array_equal(trace[3:,1:],old[r+"_untouched"][3:,1:])
                         if arm in ("native","sham","calcium"):
@@ -144,9 +158,9 @@ def run(warm,donor,smoke=False):
         data = dict(warm=warm,donor=donor,params=params,records=records,
                     states={r:digest(state) for r,state in states.items()})
         if not smoke:
-            with (OUT/(tag+".npz")).open("xb") as f:
+            with (destination/(tag+".npz")).open("xb") as f:
                 np.savez_compressed(f,**traces)
-            with (OUT/(tag+".json")).open("x") as f:
+            with (destination/(tag+".json")).open("x") as f:
                 json.dump(data,f,allow_nan=False)
     d03.run("relay1",warm,branch_panel=branches,observe=observe)
 
