@@ -25,7 +25,7 @@ def run(job):
     h = n.h
     cells, keep = circuit(n,job)
     clamps = []
-    for start in (1200,1420):
+    for start in range(1200,1200+220*len(job["ports"]),220):
         for offset in (10,36,62):
             for i,amp in zip(job["actions"],job["drive"]):
                 pulse = h.IClamp(cells[i].segs[0])
