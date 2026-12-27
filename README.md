@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E06-D08 autonomous calcium](results/e06/d08.md) · [E06-D07 SK timing](results/e06/d07.md) · [E06-D06 somatic SK](results/e06/d06.md) · [E06-D05 spatial calcium](results/e06/d05.md) · [E06-D04 calcium transfer](results/e06/d04.md)
+Latest milestone · [E06-D09 stress panel](results/e06/d09.md) · [E06-D08 autonomous calcium](results/e06/d08.md) · [E06-D07 SK timing](results/e06/d07.md) · [E06-D06 somatic SK](results/e06/d06.md) · [E06-D05 spatial calcium](results/e06/d05.md) · [E06-D04 calcium transfer](results/e06/d04.md)
 
 Earlier results · [E06-D03 matched arrivals](results/e06/d03.md) · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel)
 
@@ -420,3 +420,11 @@ pairs but missed the anchor's second spike by 0.30 ms. This compresses
 one subsystem. The measured circuit showed no speedup.
 
 [Protocol](E06-D08.md) · [Results](results/e06/d08.md) · [Evidence](results/e06/d08.json)
+
+### E06-D09 · Frozen calcium stress panel
+
+Both variants matched 24/24 live teacher trains across two new graphs
+and all 13 later spikes. Only two pairs changed firing versus silence.
+The D08 soma-only anchor failure remains. E07 is still blocked.
+
+[Protocol](E06-D09.md) · [Results](results/e06/d09.md) · [Evidence](results/e06/d09.json)

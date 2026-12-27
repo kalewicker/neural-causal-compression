@@ -517,3 +517,22 @@ scientific reproduction. Gaps are candidate minus reference in ms for
 paired spikes in order. Counts also include unpaired spikes. Fixed
 calcium removes the local dynamics while preserving native SK gating.
 The optional `python d08.py two smoke` checks a separate short fixture.
+
+## E06-D09
+
+Run `python -m unittest test_d09` for public timing, exposure and inventory
+checks. With the original native environment, assertions enabled and no
+existing private/E06-D09 directory, run
+
+```sh
+python d09.py
+python report_d09.py
+git diff --exit-code -- results/e06/d09.json
+```
+
+Six isolated workers run the frozen D08 dynamics. The report alone
+rechecks local records. Each schedule row gives condition, conditioning
+bout duration in ms, repetitions and recurrent excitation multiplier.
+Signed timing errors are candidate minus native by ordinal. Missing
+spikes are counted separately. Effects use H0 minus H1 in schedule
+order. RMS errors cover all conditioning and decision steps per history.
