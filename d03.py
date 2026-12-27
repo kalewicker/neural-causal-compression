@@ -19,6 +19,8 @@ def run(ctx,warm,smoke=False,branch_panel=None,observe=None,live=None):
     import network15 as n
     h = n.h
     spec,actions = design(ctx)
+    if hasattr(live,"graph"):
+        spec = dict(spec,graph=live.graph)
     cells,keep = circuit(n,spec)
     if live is not None:
         live.install(cells[2],h)
@@ -45,8 +47,9 @@ def run(ctx,warm,smoke=False,branch_panel=None,observe=None,live=None):
     times = h.Vector()
     monitor.record(times)
 
-    def switch(enabled,arm="live"):
+    def switch(enabled,arm="live",scale=1.):
         expected = native.copy()
+        expected[3:9] = [w*scale for w in native[3:9]]
         if not enabled:
             expected[3:9] = [0.]*6
         if arm!="live":
@@ -64,6 +67,8 @@ def run(ctx,warm,smoke=False,branch_panel=None,observe=None,live=None):
             pulses.append(pulse)
         for port in (2,3):
             cells[i].nc[port-1].weight[0] = .0065
+    if hasattr(live,"monitor"):
+        live.monitor(pulses,edges)
     vectors = [h.Vector().record(c.segs[0]._ref_v) for c in cells]
 
     conductance = [h.Vector().record(s._ref_g) for s in targets]
