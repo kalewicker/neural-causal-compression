@@ -444,3 +444,34 @@ includes only decisions where both observed and target cells fired.
 A strict match also requires all counts to agree. The field errors are
 area-weighted against the calcium source in nM, independent of EI. The
 descriptive section records post hoc summaries excluded from scoring.
+
+## E06-D06
+
+Run `python -m unittest test_d06` for public arithmetic, independent
+calcium and gate fixtures, and D05 outcome checks. For native replay use
+the activated historical environment, the original pinned model, D03 and
+D05 private relay 1 records, and fresh private/d06-model and private/E06-D06
+paths. Use Python with assertions enabled.
+
+```sh
+python build_d06.py
+python d06.py smoke
+python d06.py
+python report_d06.py
+git diff --exit-code -- results/e06/d06.json
+```
+
+The build makes a separate private mechanism tree, instruments SK_E2
+and runs nrnivmodl. It links the existing morphology and model folders.
+The optional 15 ms warmup smoke exercise does not write panel records.
+During development the preflight caught missing sensor samples. Sensors
+are attached before initialization. Four separate processes run D06.
+The report alone rechecks the stored branches and source commitments.
+
+In the public JSON, EI identifies the incoming event schedule. H1 is
+recipient 1 and H0 is recipient 0. The read arm changes the initial
+calcium signal only for somatic SK. Bypass transfers physical calcium
+while compensating SK back to the recipient's starting signal. The
+early SK metric is mean outward current density in µA/cm² over the
+first 200 fixed steps. The descriptive section records waveform gaps and
+second-spike shifts outside the gate. Null times indicate absent spikes.

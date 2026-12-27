@@ -3,7 +3,11 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E06-D05 spatial calcium](results/e06/d05.md) · [E06-D04 calcium transfer](results/e06/d04.md) · [E06-D03 matched arrivals](results/e06/d03.md) · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel) · [E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
+Latest milestone · [E06-D06 somatic SK](results/e06/d06.md) · [E06-D05 spatial calcium](results/e06/d05.md) · [E06-D04 calcium transfer](results/e06/d04.md)
+
+Earlier results · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel)
+
+[E04 CPU costs](#e04--matched-cpu-costs) · [E03 adapter verification](#e03--adapter-verification) · [A3 transition map](#e02-a3--transition-map)
 
 ## E01 and E02 A1 · Historical development evidence
 
@@ -389,3 +393,13 @@ while copying the apical sites alone reversed 0/8. The teacher still
 evolved all 574 calcium sites after reconstruction. E07 remains blocked.
 
 [Protocol](E06-D05.md) · [Results](results/e06/d05.md) · [Evidence](results/e06/d05.json)
+
+### E06-D06 · Somatic SK readout
+
+Changing only the starting calcium signal seen by somatic SK reproduced
+all eight firing reversals in the D05 case. Compensating the SK signal
+during calcium transfer preserved all eight original firing outcomes.
+Counts and first spike times matched, but the second spike shifted by
+up to 1.30 ms. No autonomous reduction or learning task was tested.
+
+[Protocol](E06-D06.md) · [Results](results/e06/d06.md) · [Evidence](results/e06/d06.json)

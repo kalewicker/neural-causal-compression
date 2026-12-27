@@ -1,0 +1,556 @@
+{
+  "version": "E06-D06",
+  "parent": "aa6d13cec92fef1c4d837bebba235eae5e513a4ccbfee25d99a0e718538bc34f",
+  "rows": [
+    {
+      "warm_ms": 1200,
+      "EI": "1",
+      "outcomes": {
+        "1": {
+          "native": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.2163121878805618
+          },
+          "sham": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.2163121878805618
+          },
+          "calcium": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.3911319790393697
+          },
+          "read": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.39113183754375863
+          },
+          "bypass": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.2163126274230425
+          },
+          "soma_off": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "soma_off_ca": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "apical_off": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.218079203208079
+          },
+          "apical_off_ca": {
+            "count": 2,
+            "first_ms": 41.05,
+            "early_SK_uA_cm2": 0.3915925612131203
+          }
+        },
+        "0": {
+          "native": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.3076686512106858
+          },
+          "sham": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.3076686512106858
+          },
+          "calcium": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.1556727205006614
+          },
+          "read": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.1556731880872086
+          },
+          "bypass": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.30766850321736194
+          },
+          "soma_off": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "soma_off_ca": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "apical_off": {
+            "count": 2,
+            "first_ms": 41.05,
+            "early_SK_uA_cm2": 0.3080725819250404
+          },
+          "apical_off_ca": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.157281512933025
+          }
+        }
+      },
+      "descriptive": {
+        "read_vs_calcium": {
+          "1": {
+            "second_shift_ms": 0.05,
+            "max_voltage_gap_mV": 10.434981050472013
+          },
+          "0": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.00032700098071813954
+          }
+        },
+        "bypass_vs_native": {
+          "1": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.00031682691314216527
+          },
+          "0": {
+            "second_shift_ms": 0.05,
+            "max_voltage_gap_mV": 10.211542372142034
+          }
+        }
+      }
+    },
+    {
+      "warm_ms": 1200,
+      "EI": "0",
+      "outcomes": {
+        "1": {
+          "native": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.2163121878805618
+          },
+          "sham": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.2163121878805618
+          },
+          "calcium": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.3911319790393697
+          },
+          "read": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.39113183754375863
+          },
+          "bypass": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.2163126274230425
+          },
+          "soma_off": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "soma_off_ca": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "apical_off": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.218079203208079
+          },
+          "apical_off_ca": {
+            "count": 1,
+            "first_ms": 41.05,
+            "early_SK_uA_cm2": 0.3915925612131203
+          }
+        },
+        "0": {
+          "native": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.3076686512106858
+          },
+          "sham": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.3076686512106858
+          },
+          "calcium": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.1556727205006614
+          },
+          "read": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.1556731880872086
+          },
+          "bypass": {
+            "count": 2,
+            "first_ms": 41.1,
+            "early_SK_uA_cm2": 0.30766850321736194
+          },
+          "soma_off": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "soma_off_ca": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "apical_off": {
+            "count": 2,
+            "first_ms": 41.05,
+            "early_SK_uA_cm2": 0.3080725819250404
+          },
+          "apical_off_ca": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.157281512933025
+          }
+        }
+      },
+      "descriptive": {
+        "read_vs_calcium": {
+          "1": {
+            "second_shift_ms": 1.3,
+            "max_voltage_gap_mV": 57.81582558407875
+          },
+          "0": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.00032700098071813954
+          }
+        },
+        "bypass_vs_native": {
+          "1": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.00031682691314216527
+          },
+          "0": {
+            "second_shift_ms": 0.9,
+            "max_voltage_gap_mV": 56.75551300272576
+          }
+        }
+      }
+    },
+    {
+      "warm_ms": 2400,
+      "EI": "1",
+      "outcomes": {
+        "1": {
+          "native": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.3044488788276398
+          },
+          "sham": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.3044488788276398
+          },
+          "calcium": {
+            "count": 2,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.42816422639138607
+          },
+          "read": {
+            "count": 2,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.42816407653628663
+          },
+          "bypass": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.3044493332576967
+          },
+          "soma_off": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "soma_off_ca": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "apical_off": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.306335793333896
+          },
+          "apical_off_ca": {
+            "count": 2,
+            "first_ms": 41.05,
+            "early_SK_uA_cm2": 0.42866980967888824
+          }
+        },
+        "0": {
+          "native": {
+            "count": 2,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.3401847050689802
+          },
+          "sham": {
+            "count": 2,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.3401847050689802
+          },
+          "calcium": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.241733890547376
+          },
+          "read": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.24173437550422
+          },
+          "bypass": {
+            "count": 2,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.3401845477401727
+          },
+          "soma_off": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "soma_off_ca": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "apical_off": {
+            "count": 2,
+            "first_ms": 41.05,
+            "early_SK_uA_cm2": 0.34063120764758
+          },
+          "apical_off_ca": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.2434611045063553
+          }
+        }
+      },
+      "descriptive": {
+        "read_vs_calcium": {
+          "1": {
+            "second_shift_ms": 0.05,
+            "max_voltage_gap_mV": 11.118456095550245
+          },
+          "0": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.00022609547220753257
+          }
+        },
+        "bypass_vs_native": {
+          "1": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.00022553631825417142
+          },
+          "0": {
+            "second_shift_ms": 0.05,
+            "max_voltage_gap_mV": 10.977912583338899
+          }
+        }
+      }
+    },
+    {
+      "warm_ms": 2400,
+      "EI": "0",
+      "outcomes": {
+        "1": {
+          "native": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.3044488788276398
+          },
+          "sham": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.3044488788276398
+          },
+          "calcium": {
+            "count": 1,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.42816422639138607
+          },
+          "read": {
+            "count": 1,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.42816407653628663
+          },
+          "bypass": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.3044493332576967
+          },
+          "soma_off": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "soma_off_ca": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "apical_off": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.306335793333896
+          },
+          "apical_off_ca": {
+            "count": 1,
+            "first_ms": 41.05,
+            "early_SK_uA_cm2": 0.42866980967888824
+          }
+        },
+        "0": {
+          "native": {
+            "count": 1,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.3401847050689802
+          },
+          "sham": {
+            "count": 1,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.3401847050689802
+          },
+          "calcium": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.241733890547376
+          },
+          "read": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.24173437550422
+          },
+          "bypass": {
+            "count": 1,
+            "first_ms": 41.15,
+            "early_SK_uA_cm2": 0.3401845477401727
+          },
+          "soma_off": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "soma_off_ca": {
+            "count": 2,
+            "first_ms": 40.95,
+            "early_SK_uA_cm2": 0.0
+          },
+          "apical_off": {
+            "count": 1,
+            "first_ms": 41.05,
+            "early_SK_uA_cm2": 0.34063120764758
+          },
+          "apical_off_ca": {
+            "count": 0,
+            "first_ms": null,
+            "early_SK_uA_cm2": 1.2434611045063553
+          }
+        }
+      },
+      "descriptive": {
+        "read_vs_calcium": {
+          "1": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.22456610677613043
+          },
+          "0": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.0002260957342770098
+          }
+        },
+        "bypass_vs_native": {
+          "1": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.00022553657341717326
+          },
+          "0": {
+            "second_shift_ms": null,
+            "max_voltage_gap_mV": 0.19312314226457516
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "passed": true,
+    "comparisons": {
+      "calcium_vs_opposite": {
+        "firing": 8,
+        "counts": 8,
+        "paired": 4,
+        "within_02ms": 4,
+        "max_paired_gap_ms": 0.0
+      },
+      "read_vs_calcium": {
+        "firing": 8,
+        "counts": 8,
+        "paired": 4,
+        "within_02ms": 4,
+        "max_paired_gap_ms": 0.0
+      },
+      "read_vs_opposite": {
+        "firing": 8,
+        "counts": 8,
+        "paired": 4,
+        "within_02ms": 4,
+        "max_paired_gap_ms": 0.0
+      },
+      "bypass_vs_native": {
+        "firing": 8,
+        "counts": 8,
+        "paired": 4,
+        "within_02ms": 4,
+        "max_paired_gap_ms": 0.0
+      }
+    },
+    "blocks": {
+      "soma_off": {
+        "reversals": 0,
+        "firing_changes": 0,
+        "count_changes": 0,
+        "fires_before": 8,
+        "fires_after": 8
+      },
+      "apical_off": {
+        "reversals": 8,
+        "firing_changes": 8,
+        "count_changes": 8,
+        "fires_before": 4,
+        "fires_after": 4
+      }
+    }
+  },
+  "max_error_uS": 2.033095913844818e-15,
+  "source_SK": "91cb760f159ec7b7d91a0de898749cf3b0b4e36a5f7772b0e4b7090d67ea3ac1",
+  "instrumented_SK": "e4d2fdad270da6cd6d4026858e4d6aa503fca328c06166d2db73703a0f81bd3f",
+  "hashes": {
+    "1200-0.json": "7cda2f43544826bd4bb25d19b72ea94b1458e2bb6e1449b3d20a680923f0e3a7",
+    "1200-0.npz": "a1bdbb0b1bc547947f4ab6578e63acdb09f04aaf719655ca2db67c0e82ed64ee",
+    "1200-1.json": "9e45be7b34b984623159e06f8ac1323a3f079c54e570559fec80df1b2047d9c1",
+    "1200-1.npz": "84301885a72500256ab8f1a8ee28b8a8a5d92d63a11b4ef1ba24f84fcd76761b",
+    "2400-0.json": "cf97abab0bf5fad6308d45c2d3c08e70fb1367f728f733e6b7ae98e6d212c9c5",
+    "2400-0.npz": "df145d6941fa3558f0d8e07eb2cd8e87d20ae04abfa57c3a8e0e702f5e06f256",
+    "2400-1.json": "2893991a4ef6f451c15ab275913335dd19aec2813f2985c58f679a8435acfd24",
+    "2400-1.npz": "579491cc57cbd9ef14b401ead5ba47d66bc1ca47703643873d15227dd7f4ea25"
+  }
+}
