@@ -1,0 +1,398 @@
+{
+  "version": "E06-D10",
+  "schedule_sha256": "72ff11ccaa7cd9f4ee16383199540fee021dc7c352e551323bbf048274c9b963",
+  "matched_prefixes": 8,
+  "p03_replays": 4,
+  "rows": [
+    {
+      "block": 0,
+      "ports": [
+        2,
+        2
+      ],
+      "counts": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sha256": "5243542d914e3fd8c948d0c375542e8c5d202ad1f9bf6e025a3c9ec52542450e"
+    },
+    {
+      "block": 0,
+      "ports": [
+        2,
+        3
+      ],
+      "counts": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sha256": "8a95f450cb03250239bd55a5a79695323b67b4eb44ea5714a9abe4fe4c6daca4"
+    },
+    {
+      "block": 0,
+      "ports": [
+        3,
+        2
+      ],
+      "counts": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "2b335b20f15ae4728aacb66856ca102cb2e3331713924628c7144fb8e899cb5d"
+    },
+    {
+      "block": 0,
+      "ports": [
+        3,
+        3
+      ],
+      "counts": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "3ae3953fb4cdd1b2f8e0b3e6a8e74f5e1a5afdff6d9983ee15a248fbeab448c9"
+    },
+    {
+      "block": 1,
+      "ports": [
+        2,
+        2
+      ],
+      "counts": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "d4c0261e9d99c81331b3b59d093001a53568ceb20ac8ef90f812c768f792f45a"
+    },
+    {
+      "block": 1,
+      "ports": [
+        2,
+        3
+      ],
+      "counts": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "f93897f7b2c0e979719fcc60ca6d41c4c374f6de9cecb33c5e788caa2cfd08c7"
+    },
+    {
+      "block": 1,
+      "ports": [
+        3,
+        2
+      ],
+      "counts": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "f3cac0a62afbc5bfc4ba6c084eba9c7bf79a0cfa1842329216c0c8573b12e02a"
+    },
+    {
+      "block": 1,
+      "ports": [
+        3,
+        3
+      ],
+      "counts": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "5f9365c597f3828214e73e29a9fb71a5acc0313f0443d8444d8046991b1a75b5"
+    },
+    {
+      "block": 2,
+      "ports": [
+        2,
+        2
+      ],
+      "counts": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "6e0d445d95cd898913962fe59c6582ccbe117e23fae29d7a68ad159fa7626cf3"
+    },
+    {
+      "block": 2,
+      "ports": [
+        2,
+        3
+      ],
+      "counts": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sha256": "449b67005d01ccef0854cd7b20ef094cde00fa3698ebe97ed70252af6ed8d7df"
+    },
+    {
+      "block": 2,
+      "ports": [
+        3,
+        2
+      ],
+      "counts": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "a090bca611b865be80d19703a8932efcadacb485e7470ccbb078fe192786897f"
+    },
+    {
+      "block": 2,
+      "ports": [
+        3,
+        3
+      ],
+      "counts": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "c64d7df7d2d00700e57bda5fb41653165f3cf4becf664b4bd35eddbf492eba3e"
+    },
+    {
+      "block": 3,
+      "ports": [
+        2,
+        2
+      ],
+      "counts": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "c6fd22282353cb9c7d8bf365587ad6d6cd17d6f5e66cb6517fddc9e618c06e24"
+    },
+    {
+      "block": 3,
+      "ports": [
+        2,
+        3
+      ],
+      "counts": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "56b3dfa32eebd26ab4d7bc7afdd2e27d6791a4e57f3cbeb9df98090090da788b"
+    },
+    {
+      "block": 3,
+      "ports": [
+        3,
+        2
+      ],
+      "counts": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "332648b8ffc8bfe419e87f58fd5f6128a7a5b6375b87a1a3bfc2f4646c1f0bc6"
+    },
+    {
+      "block": 3,
+      "ports": [
+        3,
+        3
+      ],
+      "counts": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sha256": "cee4c255fca49fbc8ac484f517aa3d90d7c181b05392d4e6bec8f3fc8f1d9b45"
+    }
+  ],
+  "contrasts": [
+    {
+      "graph": 60301,
+      "silence": {
+        "previous": [
+          1,
+          1
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "interaction": 0
+      },
+      "margin": {
+        "previous": [
+          -1,
+          -1
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "interaction": 0
+      }
+    },
+    {
+      "graph": 60302,
+      "silence": {
+        "previous": [
+          0,
+          0
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "interaction": 0
+      },
+      "margin": {
+        "previous": [
+          0,
+          0
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "interaction": 0
+      }
+    },
+    {
+      "graph": 60303,
+      "silence": {
+        "previous": [
+          0,
+          0
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "interaction": 0
+      },
+      "margin": {
+        "previous": [
+          0,
+          -1
+        ],
+        "current": [
+          1,
+          0
+        ],
+        "interaction": 1
+      }
+    },
+    {
+      "graph": 60304,
+      "silence": {
+        "previous": [
+          0,
+          0
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "interaction": 0
+      },
+      "margin": {
+        "previous": [
+          0,
+          0
+        ],
+        "current": [
+          0,
+          0
+        ],
+        "interaction": 0
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 Which parts of a neuron's history must a cheaper model retain to preserve
 future learning? [Research plan](PLAN.md) · [Reproduction](REPRODUCE.md)
 
-Latest milestone · [E06-P03 teacher learning](results/e06/p03.md) · [E06-D09 stress panel](results/e06/d09.md) · [E06-D08 autonomous calcium](results/e06/d08.md) · [E06-D07 SK timing](results/e06/d07.md) · [E06-D06 somatic SK](results/e06/d06.md) · [E06-D05 spatial calcium](results/e06/d05.md) · [E06-D04 calcium transfer](results/e06/d04.md)
+Latest milestone · [E06-D10 matched port pairs](results/e06/d10.md) · [E06-P03 teacher learning](results/e06/p03.md) · [E06-D09 stress panel](results/e06/d09.md) · [E06-D08 autonomous calcium](results/e06/d08.md) · [E06-D07 SK timing](results/e06/d07.md) · [E06-D06 somatic SK](results/e06/d06.md) · [E06-D05 spatial calcium](results/e06/d05.md) · [E06-D04 calcium transfer](results/e06/d04.md)
 
 Earlier results · [E06-D03 matched arrivals](results/e06/d03.md) · [E06-D02 recurrence timing](results/e06/d02.md) · [E06-D01 matched responses](results/e06/d01.md) · [E06-P02 recruitment](results/e06/p02.md) · [E06 teacher pilot](#e06--teacher-pilot) · [E05 mechanical panel](#e05--mechanical-panel)
 
@@ -436,3 +436,12 @@ scores were 0.529 in acquisition and 0.505 after reversal. Only one
 sampled action changed from frozen across 64 trials. E07 remains blocked.
 
 [Protocol](E06-P03.md) · [Results](results/e06/p03.md) · [Evidence](results/e06/p03.json)
+
+### E06-D10 · Matched port pairs
+
+The preceding cue changed second-trial silence in 2/8 comparisons,
+both on graph 60301. The current cue changed silence in 0/8.
+The preceding cue changed the decision margin in 3/8 comparisons.
+The longer P03 sequence effect remains unresolved.
+
+[Protocol](E06-D10.md) · [Results](results/e06/d10.md) · [Evidence](results/e06/d10.json)

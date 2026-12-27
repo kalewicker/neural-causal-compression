@@ -556,3 +556,24 @@ decisions and applied weights, and publishes summaries and file hashes.
 Target margins are correct minus incorrect spike counts sorted within
 each four-trial scoring window. Weight changes are maxima across the
 four connections relative to initialization after trials eight and 16.
+
+## E06-D10
+
+Run `python -m unittest test_d10` for public schedule, P03 count and
+contrast checks. For native replay use the P03 environment with its
+four original frozen records in private/E06-P03 and no private/E06-D10.
+Use the committed schedule and keep assertions enabled.
+
+```sh
+python d10.py
+python report_d10.py
+git diff --exit-code -- results/e06/d10.json
+```
+
+The driver creates private/E06-D10 once and runs six isolated workers
+at a time. With existing histories run only the report. The audit
+checks the scheduled event ledger, spike counts, sampled voltage and
+calcium, first-trial prefixes and hash-verified P03 replays. In the
+schedule, actions are zero-based cell indices and ports are one-based.
+Each contrast array is ordered by the fixed port (2 then 3), with the
+varying port scored as 2 minus 3.
