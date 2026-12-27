@@ -536,3 +536,23 @@ bout duration in ms, repetitions and recurrent excitation multiplier.
 Signed timing errors are candidate minus native by ordinal. Missing
 spikes are counted separately. Effects use H0 minus H1 in schedule
 order. RMS errors cover all conditioning and decision steps per history.
+
+## E06-P03
+
+Run `python -m unittest test_p03` for public schedule, score and gate
+checks. Native reproduction requires a fresh checkout with the P01
+environment and the committed schedule. Run once with assertions enabled.
+
+```sh
+python p03.py
+python report_p03.py
+git diff --exit-code -- results/e06/p03.json
+```
+
+The driver exclusively creates private/E06-P03 and launches 21 isolated
+processes, six at a time. With existing records run only the report.
+It reconstructs spike eligibility from event pairs, checks pre-update
+decisions and applied weights, and publishes summaries and file hashes.
+Target margins are correct minus incorrect spike counts sorted within
+each four-trial scoring window. Weight changes are maxima across the
+four connections relative to initialization after trials eight and 16.

@@ -1,0 +1,1305 @@
+{
+  "version": "E06-P03",
+  "decisions": 262,
+  "warmup_relative_max": 2.6719122324658784e-05,
+  "probes": [
+    {
+      "block": 0,
+      "standard": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exchange": [
+        2,
+        1
+      ],
+      "extended": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "block": 1,
+      "standard": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exchange": [
+        2,
+        3
+      ]
+    },
+    {
+      "block": 2,
+      "standard": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "exchange": [
+        3,
+        3
+      ]
+    },
+    {
+      "block": 3,
+      "standard": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "exchange": [
+        2,
+        1
+      ]
+    }
+  ],
+  "scripted": {
+    "active_eligibility": 0.8909952764412019,
+    "after_uS": [
+      [
+        0.006523207207647508,
+        0.0064768753551884784
+      ],
+      [
+        0.0065,
+        0.0065
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "block": 0,
+      "graph": 60301,
+      "arm": "adaptive",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        15,
+        9
+      ],
+      "all_spikes": [
+        0,
+        15,
+        9
+      ],
+      "sampled_A": 11,
+      "positive_rewards": 7,
+      "ties": 7,
+      "silent": 5,
+      "zero_eligibility": 5,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.012368400995565354,
+        0.012302413226539022
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scores": [
+        0.5,
+        0.46256537516303065
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 34,
+      "exploratory_transitions": {
+        "start->2": {
+          "n": 1,
+          "silent": 0
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 4
+        },
+        "3->3": {
+          "n": 2,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 1,
+          "silent": 1
+        }
+      },
+      "changed_counts_vs_frozen": 9,
+      "better_than_frozen": 3,
+      "worse_than_frozen": 5,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 0,
+      "graph": 60301,
+      "arm": "frozen",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        15,
+        8
+      ],
+      "all_spikes": [
+        0,
+        15,
+        8
+      ],
+      "sampled_A": 11,
+      "positive_rewards": 7,
+      "ties": 7,
+      "silent": 5,
+      "zero_eligibility": 5,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.0,
+        0.0
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 34,
+      "exploratory_transitions": {
+        "start->2": {
+          "n": 1,
+          "silent": 0
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 4
+        },
+        "3->3": {
+          "n": 2,
+          "silent": 1
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 1,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 0,
+      "better_than_frozen": 0,
+      "worse_than_frozen": 0,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 0,
+      "graph": 60301,
+      "arm": "independent",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        15,
+        8
+      ],
+      "all_spikes": [
+        0,
+        15,
+        8
+      ],
+      "sampled_A": 11,
+      "positive_rewards": 8,
+      "ties": 8,
+      "silent": 5,
+      "zero_eligibility": 5,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.006413625988290761,
+        0.005423946433619875
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scores": [
+        0.5,
+        0.40480073050552945
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 34,
+      "exploratory_transitions": {
+        "start->2": {
+          "n": 1,
+          "silent": 0
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 4
+        },
+        "3->3": {
+          "n": 2,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 1,
+          "silent": 1
+        }
+      },
+      "changed_counts_vs_frozen": 8,
+      "better_than_frozen": 2,
+      "worse_than_frozen": 5,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 0,
+      "graph": 60301,
+      "arm": "blind",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        17,
+        8
+      ],
+      "all_spikes": [
+        0,
+        17,
+        8
+      ],
+      "sampled_A": 11,
+      "positive_rewards": 7,
+      "ties": 7,
+      "silent": 1,
+      "zero_eligibility": 1,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.010035690099267747,
+        0.009991636475059185
+      ],
+      "target_margins": [
+        [
+          -1,
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "scores": [
+        0.4422353553424988,
+        0.6155292893150024
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 44,
+      "exploratory_transitions": {
+        "start->2": {
+          "n": 1,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 15,
+          "silent": 1
+        }
+      },
+      "changed_counts_vs_frozen": 9,
+      "better_than_frozen": 4,
+      "worse_than_frozen": 3,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 1,
+      "graph": 60302,
+      "arm": "adaptive",
+      "action_cells": [
+        3,
+        1
+      ],
+      "spikes": [
+        13,
+        22
+      ],
+      "all_spikes": [
+        22,
+        0,
+        13
+      ],
+      "sampled_A": 7,
+      "positive_rewards": 9,
+      "ties": 7,
+      "silent": 3,
+      "zero_eligibility": 3,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.017723432609241696,
+        0.007269852027669943
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 42,
+      "exploratory_transitions": {
+        "start->2": {
+          "n": 1,
+          "silent": 0
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 2
+        },
+        "3->3": {
+          "n": 2,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 1,
+          "silent": 1
+        }
+      },
+      "changed_counts_vs_frozen": 9,
+      "better_than_frozen": 5,
+      "worse_than_frozen": 2,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 1,
+      "graph": 60302,
+      "arm": "frozen",
+      "action_cells": [
+        3,
+        1
+      ],
+      "spikes": [
+        11,
+        21
+      ],
+      "all_spikes": [
+        21,
+        0,
+        11
+      ],
+      "sampled_A": 7,
+      "positive_rewards": 9,
+      "ties": 6,
+      "silent": 3,
+      "zero_eligibility": 3,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.0,
+        0.0
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 42,
+      "exploratory_transitions": {
+        "start->2": {
+          "n": 1,
+          "silent": 0
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 3
+        },
+        "3->3": {
+          "n": 2,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 1,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 0,
+      "better_than_frozen": 0,
+      "worse_than_frozen": 0,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 1,
+      "graph": 60302,
+      "arm": "independent",
+      "action_cells": [
+        3,
+        1
+      ],
+      "spikes": [
+        13,
+        22
+      ],
+      "all_spikes": [
+        22,
+        0,
+        13
+      ],
+      "sampled_A": 7,
+      "positive_rewards": 8,
+      "ties": 7,
+      "silent": 3,
+      "zero_eligibility": 3,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.00751402656165312,
+        0.019438297089529932
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scores": [
+        0.5,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 42,
+      "exploratory_transitions": {
+        "start->2": {
+          "n": 1,
+          "silent": 0
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 2
+        },
+        "3->3": {
+          "n": 2,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 1,
+          "silent": 1
+        }
+      },
+      "changed_counts_vs_frozen": 9,
+      "better_than_frozen": 5,
+      "worse_than_frozen": 2,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 1,
+      "graph": 60302,
+      "arm": "blind",
+      "action_cells": [
+        3,
+        1
+      ],
+      "spikes": [
+        8,
+        20
+      ],
+      "all_spikes": [
+        20,
+        0,
+        8
+      ],
+      "sampled_A": 5,
+      "positive_rewards": 11,
+      "ties": 5,
+      "silent": 0,
+      "zero_eligibility": 0,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.0028643346190686536,
+        0.0021319892215109215
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "scores": [
+        0.5,
+        0.5374346248369694
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 46,
+      "exploratory_transitions": {
+        "start->3": {
+          "n": 1,
+          "silent": 0
+        },
+        "3->3": {
+          "n": 15,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 12,
+      "better_than_frozen": 5,
+      "worse_than_frozen": 2,
+      "changed_actions_vs_frozen": 2
+    },
+    {
+      "block": 2,
+      "graph": 60303,
+      "arm": "adaptive",
+      "action_cells": [
+        2,
+        1
+      ],
+      "spikes": [
+        16,
+        21
+      ],
+      "all_spikes": [
+        21,
+        16,
+        0
+      ],
+      "sampled_A": 4,
+      "positive_rewards": 8,
+      "ties": 11,
+      "silent": 4,
+      "zero_eligibility": 4,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.008464686769087626,
+        0.004300212061526754
+      ],
+      "target_margins": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scores": [
+        0.5577646446575012,
+        0.4422353553424988
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 44,
+      "exploratory_transitions": {
+        "start->3": {
+          "n": 1,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 2,
+          "silent": 1
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 3
+        },
+        "3->3": {
+          "n": 1,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 0,
+      "better_than_frozen": 0,
+      "worse_than_frozen": 0,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 2,
+      "graph": 60303,
+      "arm": "frozen",
+      "action_cells": [
+        2,
+        1
+      ],
+      "spikes": [
+        16,
+        21
+      ],
+      "all_spikes": [
+        21,
+        16,
+        0
+      ],
+      "sampled_A": 4,
+      "positive_rewards": 8,
+      "ties": 11,
+      "silent": 4,
+      "zero_eligibility": 4,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.0,
+        0.0
+      ],
+      "target_margins": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scores": [
+        0.5577646446575012,
+        0.4422353553424988
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 44,
+      "exploratory_transitions": {
+        "start->3": {
+          "n": 1,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 2,
+          "silent": 1
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 3
+        },
+        "3->3": {
+          "n": 1,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 0,
+      "better_than_frozen": 0,
+      "worse_than_frozen": 0,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 2,
+      "graph": 60303,
+      "arm": "independent",
+      "action_cells": [
+        2,
+        1
+      ],
+      "spikes": [
+        16,
+        21
+      ],
+      "all_spikes": [
+        21,
+        16,
+        0
+      ],
+      "sampled_A": 4,
+      "positive_rewards": 8,
+      "ties": 11,
+      "silent": 4,
+      "zero_eligibility": 4,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.0153633460124869,
+        0.007065615062846642
+      ],
+      "target_margins": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scores": [
+        0.5577646446575012,
+        0.4422353553424988
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 44,
+      "exploratory_transitions": {
+        "start->3": {
+          "n": 1,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 2,
+          "silent": 1
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 3
+        },
+        "3->3": {
+          "n": 1,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 0,
+      "better_than_frozen": 0,
+      "worse_than_frozen": 0,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 2,
+      "graph": 60303,
+      "arm": "blind",
+      "action_cells": [
+        2,
+        1
+      ],
+      "spikes": [
+        14,
+        20
+      ],
+      "all_spikes": [
+        20,
+        14,
+        0
+      ],
+      "sampled_A": 4,
+      "positive_rewards": 8,
+      "ties": 10,
+      "silent": 0,
+      "zero_eligibility": 0,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.0029406016282416125,
+        0.006383979768345371
+      ],
+      "target_margins": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scores": [
+        0.5577646446575012,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 58,
+      "exploratory_transitions": {
+        "start->3": {
+          "n": 1,
+          "silent": 0
+        },
+        "3->3": {
+          "n": 15,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 13,
+      "better_than_frozen": 3,
+      "worse_than_frozen": 4,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 3,
+      "graph": 60304,
+      "arm": "adaptive",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        15,
+        7
+      ],
+      "all_spikes": [
+        0,
+        15,
+        7
+      ],
+      "sampled_A": 8,
+      "positive_rewards": 10,
+      "ties": 6,
+      "silent": 5,
+      "zero_eligibility": 5,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.00304026906609578,
+        0.0060338006756002205
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "scores": [
+        0.5577646446575012,
+        0.6155292893150024
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 34,
+      "exploratory_transitions": {
+        "start->3": {
+          "n": 1,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 2,
+          "silent": 0
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 5
+        },
+        "3->3": {
+          "n": 1,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 2,
+      "better_than_frozen": 2,
+      "worse_than_frozen": 0,
+      "changed_actions_vs_frozen": 1
+    },
+    {
+      "block": 3,
+      "graph": 60304,
+      "arm": "frozen",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        15,
+        7
+      ],
+      "all_spikes": [
+        0,
+        15,
+        7
+      ],
+      "sampled_A": 9,
+      "positive_rewards": 9,
+      "ties": 6,
+      "silent": 4,
+      "zero_eligibility": 4,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.0,
+        0.0
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scores": [
+        0.5577646446575012,
+        0.5
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 36,
+      "exploratory_transitions": {
+        "start->3": {
+          "n": 1,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 2,
+          "silent": 0
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 4
+        },
+        "3->3": {
+          "n": 1,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 0,
+      "better_than_frozen": 0,
+      "worse_than_frozen": 0,
+      "changed_actions_vs_frozen": 0
+    },
+    {
+      "block": 3,
+      "graph": 60304,
+      "arm": "independent",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        15,
+        7
+      ],
+      "all_spikes": [
+        0,
+        15,
+        7
+      ],
+      "sampled_A": 8,
+      "positive_rewards": 8,
+      "ties": 6,
+      "silent": 5,
+      "zero_eligibility": 5,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.0033735555141433116,
+        0.006542309625855669
+      ],
+      "target_margins": [
+        [
+          -1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "scores": [
+        0.5577646446575012,
+        0.6155292893150024
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 34,
+      "exploratory_transitions": {
+        "start->3": {
+          "n": 1,
+          "silent": 0
+        },
+        "3->2": {
+          "n": 6,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 2,
+          "silent": 0
+        },
+        "2->3": {
+          "n": 6,
+          "silent": 5
+        },
+        "3->3": {
+          "n": 1,
+          "silent": 0
+        }
+      },
+      "changed_counts_vs_frozen": 2,
+      "better_than_frozen": 2,
+      "worse_than_frozen": 0,
+      "changed_actions_vs_frozen": 1
+    },
+    {
+      "block": 3,
+      "graph": 60304,
+      "arm": "blind",
+      "action_cells": [
+        2,
+        3
+      ],
+      "spikes": [
+        16,
+        7
+      ],
+      "all_spikes": [
+        0,
+        16,
+        7
+      ],
+      "sampled_A": 8,
+      "positive_rewards": 10,
+      "ties": 4,
+      "silent": 1,
+      "zero_eligibility": 1,
+      "at_bound": 0,
+      "max_relative_weight_change": [
+        0.006559561914923018,
+        0.008374202458003577
+      ],
+      "target_margins": [
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "scores": [
+        0.7107285588094729,
+        0.6155292893150025
+      ],
+      "clips": 0,
+      "hits": 0,
+      "eligible": 40,
+      "exploratory_transitions": {
+        "start->2": {
+          "n": 1,
+          "silent": 0
+        },
+        "2->2": {
+          "n": 15,
+          "silent": 1
+        }
+      },
+      "changed_counts_vs_frozen": 10,
+      "better_than_frozen": 7,
+      "worse_than_frozen": 0,
+      "changed_actions_vs_frozen": 1
+    }
+  ],
+  "phase_means": {
+    "adaptive": [
+      0.5288823223287507,
+      0.505082504955133
+    ],
+    "frozen": [
+      0.5288823223287507,
+      0.4855588388356247
+    ],
+    "independent": [
+      0.5288823223287507,
+      0.4906413437907577
+    ],
+    "blind": [
+      0.5526821397023682,
+      0.5671233008667436
+    ]
+  },
+  "gates": {
+    "warmup": true,
+    "activity": true,
+    "silence": false,
+    "bounds": true,
+    "performance": false,
+    "advantage": false,
+    "chance": false,
+    "cue_sensitive": true
+  },
+  "passed": false,
+  "schedule_sha256": "4549ac26eadbf3f029b75ece267f77f570b3ed078107ce36db160be53d4c6439",
+  "hashes": {
+    "0-adaptive.json": "b89ead0f57220abb4ff30f3747937b88329a80236a3d417dd6a5c4e238a0f97f",
+    "0-blind.json": "61ff44d89820229e9624c8124c619a634fda15bcfeebb0fc96841e1763314b39",
+    "0-exchange.json": "1b393e3c8f85873b670e46d366e42373bf8c32a6467dffc75a94058834b2b133",
+    "0-extended.json": "018a1dc17d608e3b30bc327f76ac6043602c4dec96cea98e897e3da2b7322081",
+    "0-frozen.json": "c18b5173c0b367802bf1952fd25bb80575f7936e97473f022ef827af716285e8",
+    "0-independent.json": "75de115300e6fd4ff1cb7d15cb0a824336092b0c9b524a38252eb3b5c7b3d80b",
+    "1-adaptive.json": "defda29168f0a04fcb4b20f0fa126c3efa9d3ad99bb5b049065e36e40a6dbed5",
+    "1-blind.json": "656fd5ab6397cf5d2ad422d7f2544ba02a4baf6ebbb6d5c0b50cccb73a04e7d1",
+    "1-exchange.json": "2e0eb6d00f45e2559ff4bce4b2af59c7e60c89b570c196dc1a37afadc7508859",
+    "1-frozen.json": "960f78cec306c4a75774480c17093084709d7c4a91f63ecd23ab8dd04fd95d52",
+    "1-independent.json": "b092e853e56f586a90e3e6fe6f7fceda089b2f79670b145a50c549ba08747951",
+    "2-adaptive.json": "94b4b4c6df372b96bfe72531ea9684d786514ee660e442baa1a3018872c438bb",
+    "2-blind.json": "eda311be51669720defc1c2886ce48a93cad022d395fb3d5e0fa33d79675d565",
+    "2-exchange.json": "91a3e41caa4b063c639407f900abd257ae21a74c1238ea84cbefcb6276795a43",
+    "2-frozen.json": "4b3bf76f52eb836fde837b74c9dc203da0b4b44874ab187395dc7fb48901579f",
+    "2-independent.json": "a6b751352b5b099cac7d42a2b9d25a9774cd62790e27a3b6819a944538e93fff",
+    "3-adaptive.json": "460e98bb2357ec3c8240ca7f774049bd45fa3a3f6e7ce316c371c227ae0eea8b",
+    "3-blind.json": "92f696e232faf6c061cc558d0eaf45f871c047de9748e76281d88cb4251255be",
+    "3-exchange.json": "d13d0bedd24ca589563af4d575f40ef756bc82cc272d7b238e60cbdb2d9f95c6",
+    "3-frozen.json": "8c2ef8b71bb543149e4ab156e879d1e2994d64a841e012b5c2e9f3135deb90e2",
+    "3-independent.json": "102274019c6ba8cfbd53e9b4e28bb489a756cf8197fa0dc6e564b35ed34097e8"
+  }
+}
