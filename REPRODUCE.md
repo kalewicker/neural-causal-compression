@@ -497,3 +497,23 @@ gap means a missing spike. Ordinal pairs give the number within 0.2 ms
 and the number of target spikes at that position. The read_vs_calcium
 comparison uses D06 physical transfer as target. All window comparisons
 use the full D06 SK readout swap.
+
+## E06-D08
+
+Run `python -m unittest test_d08` for public schedule, verdict and pool
+checks. Native reproduction uses the original P01 environment and the
+D02 private relay 1 anchor for offline verification. With assertions
+enabled and a fresh private/E06-D08 directory run
+
+```sh
+python d08.py
+python report_d08.py
+```
+
+The four workers load the frozen schedule and simulate independently.
+The report alone rescans existing files. Timings and their private file
+hashes vary on rerun. Compare model rows and split summaries for
+scientific reproduction. Gaps are candidate minus reference in ms for
+paired spikes in order. Counts also include unpaired spikes. Fixed
+calcium removes the local dynamics while preserving native SK gating.
+The optional `python d08.py two smoke` checks a separate short fixture.
