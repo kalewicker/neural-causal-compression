@@ -475,3 +475,25 @@ while compensating SK back to the recipient's starting signal. The
 early SK metric is mean outward current density in µA/cm² over the
 first 200 fixed steps. The descriptive section records waveform gaps and
 second-spike shifts outside the gate. Null times indicate absent spikes.
+
+## E06-D07
+
+Use `python -m unittest test_d07` to check public scoring and panel
+coverage. Native replay requires the D06 private build and its D03,
+D05 and D06 records, assertions enabled and a fresh private/E06-D07
+directory. The optional smoke run uses a 15 ms warmup.
+
+```sh
+python d07.py smoke
+python d07.py
+python report_d07.py
+git diff --exit-code -- results/e06/d07.json
+```
+
+The report alone audits existing records. In the JSON, windows are
+in ms after cue onset. Result keys 1 and 0 denote recipient histories.
+Signed gaps are observed minus target times by spike order. A null
+gap means a missing spike. Ordinal pairs give the number within 0.2 ms
+and the number of target spikes at that position. The read_vs_calcium
+comparison uses D06 physical transfer as target. All window comparisons
+use the full D06 SK readout swap.
